@@ -1,0 +1,35 @@
+{
+ "_source": "Checked against each source's split code: Uni-Mol, GEM, PretrainGNN, GraphMVP, MOLTOP and ECFP use the OGB deterministic scaffold split, and MolCLR and KPGT use a chirality-free implementation whose test sets share 76% to 99.9% of their molecules with OGB's. D-MPNN, AttentiveFP and GROVER entries are GEM's re-runs and take GEM's split. MolCLR test overlap with OGB is 122/152 on BACE and 185/204 on BBBP.",
+ "ogb": [
+  "Uni-Mol",
+  "GEM",
+  "PretrainGNN",
+  "GraphMVP",
+  "GraphMVP-C",
+  "GraphMVP-G",
+  "MOLTOP",
+  "ECFP",
+  "D-MPNN",
+  "AttentiveFP",
+  "GROVER_base",
+  "GROVER_large"
+ ],
+ "chirality_free": [
+  "MolCLR",
+  "KPGT"
+ ],
+ "unverified": [
+  "GIN-pretrained",
+  "SELFormer"
+ ],
+ "molclr_test_overlap_with_ogb": {
+  "BACE": [
+   122,
+   152
+  ],
+  "BBBP": [
+   185,
+   204
+  ]
+ }
+}

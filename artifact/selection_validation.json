@@ -1,0 +1,72 @@
+{
+ "rows": [
+  {
+   "task": "BACE",
+   "K": 4,
+   "mean_sigma": 0.038,
+   "mean_r": 0.612,
+   "PCS_closedform": 0.604,
+   "PCS_fullcov_mc": 0.613,
+   "PCS_bootstrap": 0.611,
+   "abs_err_cf_mc": 0.008,
+   "abs_err_cf_bs": 0.007
+  },
+  {
+   "task": "BBBP",
+   "K": 4,
+   "mean_sigma": 0.0375,
+   "mean_r": 0.838,
+   "PCS_closedform": 0.542,
+   "PCS_fullcov_mc": 0.554,
+   "PCS_bootstrap": 0.547,
+   "abs_err_cf_mc": 0.012,
+   "abs_err_cf_bs": 0.005
+  },
+  {
+   "task": "ClinTox",
+   "K": 4,
+   "mean_sigma": 0.0395,
+   "mean_r": 0.459,
+   "PCS_closedform": 0.748,
+   "PCS_fullcov_mc": 0.763,
+   "PCS_bootstrap": 0.774,
+   "abs_err_cf_mc": 0.015,
+   "abs_err_cf_bs": 0.026
+  },
+  {
+   "task": "SIDER",
+   "K": 4,
+   "mean_sigma": 0.0484,
+   "mean_r": 0.713,
+   "PCS_closedform": 0.497,
+   "PCS_fullcov_mc": 0.503,
+   "PCS_bootstrap": 0.497,
+   "abs_err_cf_mc": 0.006,
+   "abs_err_cf_bs": 0.0
+  },
+  {
+   "task": "Tox21",
+   "K": 4,
+   "mean_sigma": 0.0575,
+   "mean_r": 0.885,
+   "PCS_closedform": 0.583,
+   "PCS_fullcov_mc": 0.58,
+   "PCS_bootstrap": 0.575,
+   "abs_err_cf_mc": 0.004,
+   "abs_err_cf_bs": 0.008
+  },
+  {
+   "task": "HIV",
+   "K": 4,
+   "mean_sigma": 0.026,
+   "mean_r": 0.675,
+   "PCS_closedform": 0.426,
+   "PCS_fullcov_mc": 0.401,
+   "PCS_bootstrap": 0.408,
+   "abs_err_cf_mc": 0.024,
+   "abs_err_cf_bs": 0.017
+  }
+ ],
+ "max_abs_err_closedform_vs_fullcov_mc": 0.024,
+ "max_abs_err_closedform_vs_bootstrap": 0.026
+}

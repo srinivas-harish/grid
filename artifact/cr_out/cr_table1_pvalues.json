@@ -1,0 +1,867 @@
+{
+ "script": "cr_table1_pvalues.py",
+ "numbers": [
+  {
+   "id": "T1.r_meas",
+   "number": 0.78,
+   "meaning": "measured between-architecture r (median of 36 deep-architecture pairs), Table 1 MDE_{r=.78} column",
+   "source": "artifact/deep_r.json:deep_r_median",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.r_reseed",
+   "number": 0.88,
+   "meaning": "r between reseeded copies of one architecture (ladder: Same arch., different seed; 0.877)",
+   "source": "artifact/ladder.json:rungs[Same arch., different seed].r",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.se.bace",
+   "number": 0.0306,
+   "meaning": "BACE Table 1 SE of the task-averaged AUROC (molecule bootstrap, 2000 resamples)",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.margin.bace",
+   "number": 0.001,
+   "meaning": "BACE top-two gap Delta_12 (Uni-Mol 0.857 vs GEM 0.856)",
+   "source": "artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.mde_r0.bace",
+   "number": 0.121,
+   "meaning": "BACE paired MDE at r=0",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.mde_r09.bace",
+   "number": 0.038,
+   "meaning": "BACE paired MDE at r=0.9",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.mde_r078.bace",
+   "number": 0.057,
+   "meaning": "BACE paired MDE at measured r=0.78",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); deep_r.json",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.short_r09.bace",
+   "number": 38.3,
+   "meaning": "BACE shortfall MDE/margin at r=0.9",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.mde_cross_r.bace",
+   "number": 1.0,
+   "meaning": "BACE r at which MDE equals the margin (Table 1 crossing column)",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.seed_sigma.bace",
+   "number": 0.015,
+   "meaning": "BACE deep-model seed SD (mean over 4 architectures of SD over 5 seeds)",
+   "source": "artifact/gnn_matrix.json",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.p.bace.r078",
+   "number": 0.961,
+   "meaning": "BACE two-sided paired p of top-two gap at r=0.78",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.z.bace.r078",
+   "number": 0.049,
+   "meaning": "BACE paired z of top-two gap at r=0.78",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.p.bace.r090",
+   "number": 0.942,
+   "meaning": "BACE two-sided paired p of top-two gap at r=0.9",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.z.bace.r090",
+   "number": 0.073,
+   "meaning": "BACE paired z of top-two gap at r=0.9",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.p.bace.r095",
+   "number": 0.918,
+   "meaning": "BACE two-sided paired p of top-two gap at r=0.95",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.z.bace.r095",
+   "number": 0.103,
+   "meaning": "BACE paired z of top-two gap at r=0.95",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.se.bbbp",
+   "number": 0.0357,
+   "meaning": "BBBP Table 1 SE of the task-averaged AUROC (molecule bootstrap, 2000 resamples)",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.margin.bbbp",
+   "number": 0.007,
+   "meaning": "BBBP top-two gap Delta_12 (MolCLR 0.736 vs Uni-Mol 0.729)",
+   "source": "artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.mde_r0.bbbp",
+   "number": 0.141,
+   "meaning": "BBBP paired MDE at r=0",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.mde_r09.bbbp",
+   "number": 0.045,
+   "meaning": "BBBP paired MDE at r=0.9",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.mde_r078.bbbp",
+   "number": 0.066,
+   "meaning": "BBBP paired MDE at measured r=0.78",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); deep_r.json",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.short_r09.bbbp",
+   "number": 6.4,
+   "meaning": "BBBP shortfall MDE/margin at r=0.9",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.mde_cross_r.bbbp",
+   "number": 1.0,
+   "meaning": "BBBP r at which MDE equals the margin (Table 1 crossing column)",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.seed_sigma.bbbp",
+   "number": 0.012,
+   "meaning": "BBBP deep-model seed SD (mean over 4 architectures of SD over 5 seeds)",
+   "source": "artifact/gnn_matrix.json",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.p.bbbp.r078",
+   "number": 0.767,
+   "meaning": "BBBP two-sided paired p of top-two gap at r=0.78",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.z.bbbp.r078",
+   "number": 0.296,
+   "meaning": "BBBP paired z of top-two gap at r=0.78",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.p.bbbp.r090",
+   "number": 0.661,
+   "meaning": "BBBP two-sided paired p of top-two gap at r=0.9",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.z.bbbp.r090",
+   "number": 0.438,
+   "meaning": "BBBP paired z of top-two gap at r=0.9",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.p.bbbp.r095",
+   "number": 0.535,
+   "meaning": "BBBP two-sided paired p of top-two gap at r=0.95",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.z.bbbp.r095",
+   "number": 0.62,
+   "meaning": "BBBP paired z of top-two gap at r=0.95",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.se.clintox",
+   "number": 0.013,
+   "meaning": "ClinTox Table 1 SE of the task-averaged AUROC (molecule bootstrap, 2000 resamples)",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.margin.clintox",
+   "number": 0.013,
+   "meaning": "ClinTox top-two gap Delta_12 (MolCLR 0.932 vs Uni-Mol 0.919)",
+   "source": "artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.mde_r0.clintox",
+   "number": 0.052,
+   "meaning": "ClinTox paired MDE at r=0",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.mde_r09.clintox",
+   "number": 0.016,
+   "meaning": "ClinTox paired MDE at r=0.9",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.mde_r078.clintox",
+   "number": 0.024,
+   "meaning": "ClinTox paired MDE at measured r=0.78",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); deep_r.json",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.short_r09.clintox",
+   "number": 1.3,
+   "meaning": "ClinTox shortfall MDE/margin at r=0.9",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.mde_cross_r.clintox",
+   "number": 0.94,
+   "meaning": "ClinTox r at which MDE equals the margin (Table 1 crossing column)",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.seed_sigma.clintox",
+   "number": 0.018,
+   "meaning": "ClinTox deep-model seed SD (mean over 4 architectures of SD over 5 seeds)",
+   "source": "artifact/gnn_matrix.json",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.p.clintox.r078",
+   "number": 0.132,
+   "meaning": "ClinTox two-sided paired p of top-two gap at r=0.78",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.z.clintox.r078",
+   "number": 1.508,
+   "meaning": "ClinTox paired z of top-two gap at r=0.78",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.p.clintox.r090",
+   "number": 0.025,
+   "meaning": "ClinTox two-sided paired p of top-two gap at r=0.9",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.z.clintox.r090",
+   "number": 2.236,
+   "meaning": "ClinTox paired z of top-two gap at r=0.9",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.p.clintox.r095",
+   "number": 0.002,
+   "meaning": "ClinTox two-sided paired p of top-two gap at r=0.95",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.z.clintox.r095",
+   "number": 3.162,
+   "meaning": "ClinTox paired z of top-two gap at r=0.95",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.se.sider",
+   "number": 0.0184,
+   "meaning": "SIDER Table 1 SE of the task-averaged AUROC (molecule bootstrap, 2000 resamples)",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.margin.sider",
+   "number": 0.001,
+   "meaning": "SIDER top-two gap Delta_12 (GEM 0.672 vs ECFP 0.671)",
+   "source": "artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.mde_r0.sider",
+   "number": 0.073,
+   "meaning": "SIDER paired MDE at r=0",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.mde_r09.sider",
+   "number": 0.023,
+   "meaning": "SIDER paired MDE at r=0.9",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.mde_r078.sider",
+   "number": 0.034,
+   "meaning": "SIDER paired MDE at measured r=0.78",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); deep_r.json",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.short_r09.sider",
+   "number": 23.1,
+   "meaning": "SIDER shortfall MDE/margin at r=0.9",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.mde_cross_r.sider",
+   "number": 1.0,
+   "meaning": "SIDER r at which MDE equals the margin (Table 1 crossing column)",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.seed_sigma.sider",
+   "number": 0.016,
+   "meaning": "SIDER deep-model seed SD (mean over 4 architectures of SD over 5 seeds)",
+   "source": "artifact/gnn_matrix.json",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.p.sider.r078",
+   "number": 0.935,
+   "meaning": "SIDER two-sided paired p of top-two gap at r=0.78",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.z.sider.r078",
+   "number": 0.082,
+   "meaning": "SIDER paired z of top-two gap at r=0.78",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.p.sider.r090",
+   "number": 0.903,
+   "meaning": "SIDER two-sided paired p of top-two gap at r=0.9",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.z.sider.r090",
+   "number": 0.122,
+   "meaning": "SIDER paired z of top-two gap at r=0.9",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.p.sider.r095",
+   "number": 0.864,
+   "meaning": "SIDER two-sided paired p of top-two gap at r=0.95",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.z.sider.r095",
+   "number": 0.172,
+   "meaning": "SIDER paired z of top-two gap at r=0.95",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.se.tox21",
+   "number": 0.0153,
+   "meaning": "Tox21 Table 1 SE of the task-averaged AUROC (molecule bootstrap, 2000 resamples)",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.margin.tox21",
+   "number": 0.002,
+   "meaning": "Tox21 top-two gap Delta_12 (MolCLR 0.798 vs Uni-Mol 0.796)",
+   "source": "artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.mde_r0.tox21",
+   "number": 0.061,
+   "meaning": "Tox21 paired MDE at r=0",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.mde_r09.tox21",
+   "number": 0.019,
+   "meaning": "Tox21 paired MDE at r=0.9",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.mde_r078.tox21",
+   "number": 0.028,
+   "meaning": "Tox21 paired MDE at measured r=0.78",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); deep_r.json",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.short_r09.tox21",
+   "number": 9.6,
+   "meaning": "Tox21 shortfall MDE/margin at r=0.9",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.mde_cross_r.tox21",
+   "number": 1.0,
+   "meaning": "Tox21 r at which MDE equals the margin (Table 1 crossing column)",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.seed_sigma.tox21",
+   "number": 0.015,
+   "meaning": "Tox21 deep-model seed SD (mean over 4 architectures of SD over 5 seeds)",
+   "source": "artifact/gnn_matrix.json",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.p.tox21.r078",
+   "number": 0.844,
+   "meaning": "Tox21 two-sided paired p of top-two gap at r=0.78",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.z.tox21.r078",
+   "number": 0.197,
+   "meaning": "Tox21 paired z of top-two gap at r=0.78",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.p.tox21.r090",
+   "number": 0.77,
+   "meaning": "Tox21 two-sided paired p of top-two gap at r=0.9",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.z.tox21.r090",
+   "number": 0.292,
+   "meaning": "Tox21 paired z of top-two gap at r=0.9",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.p.tox21.r095",
+   "number": 0.679,
+   "meaning": "Tox21 two-sided paired p of top-two gap at r=0.95",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.z.tox21.r095",
+   "number": 0.413,
+   "meaning": "Tox21 paired z of top-two gap at r=0.95",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.se.hiv",
+   "number": 0.0245,
+   "meaning": "HIV Table 1 SE of the task-averaged AUROC (molecule bootstrap, 2000 resamples)",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.margin.hiv",
+   "number": 0.0,
+   "meaning": "HIV top-two gap Delta_12 (Uni-Mol 0.808 vs MOLTOP 0.808)",
+   "source": "artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.mde_r0.hiv",
+   "number": 0.097,
+   "meaning": "HIV paired MDE at r=0",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.mde_r09.hiv",
+   "number": 0.031,
+   "meaning": "HIV paired MDE at r=0.9",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.mde_r078.hiv",
+   "number": 0.046,
+   "meaning": "HIV paired MDE at measured r=0.78",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); deep_r.json",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.seed_sigma.hiv",
+   "number": 0.017,
+   "meaning": "HIV deep-model seed SD (mean over 4 architectures of SD over 5 seeds)",
+   "source": "artifact/gnn_matrix.json",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.p.hiv.r078",
+   "number": 1.0,
+   "meaning": "HIV two-sided paired p of top-two gap at r=0.78",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.z.hiv.r078",
+   "number": 0.0,
+   "meaning": "HIV paired z of top-two gap at r=0.78",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.p.hiv.r090",
+   "number": 1.0,
+   "meaning": "HIV two-sided paired p of top-two gap at r=0.9",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.z.hiv.r090",
+   "number": 0.0,
+   "meaning": "HIV paired z of top-two gap at r=0.9",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.p.hiv.r095",
+   "number": 1.0,
+   "meaning": "HIV two-sided paired p of top-two gap at r=0.95",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.z.hiv.r095",
+   "number": 0.0,
+   "meaning": "HIV paired z of top-two gap at r=0.95",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.clintox.r_cross_p05",
+   "number": 0.87,
+   "meaning": "ClinTox: r above which paired p < 0.05 (paper: r >= 0.87)",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.clintox.r_cross_p05_bonf6",
+   "number": 0.928,
+   "meaning": "ClinTox: r above which p < 0.05/6 (Bonferroni over six tasks)",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.clintox.mde_cross_r",
+   "number": 0.936,
+   "meaning": "ClinTox: r at which MDE = 0.013 gap (paper: caption r = 0.94)",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.clintox.p.r087",
+   "number": 0.0499,
+   "meaning": "ClinTox p at r=0.87",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.clintox.p.r093",
+   "number": 0.0075,
+   "meaning": "ClinTox p at r=0.93 (Bonferroni threshold 0.05/6=0.00833)",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.five_tasks.min_p_r_le_095",
+   "number": 0.535,
+   "meaning": "smallest p over the five non-ClinTox tasks at any r <= 0.95 (attained by BBBP at r=0.95); all > 0.5",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.r_cross_p05.bace",
+   "number": 0.9999,
+   "meaning": "BACE: r above which paired p < 0.05 (HIV: never, tied)",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.r_cross_p05.bbbp",
+   "number": 0.995,
+   "meaning": "BBBP: r above which paired p < 0.05 (HIV: never, tied)",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.r_cross_p05.sider",
+   "number": 0.9996,
+   "meaning": "SIDER: r above which paired p < 0.05 (HIV: never, tied)",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.r_cross_p05.tox21",
+   "number": 0.9978,
+   "meaning": "Tox21: r above which paired p < 0.05 (HIV: never, tied)",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  },
+  {
+   "id": "T1.r_cross_p05.hiv",
+   "number": "never (tie)",
+   "meaning": "HIV: r above which paired p < 0.05 (HIV: never, tied)",
+   "source": "artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two",
+   "script": "cr_table1_pvalues.py"
+  }
+ ],
+ "table": {
+  "BACE": {
+   "n_test": 152,
+   "margin": 0.001,
+   "se": 0.0306,
+   "mde_r0": 0.121,
+   "mde_r09": 0.038,
+   "mde_r078": 0.057,
+   "shortfall_r09": 38.3,
+   "mde_crossing_r": 1.0,
+   "seed_sigma": 0.015,
+   "z_r0.0": 0.023,
+   "p_r0.0": 0.9816,
+   "z_r0.5": 0.033,
+   "p_r0.5": 0.9739,
+   "z_r0.78": 0.049,
+   "p_r0.78": 0.9607,
+   "z_r0.87": 0.064,
+   "p_r0.87": 0.9489,
+   "z_r0.877": 0.066,
+   "p_r0.877": 0.9475,
+   "z_r0.9": 0.073,
+   "p_r0.9": 0.9417,
+   "z_r0.93": 0.087,
+   "p_r0.93": 0.9304,
+   "z_r0.95": 0.103,
+   "p_r0.95": 0.9177,
+   "r_cross_p05": 0.9998609948248393,
+   "r_cross_p05_bonf6": 0.9999232827789079,
+   "min_p_over_r_le_0.95": 0.9177
+  },
+  "BBBP": {
+   "n_test": 204,
+   "margin": 0.007,
+   "se": 0.0357,
+   "mde_r0": 0.141,
+   "mde_r09": 0.045,
+   "mde_r078": 0.066,
+   "shortfall_r09": 6.4,
+   "mde_crossing_r": 0.998,
+   "seed_sigma": 0.012,
+   "z_r0.0": 0.139,
+   "p_r0.0": 0.8897,
+   "z_r0.5": 0.196,
+   "p_r0.5": 0.8445,
+   "z_r0.78": 0.296,
+   "p_r0.78": 0.7675,
+   "z_r0.87": 0.385,
+   "p_r0.87": 0.7006,
+   "z_r0.877": 0.395,
+   "p_r0.877": 0.6926,
+   "z_r0.9": 0.438,
+   "p_r0.9": 0.6611,
+   "z_r0.93": 0.524,
+   "p_r0.93": 0.6002,
+   "z_r0.95": 0.62,
+   "p_r0.95": 0.5352,
+   "r_cross_p05": 0.9949958136942136,
+   "r_cross_p05_bonf6": 0.9972381800406829,
+   "min_p_over_r_le_0.95": 0.5352
+  },
+  "ClinTox": {
+   "n_test": 148,
+   "margin": 0.013,
+   "se": 0.013,
+   "mde_r0": 0.052,
+   "mde_r09": 0.016,
+   "mde_r078": 0.024,
+   "shortfall_r09": 1.3,
+   "mde_crossing_r": 0.936,
+   "seed_sigma": 0.018,
+   "z_r0.0": 0.707,
+   "p_r0.0": 0.4795,
+   "z_r0.5": 1.0,
+   "p_r0.5": 0.3173,
+   "z_r0.78": 1.508,
+   "p_r0.78": 0.1317,
+   "z_r0.87": 1.961,
+   "p_r0.87": 0.0499,
+   "z_r0.877": 2.016,
+   "p_r0.877": 0.0438,
+   "z_r0.9": 2.236,
+   "p_r0.9": 0.0253,
+   "z_r0.93": 2.673,
+   "p_r0.93": 0.0075,
+   "z_r0.95": 3.162,
+   "p_r0.95": 0.0016,
+   "r_cross_p05": 0.8698411141864971,
+   "r_cross_p05_bonf6": 0.9281650628581619,
+   "min_p_over_r_le_0.95": 0.0016
+  },
+  "SIDER": {
+   "n_test": 143,
+   "margin": 0.001,
+   "se": 0.0184,
+   "mde_r0": 0.073,
+   "mde_r09": 0.023,
+   "mde_r078": 0.034,
+   "shortfall_r09": 23.1,
+   "mde_crossing_r": 1.0,
+   "seed_sigma": 0.016,
+   "z_r0.0": 0.038,
+   "p_r0.0": 0.9693,
+   "z_r0.5": 0.054,
+   "p_r0.5": 0.9567,
+   "z_r0.78": 0.082,
+   "p_r0.78": 0.9347,
+   "z_r0.87": 0.107,
+   "p_r0.87": 0.9151,
+   "z_r0.877": 0.11,
+   "p_r0.877": 0.9127,
+   "z_r0.9": 0.122,
+   "p_r0.9": 0.9033,
+   "z_r0.93": 0.145,
+   "p_r0.93": 0.8845,
+   "z_r0.95": 0.172,
+   "p_r0.95": 0.8635,
+   "r_cross_p05": 0.999615551495116,
+   "r_cross_p05_bonf6": 0.9997878221374591,
+   "min_p_over_r_le_0.95": 0.8635
+  },
+  "Tox21": {
+   "n_test": 784,
+   "margin": 0.002,
+   "se": 0.0153,
+   "mde_r0": 0.061,
+   "mde_r09": 0.019,
+   "mde_r078": 0.028,
+   "shortfall_r09": 9.6,
+   "mde_crossing_r": 0.999,
+   "seed_sigma": 0.015,
+   "z_r0.0": 0.092,
+   "p_r0.0": 0.9264,
+   "z_r0.5": 0.131,
+   "p_r0.5": 0.896,
+   "z_r0.78": 0.197,
+   "p_r0.78": 0.8438,
+   "z_r0.87": 0.256,
+   "p_r0.87": 0.7977,
+   "z_r0.877": 0.264,
+   "p_r0.877": 0.7921,
+   "z_r0.9": 0.292,
+   "p_r0.9": 0.7701,
+   "z_r0.93": 0.349,
+   "p_r0.93": 0.7268,
+   "z_r0.95": 0.413,
+   "p_r0.95": 0.6793,
+   "r_cross_p05": 0.9977759171974283,
+   "r_cross_p05_bonf6": 0.9987725244625257,
+   "min_p_over_r_le_0.95": 0.6793
+  },
+  "HIV": {
+   "n_test": 4113,
+   "margin": 0.0,
+   "se": 0.0245,
+   "mde_r0": 0.097,
+   "mde_r09": 0.031,
+   "mde_r078": 0.046,
+   "shortfall_r09": null,
+   "mde_crossing_r": null,
+   "seed_sigma": 0.017,
+   "z_r0.0": 0.0,
+   "p_r0.0": 1.0,
+   "z_r0.5": 0.0,
+   "p_r0.5": 1.0,
+   "z_r0.78": 0.0,
+   "p_r0.78": 1.0,
+   "z_r0.87": 0.0,
+   "p_r0.87": 1.0,
+   "z_r0.877": 0.0,
+   "p_r0.877": 1.0,
+   "z_r0.9": 0.0,
+   "p_r0.9": 1.0,
+   "z_r0.93": 0.0,
+   "p_r0.93": 1.0,
+   "z_r0.95": 0.0,
+   "p_r0.95": 1.0,
+   "r_cross_p05": Infinity,
+   "r_cross_p05_bonf6": Infinity,
+   "min_p_over_r_le_0.95": 1.0
+  }
+ },
+ "se_unrounded": {
+  "BACE": 0.03081632653061225,
+  "BBBP": 0.0358418367346939,
+  "ClinTox": 0.012908163265306118,
+  "SIDER": 0.018367346938775526,
+  "Tox21": 0.015280612244897948,
+  "HIV": 0.024489795918367342
+ },
+ "r_meas": 0.78,
+ "r_reseed": 0.877,
+ "check": {
+  "five_tasks_p_gt_0.5_all_r_le_0.95": true,
+  "clintox_p_r078": 0.1317,
+  "clintox_p_r090": 0.0253
+ }
+}

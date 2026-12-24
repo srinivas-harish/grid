@@ -1,0 +1,75 @@
+{
+ "script": "cr_pooling.py",
+ "numbers": [
+  {
+   "id": "pool.n_pairs",
+   "number": 39,
+   "meaning": "model pairs with ten complete folds over tasks ['bace', 'bbbp', 'clintox', 'sider', 'tox21']",
+   "source": "artifact/followup/analysis_final2.json:cv.<task>.<pair>",
+   "script": "cr_pooling.py"
+  },
+  {
+   "id": "pool.mde_ratio.median",
+   "number": 3.4,
+   "meaning": "median shrinkage of the paired MDE, OGB single split / ten pooled folds (3.422; IQR 2.59-4.18)",
+   "source": "artifact/followup/analysis_final2.json:cv.<task>.<pair>.mde_ratio",
+   "script": "cr_pooling.py"
+  },
+  {
+   "id": "pool.mde_ratio.predicted",
+   "number": 3.2,
+   "meaning": "predicted shrinkage sqrt(10) (= sqrt(N_pooled/n_test) for ten equal folds)",
+   "source": "arithmetic",
+   "script": "cr_pooling.py"
+  },
+  {
+   "id": "pool.resolvable.pooled",
+   "number": 25,
+   "meaning": "pairs resolvable with ten folds pooled (|delta| >= pooled MDE)",
+   "source": "artifact/followup/analysis_final2.json:cv.<task>.<pair>.resolvable",
+   "script": "cr_pooling.py"
+  },
+  {
+   "id": "pool.resolvable.ogb",
+   "number": 7,
+   "meaning": "same pairs and deltas resolvable at the single-OGB-split MDE",
+   "source": "artifact/followup/analysis_final2.json:cv.<task>.<pair>.ogb_mde",
+   "script": "cr_pooling.py"
+  },
+  {
+   "id": "pool.resolvable.min_gap",
+   "number": 0.029,
+   "meaning": "smallest |gap| among pooled-resolvable pairs (0.0290)",
+   "source": "artifact/followup/analysis_final2.json:cv.<task>.<pair>.delta",
+   "script": "cr_pooling.py"
+  },
+  {
+   "id": "pool.small.n",
+   "number": 7,
+   "meaning": "pairs with |gap| < 0.01",
+   "source": "artifact/followup/analysis_final2.json:cv.<task>.<pair>.delta",
+   "script": "cr_pooling.py"
+  },
+  {
+   "id": "pool.small.resolvable",
+   "number": 0,
+   "meaning": "pairs with |gap| < 0.01 that become resolvable when pooled",
+   "source": "artifact/followup/analysis_final2.json:cv.<task>.<pair>.resolvable",
+   "script": "cr_pooling.py"
+  }
+ ],
+ "models": [
+  "chemberta2",
+  "ecfp_lgbm",
+  "molformer",
+  "qwen3",
+  "unimol"
+ ],
+ "per_task": {
+  "bace": 10,
+  "bbbp": 10,
+  "clintox": 10,
+  "sider": 6,
+  "tox21": 3
+ }
+}

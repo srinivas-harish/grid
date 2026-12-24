@@ -1,0 +1,80 @@
+{
+  "BBBP": {
+    "n_test": 204,
+    "point": 0.7268,
+    "ci_lo": 0.6567,
+    "ci_hi": 0.7972,
+    "incumbent_best": 0.729,
+    "incumbent_model": "Uni-Mol",
+    "ecfp_rf": 0.686,
+    "gem": 0.724,
+    "dmpnn": 0.71,
+    "note": "fingerprint-alone 0.734 > SOTA",
+    "verdict": "parity"
+  },
+  "BACE": {
+    "n_test": 152,
+    "point": 0.8456,
+    "ci_lo": 0.7825,
+    "ci_hi": 0.9033,
+    "incumbent_best": 0.857,
+    "incumbent_model": "Uni-Mol",
+    "ecfp_rf": 0.838,
+    "gem": 0.856,
+    "dmpnn": 0.809,
+    "note": "",
+    "verdict": "parity"
+  },
+  "ClinTox": {
+    "n_test": 148,
+    "point": 0.9842,
+    "ci_lo": 0.9494,
+    "ci_hi": 1.0,
+    "incumbent_best": 0.932,
+    "incumbent_model": "MolCLR",
+    "ecfp_rf": 0.717,
+    "gem": 0.901,
+    "dmpnn": 0.906,
+    "note": "fragile: 10 test positives",
+    "verdict": "CI-FLOOR WIN"
+  },
+  "SIDER": {
+    "n_test": 143,
+    "point": 0.6947,
+    "ci_lo": 0.6576,
+    "ci_hi": 0.7296,
+    "incumbent_best": 0.672,
+    "incumbent_model": "GEM",
+    "ecfp_rf": 0.671,
+    "gem": 0.672,
+    "dmpnn": 0.57,
+    "note": "+0.126 vs D-MPNN",
+    "verdict": "point-win"
+  },
+  "Tox21": {
+    "n_test": 784,
+    "point": 0.7991,
+    "ci_lo": 0.768,
+    "ci_hi": 0.8279,
+    "incumbent_best": 0.796,
+    "incumbent_model": "Uni-Mol",
+    "ecfp_rf": 0.728,
+    "gem": 0.781,
+    "dmpnn": 0.759,
+    "note": "",
+    "verdict": "point-win"
+  },
+  "HIV": {
+    "n_test": 4113,
+    "point": 0.787,
+    "ci_lo": 0.737,
+    "ci_hi": 0.833,
+    "incumbent_best": 0.808,
+    "incumbent_model": "Uni-Mol",
+    "ecfp_rf": 0.763,
+    "gem": 0.806,
+    "dmpnn": 0.771,
+    "note": "GPU; pos-weight fixed; equal-avg reaches 0.799",
+    "verdict": "parity"
+  }
+}

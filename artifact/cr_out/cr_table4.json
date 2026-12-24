@@ -1,0 +1,1178 @@
+{
+ "script": "cr_table4.py",
+ "numbers": [
+  {
+   "id": "T4.molhiv.n_pos",
+   "number": 130,
+   "meaning": "OGB ogbg-molhiv test positives",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from ogb.stanford.edu leaderboard",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.molhiv.n_neg",
+   "number": 3983,
+   "meaning": "OGB ogbg-molhiv test negatives",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from ogb.stanford.edu leaderboard",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.molhiv.auroc",
+   "number": 0.8476,
+   "meaning": "OGB ogbg-molhiv AUROC level (top entry; second 0.8475)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from ogb.stanford.edu leaderboard",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.molhiv.margin",
+   "number": 0.0001,
+   "meaning": "OGB ogbg-molhiv top-two margin",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from ogb.stanford.edu leaderboard",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.molhiv.estimand",
+   "number": "OGB ogbg-molhiv: single binary label, inhibition of HIV replication (molecule-level)",
+   "meaning": "OGB ogbg-molhiv estimand",
+   "source": "artifact/screen_estimands.json (from refs/cross_benchmark_screen.md)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.molhiv.source",
+   "number": "ogb.stanford.edu leaderboard",
+   "meaning": "OGB ogbg-molhiv primary source of n_test, n_pos, n_neg, best, second, margin",
+   "source": "artifact/refs/cross_benchmark_screen.md:source column",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.molhiv.short_r090",
+   "number": 268.8,
+   "meaning": "OGB ogbg-molhiv shortfall MDE/margin at r=0.9 (268.787; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.molhiv.short_r095",
+   "number": 190.1,
+   "meaning": "OGB ogbg-molhiv shortfall MDE/margin at r=0.95 (190.061; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.molhiv.short_r099",
+   "number": 85.0,
+   "meaning": "OGB ogbg-molhiv shortfall MDE/margin at r=0.99 (84.998; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.chexpert.n_pos",
+   "number": 153,
+   "meaning": "CheXpert (Atelectasis) test positives",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from stanfordmlgroup CheXpert LB",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.chexpert.n_neg",
+   "number": 347,
+   "meaning": "CheXpert (Atelectasis) test negatives",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from stanfordmlgroup CheXpert LB",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.chexpert.auroc",
+   "number": 0.93,
+   "meaning": "CheXpert (Atelectasis) AUROC level (top entry; second 0.93)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from stanfordmlgroup CheXpert LB",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.chexpert.margin",
+   "number": 0.001,
+   "meaning": "CheXpert (Atelectasis) top-two margin",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from stanfordmlgroup CheXpert LB",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.chexpert.estimand",
+   "number": "CheXpert: Atelectasis observation on chest radiographs (study-level); the leaderboard score is the mean AUROC over 5 observations, the class counts and variance are Atelectasis's",
+   "meaning": "CheXpert (Atelectasis) estimand",
+   "source": "artifact/screen_estimands.json (from refs/cross_benchmark_screen.md)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.chexpert.source",
+   "number": "stanfordmlgroup CheXpert LB",
+   "meaning": "CheXpert (Atelectasis) primary source of n_test, n_pos, n_neg, best, second, margin",
+   "source": "artifact/refs/cross_benchmark_screen.md:source column",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.chexpert.short_r090",
+   "number": 18.5,
+   "meaning": "CheXpert (Atelectasis) shortfall MDE/margin at r=0.9 (18.493; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.chexpert.short_r095",
+   "number": 13.1,
+   "meaning": "CheXpert (Atelectasis) shortfall MDE/margin at r=0.95 (13.076; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.chexpert.short_r099",
+   "number": 5.8,
+   "meaning": "CheXpert (Atelectasis) shortfall MDE/margin at r=0.99 (5.848; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.camelyon16.n_pos",
+   "number": 49,
+   "meaning": "CAMELYON16 test positives",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from camelyon16 grand-challenge",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.camelyon16.n_neg",
+   "number": 80,
+   "meaning": "CAMELYON16 test negatives",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from camelyon16 grand-challenge",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.camelyon16.auroc",
+   "number": 0.9935,
+   "meaning": "CAMELYON16 AUROC level (top entry; second 0.9763)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from camelyon16 grand-challenge",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.camelyon16.margin",
+   "number": 0.0172,
+   "meaning": "CAMELYON16 top-two margin",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from camelyon16 grand-challenge",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.camelyon16.estimand",
+   "number": "CAMELYON16: slide-level lymph-node metastasis, tumor vs normal whole-slide image",
+   "meaning": "CAMELYON16 estimand",
+   "source": "artifact/screen_estimands.json (from refs/cross_benchmark_screen.md)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.camelyon16.source",
+   "number": "camelyon16 grand-challenge",
+   "meaning": "CAMELYON16 primary source of n_test, n_pos, n_neg, best, second, margin",
+   "source": "artifact/refs/cross_benchmark_screen.md:source column",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.camelyon16.short_r090",
+   "number": 0.6,
+   "meaning": "CAMELYON16 shortfall MDE/margin at r=0.9 (0.596; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.camelyon16.short_r095",
+   "number": 0.42,
+   "meaning": "CAMELYON16 shortfall MDE/margin at r=0.95 (0.422; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.camelyon16.short_r099",
+   "number": 0.19,
+   "meaning": "CAMELYON16 shortfall MDE/margin at r=0.99 (0.189; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.mimic_ihm.n_pos",
+   "number": 428,
+   "meaning": "MIMIC-III IHM test positives",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from Harutyunyan 2019 arXiv1703.07771",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.mimic_ihm.n_neg",
+   "number": 2808,
+   "meaning": "MIMIC-III IHM test negatives",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from Harutyunyan 2019 arXiv1703.07771",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.mimic_ihm.auroc",
+   "number": 0.8629,
+   "meaning": "MIMIC-III IHM AUROC level (top entry; second 0.8571)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from Harutyunyan 2019 arXiv1703.07771",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.mimic_ihm.margin",
+   "number": 0.0058,
+   "meaning": "MIMIC-III IHM top-two margin",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from Harutyunyan 2019 arXiv1703.07771",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.mimic_ihm.estimand",
+   "number": "MIMIC-III IHM: in-hospital mortality of an ICU stay (single binary label); n_pos from the stated 13.23% positive rate",
+   "meaning": "MIMIC-III IHM estimand",
+   "source": "artifact/screen_estimands.json (from refs/cross_benchmark_screen.md)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.mimic_ihm.source",
+   "number": "Harutyunyan 2019 arXiv1703.07771",
+   "meaning": "MIMIC-III IHM primary source of n_test, n_pos, n_neg, best, second, margin",
+   "source": "artifact/refs/cross_benchmark_screen.md:source column",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.mimic_ihm.short_r090",
+   "number": 2.5,
+   "meaning": "MIMIC-III IHM shortfall MDE/margin at r=0.9 (2.493; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.mimic_ihm.short_r095",
+   "number": 1.8,
+   "meaning": "MIMIC-III IHM shortfall MDE/margin at r=0.95 (1.763; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.mimic_ihm.short_r099",
+   "number": 0.79,
+   "meaning": "MIMIC-III IHM shortfall MDE/margin at r=0.99 (0.788; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.isic2017.n_pos",
+   "number": 117,
+   "meaning": "ISIC 2017 (melanoma) test positives",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from Codella 2017 arXiv1710.05006",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.isic2017.n_neg",
+   "number": 483,
+   "meaning": "ISIC 2017 (melanoma) test negatives",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from Codella 2017 arXiv1710.05006",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.isic2017.auroc",
+   "number": 0.911,
+   "meaning": "ISIC 2017 (melanoma) AUROC level (top entry; second 0.91)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from Codella 2017 arXiv1710.05006",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.isic2017.margin",
+   "number": 0.001,
+   "meaning": "ISIC 2017 (melanoma) top-two margin",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from Codella 2017 arXiv1710.05006",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.isic2017.estimand",
+   "number": "ISIC 2017: melanoma vs other lesions (dermoscopic image); the leaderboard score is the mean over 2 tasks, the class counts and variance are melanoma's",
+   "meaning": "ISIC 2017 (melanoma) estimand",
+   "source": "artifact/screen_estimands.json (from refs/cross_benchmark_screen.md)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.isic2017.source",
+   "number": "Codella 2017 arXiv1710.05006",
+   "meaning": "ISIC 2017 (melanoma) primary source of n_test, n_pos, n_neg, best, second, margin",
+   "source": "artifact/refs/cross_benchmark_screen.md:source column",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.isic2017.short_r090",
+   "number": 23.3,
+   "meaning": "ISIC 2017 (melanoma) shortfall MDE/margin at r=0.9 (23.262; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.isic2017.short_r095",
+   "number": 16.4,
+   "meaning": "ISIC 2017 (melanoma) shortfall MDE/margin at r=0.95 (16.449; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.isic2017.short_r099",
+   "number": 7.4,
+   "meaning": "ISIC 2017 (melanoma) shortfall MDE/margin at r=0.99 (7.356; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.herg.n_pos",
+   "number": 97,
+   "meaning": "TDC hERG test positives",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.herg.n_neg",
+   "number": 35,
+   "meaning": "TDC hERG test negatives",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.herg.auroc",
+   "number": 0.88,
+   "meaning": "TDC hERG AUROC level (top entry; second 0.875)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.herg.margin",
+   "number": 0.005,
+   "meaning": "TDC hERG top-two margin",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.herg.estimand",
+   "number": "TDC hERG: hERG channel blockade (single binary label, molecule-level)",
+   "meaning": "TDC hERG estimand",
+   "source": "artifact/screen_estimands.json (from refs/cross_benchmark_screen.md)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.herg.source",
+   "number": "tdcommons.ai admet_group",
+   "meaning": "TDC hERG primary source of n_test, n_pos, n_neg, best, second, margin",
+   "source": "artifact/refs/cross_benchmark_screen.md:source column",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.herg.short_r090",
+   "number": 7.3,
+   "meaning": "TDC hERG shortfall MDE/margin at r=0.9 (7.289; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.herg.short_r095",
+   "number": 5.2,
+   "meaning": "TDC hERG shortfall MDE/margin at r=0.95 (5.154; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.herg.short_r099",
+   "number": 2.3,
+   "meaning": "TDC hERG shortfall MDE/margin at r=0.99 (2.305; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.ames.n_pos",
+   "number": 870,
+   "meaning": "TDC Ames test positives",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.ames.n_neg",
+   "number": 587,
+   "meaning": "TDC Ames test negatives",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.ames.auroc",
+   "number": 0.871,
+   "meaning": "TDC Ames AUROC level (top entry; second 0.87)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.ames.margin",
+   "number": 0.001,
+   "meaning": "TDC Ames top-two margin",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.ames.estimand",
+   "number": "TDC Ames: Ames mutagenicity (single binary label, molecule-level)",
+   "meaning": "TDC Ames estimand",
+   "source": "artifact/screen_estimands.json (from refs/cross_benchmark_screen.md)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.ames.source",
+   "number": "tdcommons.ai admet_group",
+   "meaning": "TDC Ames primary source of n_test, n_pos, n_neg, best, second, margin",
+   "source": "artifact/refs/cross_benchmark_screen.md:source column",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.ames.short_r090",
+   "number": 11.4,
+   "meaning": "TDC Ames shortfall MDE/margin at r=0.9 (11.351; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.ames.short_r095",
+   "number": 8.0,
+   "meaning": "TDC Ames shortfall MDE/margin at r=0.95 (8.027; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.ames.short_r099",
+   "number": 3.6,
+   "meaning": "TDC Ames shortfall MDE/margin at r=0.99 (3.590; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.bbb.n_pos",
+   "number": 328,
+   "meaning": "TDC BBB_Martins test positives",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.bbb.n_neg",
+   "number": 78,
+   "meaning": "TDC BBB_Martins test negatives",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.bbb.auroc",
+   "number": 0.924,
+   "meaning": "TDC BBB_Martins AUROC level (top entry; second 0.92)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.bbb.margin",
+   "number": 0.004,
+   "meaning": "TDC BBB_Martins top-two margin",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.bbb.estimand",
+   "number": "TDC BBB_Martins: blood-brain-barrier penetration (single binary label, molecule-level)",
+   "meaning": "TDC BBB_Martins estimand",
+   "source": "artifact/screen_estimands.json (from refs/cross_benchmark_screen.md)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.bbb.source",
+   "number": "tdcommons.ai admet_group",
+   "meaning": "TDC BBB_Martins primary source of n_test, n_pos, n_neg, best, second, margin",
+   "source": "artifact/refs/cross_benchmark_screen.md:source column",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.bbb.short_r090",
+   "number": 4.1,
+   "meaning": "TDC BBB_Martins shortfall MDE/margin at r=0.9 (4.056; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.bbb.short_r095",
+   "number": 2.9,
+   "meaning": "TDC BBB_Martins shortfall MDE/margin at r=0.95 (2.868; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.bbb.short_r099",
+   "number": 1.3,
+   "meaning": "TDC BBB_Martins shortfall MDE/margin at r=0.99 (1.282; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.dili.n_pos",
+   "number": 50,
+   "meaning": "TDC DILI test positives",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.dili.n_neg",
+   "number": 46,
+   "meaning": "TDC DILI test negatives",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.dili.auroc",
+   "number": 0.956,
+   "meaning": "TDC DILI AUROC level (top entry; second 0.925)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.dili.margin",
+   "number": 0.031,
+   "meaning": "TDC DILI top-two margin",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.dili.estimand",
+   "number": "TDC DILI: drug-induced liver injury (single binary label, molecule-level)",
+   "meaning": "TDC DILI estimand",
+   "source": "artifact/screen_estimands.json (from refs/cross_benchmark_screen.md)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.dili.source",
+   "number": "tdcommons.ai admet_group",
+   "meaning": "TDC DILI primary source of n_test, n_pos, n_neg, best, second, margin",
+   "source": "artifact/refs/cross_benchmark_screen.md:source column",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.dili.short_r090",
+   "number": 0.87,
+   "meaning": "TDC DILI shortfall MDE/margin at r=0.9 (0.865; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.dili.short_r095",
+   "number": 0.61,
+   "meaning": "TDC DILI shortfall MDE/margin at r=0.95 (0.612; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.dili.short_r099",
+   "number": 0.27,
+   "meaning": "TDC DILI shortfall MDE/margin at r=0.99 (0.274; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.pgp.n_pos",
+   "number": 124,
+   "meaning": "TDC Pgp_Broccatelli test positives",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.pgp.n_neg",
+   "number": 121,
+   "meaning": "TDC Pgp_Broccatelli test negatives",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.pgp.auroc",
+   "number": 0.938,
+   "meaning": "TDC Pgp_Broccatelli AUROC level (top entry; second 0.935)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.pgp.margin",
+   "number": 0.003,
+   "meaning": "TDC Pgp_Broccatelli top-two margin",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.pgp.estimand",
+   "number": "TDC Pgp_Broccatelli: P-glycoprotein inhibition (single binary label, molecule-level)",
+   "meaning": "TDC Pgp_Broccatelli estimand",
+   "source": "artifact/screen_estimands.json (from refs/cross_benchmark_screen.md)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.pgp.source",
+   "number": "tdcommons.ai admet_group",
+   "meaning": "TDC Pgp_Broccatelli primary source of n_test, n_pos, n_neg, best, second, margin",
+   "source": "artifact/refs/cross_benchmark_screen.md:source column",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.pgp.short_r090",
+   "number": 6.7,
+   "meaning": "TDC Pgp_Broccatelli shortfall MDE/margin at r=0.9 (6.693; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.pgp.short_r095",
+   "number": 4.7,
+   "meaning": "TDC Pgp_Broccatelli shortfall MDE/margin at r=0.95 (4.733; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.pgp.short_r099",
+   "number": 2.1,
+   "meaning": "TDC Pgp_Broccatelli shortfall MDE/margin at r=0.99 (2.117; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.bioav.n_pos",
+   "number": 97,
+   "meaning": "TDC Bioavailability_Ma test positives",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.bioav.n_neg",
+   "number": 31,
+   "meaning": "TDC Bioavailability_Ma test negatives",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.bioav.auroc",
+   "number": 0.942,
+   "meaning": "TDC Bioavailability_Ma AUROC level (top entry; second 0.938)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.bioav.margin",
+   "number": 0.004,
+   "meaning": "TDC Bioavailability_Ma top-two margin",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.bioav.estimand",
+   "number": "TDC Bioavailability_Ma: oral bioavailability (single binary label, molecule-level)",
+   "meaning": "TDC Bioavailability_Ma estimand",
+   "source": "artifact/screen_estimands.json (from refs/cross_benchmark_screen.md)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.bioav.source",
+   "number": "tdcommons.ai admet_group",
+   "meaning": "TDC Bioavailability_Ma primary source of n_test, n_pos, n_neg, best, second, margin",
+   "source": "artifact/refs/cross_benchmark_screen.md:source column",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.bioav.short_r090",
+   "number": 6.1,
+   "meaning": "TDC Bioavailability_Ma shortfall MDE/margin at r=0.9 (6.091; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.bioav.short_r095",
+   "number": 4.3,
+   "meaning": "TDC Bioavailability_Ma shortfall MDE/margin at r=0.95 (4.307; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.bioav.short_r099",
+   "number": 1.9,
+   "meaning": "TDC Bioavailability_Ma shortfall MDE/margin at r=0.99 (1.926; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.hia.n_pos",
+   "number": 90,
+   "meaning": "TDC HIA_Hou test positives",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.hia.n_neg",
+   "number": 27,
+   "meaning": "TDC HIA_Hou test negatives",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.hia.auroc",
+   "number": 0.993,
+   "meaning": "TDC HIA_Hou AUROC level (top entry; second 0.99)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.hia.margin",
+   "number": 0.003,
+   "meaning": "TDC HIA_Hou top-two margin",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.hia.estimand",
+   "number": "TDC HIA_Hou: human intestinal absorption (single binary label, molecule-level)",
+   "meaning": "TDC HIA_Hou estimand",
+   "source": "artifact/screen_estimands.json (from refs/cross_benchmark_screen.md)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.hia.source",
+   "number": "tdcommons.ai admet_group",
+   "meaning": "TDC HIA_Hou primary source of n_test, n_pos, n_neg, best, second, margin",
+   "source": "artifact/refs/cross_benchmark_screen.md:source column",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.hia.short_r090",
+   "number": 2.7,
+   "meaning": "TDC HIA_Hou shortfall MDE/margin at r=0.9 (2.696; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.hia.short_r095",
+   "number": 1.9,
+   "meaning": "TDC HIA_Hou shortfall MDE/margin at r=0.95 (1.907; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.hia.short_r099",
+   "number": 0.85,
+   "meaning": "TDC HIA_Hou shortfall MDE/margin at r=0.99 (0.853; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.criteo.n_pos",
+   "number": 2184000,
+   "meaning": "Criteo (CTR) test positives",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from BARS/FuxiCTR openbenchmark.github.io/BARS",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.criteo.n_neg",
+   "number": 6216000,
+   "meaning": "Criteo (CTR) test negatives",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from BARS/FuxiCTR openbenchmark.github.io/BARS",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.criteo.auroc",
+   "number": 0.814,
+   "meaning": "Criteo (CTR) AUROC level (top entry; second 0.813)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from BARS/FuxiCTR openbenchmark.github.io/BARS",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.criteo.margin",
+   "number": 0.001,
+   "meaning": "Criteo (CTR) top-two margin",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from BARS/FuxiCTR openbenchmark.github.io/BARS",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.criteo.estimand",
+   "number": "Criteo: display-ad click-through (click vs no click, impression-level); positive control",
+   "meaning": "Criteo (CTR) estimand",
+   "source": "artifact/screen_estimands.json (from refs/cross_benchmark_screen.md)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.criteo.source",
+   "number": "BARS/FuxiCTR openbenchmark.github.io/BARS",
+   "meaning": "Criteo (CTR) primary source of n_test, n_pos, n_neg, best, second, margin",
+   "source": "artifact/refs/cross_benchmark_screen.md:source column",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.criteo.short_r090",
+   "number": 0.23,
+   "meaning": "Criteo (CTR) shortfall MDE/margin at r=0.9 (0.234; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.criteo.short_r095",
+   "number": 0.17,
+   "meaning": "Criteo (CTR) shortfall MDE/margin at r=0.95 (0.166; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.criteo.short_r099",
+   "number": 0.07,
+   "meaning": "Criteo (CTR) shortfall MDE/margin at r=0.99 (0.074; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.higgs.n_pos",
+   "number": 265000,
+   "meaning": "HIGGS (deep vs shallow) test positives",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from UCI HIGGS; Baldi 2014 arXiv1402.4735",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.higgs.n_neg",
+   "number": 235000,
+   "meaning": "HIGGS (deep vs shallow) test negatives",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from UCI HIGGS; Baldi 2014 arXiv1402.4735",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.higgs.auroc",
+   "number": 0.84,
+   "meaning": "HIGGS (deep vs shallow) AUROC level (top entry; second 0.786)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from UCI HIGGS; Baldi 2014 arXiv1402.4735",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.higgs.margin",
+   "number": 0.0535,
+   "meaning": "HIGGS (deep vs shallow) top-two margin",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]; scalars from UCI HIGGS; Baldi 2014 arXiv1402.4735",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.higgs.estimand",
+   "number": "HIGGS: signal (Higgs-boson process) vs background collision event; deep vs shallow MLP trained here; positive control",
+   "meaning": "HIGGS (deep vs shallow) estimand",
+   "source": "artifact/screen_estimands.json (from refs/cross_benchmark_screen.md)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.higgs.source",
+   "number": "UCI HIGGS; Baldi 2014 arXiv1402.4735",
+   "meaning": "HIGGS (deep vs shallow) primary source of n_test, n_pos, n_neg, best, second, margin",
+   "source": "artifact/refs/cross_benchmark_screen.md:source column",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.higgs.short_r090",
+   "number": 0.01,
+   "meaning": "HIGGS (deep vs shallow) shortfall MDE/margin at r=0.9 (0.013; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.higgs.short_r095",
+   "number": 0.01,
+   "meaning": "HIGGS (deep vs shallow) shortfall MDE/margin at r=0.95 (0.009; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.higgs.short_r099",
+   "number": 0.0,
+   "meaning": "HIGGS (deep vs shallow) shortfall MDE/margin at r=0.99 (0.004; >1 = unresolvable)",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.n_unresolvable.r090",
+   "number": 10,
+   "meaning": "of the 12 screened leaderboards, number unresolvable at r=0.9",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.n_unresolvable.r095",
+   "number": 10,
+   "meaning": "of the 12 screened leaderboards, number unresolvable at r=0.95",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]",
+   "script": "cr_table4.py"
+  },
+  {
+   "id": "T4.n_unresolvable.r099",
+   "number": 8,
+   "meaning": "of the 12 screened leaderboards, number unresolvable at r=0.99",
+   "source": "artifact/screen_table.json:rows_at_r0.9[id]",
+   "script": "cr_table4.py"
+  }
+ ],
+ "rows": [
+  {
+   "id": "molhiv",
+   "name": "OGB ogbg-molhiv",
+   "domain": "molecular",
+   "n_test": 4113,
+   "n_pos": 130,
+   "n_neg": 3983,
+   "auroc_top": 0.8476,
+   "auroc_second": 0.8475,
+   "margin": 0.0001,
+   "mde_r09": 0.026878701986336656,
+   "short_r090": 268.78701986336654,
+   "short_r095": 190.0611244403098,
+   "short_r099": 84.99791882571589,
+   "estimand": "OGB ogbg-molhiv: single binary label, inhibition of HIV replication (molecule-level)",
+   "scalar_source": "ogb.stanford.edu leaderboard",
+   "caveat": "-",
+   "printed_screen_tex": null
+  },
+  {
+   "id": "chexpert",
+   "name": "CheXpert (Atelectasis)",
+   "domain": "imaging",
+   "n_test": 500,
+   "n_pos": 153,
+   "n_neg": 347,
+   "auroc_top": 0.93,
+   "auroc_second": 0.93,
+   "margin": 0.001,
+   "mde_r09": 0.01849290289209887,
+   "short_r090": 18.492902892098865,
+   "short_r095": 13.076457038827431,
+   "short_r099": 5.8479693687347485,
+   "estimand": "CheXpert: Atelectasis observation on chest radiographs (study-level); the leaderboard score is the mean AUROC over 5 observations, the class counts and variance are Atelectasis's",
+   "scalar_source": "stanfordmlgroup CheXpert LB",
+   "caveat": "mean-over-5-conditions; using Atelectasis condition",
+   "printed_screen_tex": null
+  },
+  {
+   "id": "camelyon16",
+   "name": "CAMELYON16",
+   "domain": "histopath",
+   "n_test": 129,
+   "n_pos": 49,
+   "n_neg": 80,
+   "auroc_top": 0.9935,
+   "auroc_second": 0.9763,
+   "margin": 0.0172,
+   "mde_r09": 0.010256832137359199,
+   "short_r090": 0.5963274498464649,
+   "short_r095": 0.4216671835941164,
+   "short_r099": 0.1885752972794657,
+   "estimand": "CAMELYON16: slide-level lymph-node metastasis, tumor vs normal whole-slide image",
+   "scalar_source": "camelyon16 grand-challenge",
+   "caveat": "-",
+   "printed_screen_tex": null
+  },
+  {
+   "id": "mimic_ihm",
+   "name": "MIMIC-III IHM",
+   "domain": "clinical",
+   "n_test": 3236,
+   "n_pos": 428,
+   "n_neg": 2808,
+   "auroc_top": 0.8629,
+   "auroc_second": 0.8571,
+   "margin": 0.0058,
+   "mde_r09": 0.014457625054001609,
+   "short_r090": 2.4926939748278634,
+   "short_r095": 1.7626008130236324,
+   "short_r099": 0.7882590470234478,
+   "estimand": "MIMIC-III IHM: in-hospital mortality of an ICU stay (single binary label); n_pos from the stated 13.23% positive rate",
+   "scalar_source": "Harutyunyan 2019 arXiv1703.07771",
+   "caveat": "n_pos from stated 13.23%; authors: \"most differences not significant... small test set\"",
+   "printed_screen_tex": null
+  },
+  {
+   "id": "isic2017",
+   "name": "ISIC 2017 (melanoma)",
+   "domain": "imaging",
+   "n_test": 600,
+   "n_pos": 117,
+   "n_neg": 483,
+   "auroc_top": 0.911,
+   "auroc_second": 0.91,
+   "margin": 0.001,
+   "mde_r09": 0.02326183197894323,
+   "short_r090": 23.261831978943224,
+   "short_r095": 16.44859913513285,
+   "short_r099": 7.356037160160261,
+   "estimand": "ISIC 2017: melanoma vs other lesions (dermoscopic image); the leaderboard score is the mean over 2 tasks, the class counts and variance are melanoma's",
+   "scalar_source": "Codella 2017 arXiv1710.05006",
+   "caveat": "mean-over-2-tasks; using melanoma",
+   "printed_screen_tex": null
+  },
+  {
+   "id": "herg",
+   "name": "TDC hERG",
+   "domain": "molecular",
+   "n_test": 132,
+   "n_pos": 97,
+   "n_neg": 35,
+   "auroc_top": 0.88,
+   "auroc_second": 0.875,
+   "margin": 0.005,
+   "mde_r09": 0.036443510945792554,
+   "short_r090": 7.288702189158511,
+   "short_r095": 5.15389074400322,
+   "short_r099": 2.304890010439633,
+   "estimand": "TDC hERG: hERG channel blockade (single binary label, molecule-level)",
+   "scalar_source": "tdcommons.ai admet_group",
+   "caveat": "-",
+   "printed_screen_tex": null
+  },
+  {
+   "id": "ames",
+   "name": "TDC Ames",
+   "domain": "molecular",
+   "n_test": 1457,
+   "n_pos": 870,
+   "n_neg": 587,
+   "auroc_top": 0.871,
+   "auroc_second": 0.87,
+   "margin": 0.001,
+   "mde_r09": 0.011351450492825287,
+   "short_r090": 11.351450492825286,
+   "short_r095": 8.02668761978014,
+   "short_r099": 3.5896438303968754,
+   "estimand": "TDC Ames: Ames mutagenicity (single binary label, molecule-level)",
+   "scalar_source": "tdcommons.ai admet_group",
+   "caveat": "-",
+   "printed_screen_tex": null
+  },
+  {
+   "id": "bbb",
+   "name": "TDC BBB_Martins",
+   "domain": "molecular",
+   "n_test": 406,
+   "n_pos": 328,
+   "n_neg": 78,
+   "auroc_top": 0.924,
+   "auroc_second": 0.92,
+   "margin": 0.004,
+   "mde_r09": 0.016222291621319957,
+   "short_r090": 4.0555729053299885,
+   "short_r095": 2.8677231029552646,
+   "short_r099": 1.28248475977092,
+   "estimand": "TDC BBB_Martins: blood-brain-barrier penetration (single binary label, molecule-level)",
+   "scalar_source": "tdcommons.ai admet_group",
+   "caveat": "-",
+   "printed_screen_tex": null
+  },
+  {
+   "id": "dili",
+   "name": "TDC DILI",
+   "domain": "molecular",
+   "n_test": 96,
+   "n_pos": 50,
+   "n_neg": 46,
+   "auroc_top": 0.956,
+   "auroc_second": 0.925,
+   "margin": 0.031,
+   "mde_r09": 0.026822055821824495,
+   "short_r090": 0.8652276071556286,
+   "short_r095": 0.6118083082895556,
+   "short_r099": 0.27360899330691885,
+   "estimand": "TDC DILI: drug-induced liver injury (single binary label, molecule-level)",
+   "scalar_source": "tdcommons.ai admet_group",
+   "caveat": "largest margin in screen",
+   "printed_screen_tex": null
+  },
+  {
+   "id": "pgp",
+   "name": "TDC Pgp_Broccatelli",
+   "domain": "molecular",
+   "n_test": 245,
+   "n_pos": 124,
+   "n_neg": 121,
+   "auroc_top": 0.938,
+   "auroc_second": 0.935,
+   "margin": 0.003,
+   "mde_r09": 0.020079019549962895,
+   "short_r090": 6.693006516654297,
+   "short_r095": 4.732670294452009,
+   "short_r099": 2.116514498697728,
+   "estimand": "TDC Pgp_Broccatelli: P-glycoprotein inhibition (single binary label, molecule-level)",
+   "scalar_source": "tdcommons.ai admet_group",
+   "caveat": "-",
+   "printed_screen_tex": null
+  },
+  {
+   "id": "bioav",
+   "name": "TDC Bioavailability_Ma",
+   "domain": "molecular",
+   "n_test": 128,
+   "n_pos": 97,
+   "n_neg": 31,
+   "auroc_top": 0.942,
+   "auroc_second": 0.938,
+   "margin": 0.004,
+   "mde_r09": 0.024365613912442,
+   "short_r090": 6.091403478110498,
+   "short_r095": 4.307272706315258,
+   "short_r099": 1.9262709137900809,
+   "estimand": "TDC Bioavailability_Ma: oral bioavailability (single binary label, molecule-level)",
+   "scalar_source": "tdcommons.ai admet_group",
+   "caveat": "-",
+   "printed_screen_tex": null
+  },
+  {
+   "id": "hia",
+   "name": "TDC HIA_Hou",
+   "domain": "molecular",
+   "n_test": 117,
+   "n_pos": 90,
+   "n_neg": 27,
+   "auroc_top": 0.993,
+   "auroc_second": 0.99,
+   "margin": 0.003,
+   "mde_r09": 0.00808935633916671,
+   "short_r090": 2.696452113055569,
+   "short_r095": 1.906679574286389,
+   "short_r099": 0.8526930278829452,
+   "estimand": "TDC HIA_Hou: human intestinal absorption (single binary label, molecule-level)",
+   "scalar_source": "tdcommons.ai admet_group",
+   "caveat": "-",
+   "printed_screen_tex": null
+  },
+  {
+   "id": "criteo",
+   "name": "Criteo (CTR)",
+   "domain": "recsys",
+   "n_test": 8400000,
+   "n_pos": 2184000,
+   "n_neg": 6216000,
+   "auroc_top": 0.814,
+   "auroc_second": 0.813,
+   "margin": 0.001,
+   "mde_r09": 0.0002341559132530695,
+   "short_r090": 0.23415591325306948,
+   "short_r095": 0.16557323411617447,
+   "short_r099": 0.0740466013476507,
+   "estimand": "Criteo: display-ad click-through (click vs no click, impression-level); positive control",
+   "scalar_source": "BARS/FuxiCTR openbenchmark.github.io/BARS",
+   "caveat": "positive control; 0.001 is the field's stated significance convention; ~26% click rate",
+   "printed_screen_tex": null
+  },
+  {
+   "id": "higgs",
+   "name": "HIGGS (deep vs shallow)",
+   "domain": "physics",
+   "n_test": 500000,
+   "n_pos": 265000,
+   "n_neg": 235000,
+   "auroc_top": 0.84,
+   "auroc_second": 0.786,
+   "margin": 0.0535,
+   "mde_r09": 0.0006980611931881138,
+   "short_r090": 0.013047872769871285,
+   "short_r095": 0.009226239315635291,
+   "short_r099": 0.00412609965728833,
+   "estimand": "HIGGS: signal (Higgs-boson process) vs background collision event; deep vs shallow MLP trained here; positive control",
+   "scalar_source": "UCI HIGGS; Baldi 2014 arXiv1402.4735",
+   "caveat": "positive control; deep MLP vs shallow MLP, 5 families x 3 seeds trained here",
+   "printed_screen_tex": null
+  }
+ ],
+ "mismatches_vs_screen_tex": [],
+ "n_unresolvable_non_control": 10
+}

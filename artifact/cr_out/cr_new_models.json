@@ -1,0 +1,278 @@
+{
+ "script": "cr_new_models.py",
+ "numbers": [
+  {
+   "id": "new.r.median",
+   "number": 0.53,
+   "meaning": "median pairwise r among the four pretrained models over the tasks each ran on (30 task-pairs; 0.5256)",
+   "source": "artifact/followup/analysis_final2.json:ogb.<task>.r",
+   "script": "cr_new_models.py"
+  },
+  {
+   "id": "new.r.min",
+   "number": 0.26,
+   "meaning": "smallest pretrained-pair r (0.2612)",
+   "source": "artifact/followup/analysis_final2.json:ogb.<task>.r",
+   "script": "cr_new_models.py"
+  },
+  {
+   "id": "new.r.max",
+   "number": 0.95,
+   "meaning": "largest pretrained-pair r (0.9458)",
+   "source": "artifact/followup/analysis_final2.json:ogb.<task>.r",
+   "script": "cr_new_models.py"
+  },
+  {
+   "id": "new.r.n_pairs",
+   "number": 30,
+   "meaning": "number of pretrained task-pairs behind the median r (Uni-Mol on 4 tasks x 6 pairs + 2 tasks x 3 pairs)",
+   "source": "artifact/followup/analysis_final2.json:ogb.<task>.r",
+   "script": "cr_new_models.py"
+  },
+  {
+   "id": "new.r.median_incl_ecfp",
+   "number": 0.52,
+   "meaning": "median r including the ECFP-LightGBM baseline (52 task-pairs; range 0.14-0.95)",
+   "source": "artifact/followup/analysis_final2.json:ogb.<task>.r",
+   "script": "cr_new_models.py"
+  },
+  {
+   "id": "new.seed_sd.median",
+   "number": 0.011,
+   "meaning": "median seed SD of the three transformers over six tasks (18 values; 0.0114; range 0.001-0.042)",
+   "source": "artifact/followup/analysis_final2.json:ogb.<task>.stats.<model>.sd",
+   "script": "cr_new_models.py"
+  },
+  {
+   "id": "new.z.max",
+   "number": 1.75,
+   "meaning": "largest top-two z among the new models, tox21 (molformer vs qwen3, gap 0.0244, p 0.080)",
+   "source": "artifact/followup/analysis_final2.json:ogb.tox21.z",
+   "script": "cr_new_models.py"
+  },
+  {
+   "id": "new.gap.bace",
+   "number": 0.0037,
+   "meaning": "bace new-model top-two gap (molformer vs ecfp_lgbm)",
+   "source": "artifact/followup/analysis_final2.json:ogb.bace.gap",
+   "script": "cr_new_models.py"
+  },
+  {
+   "id": "new.z.bace",
+   "number": 0.12,
+   "meaning": "bace new-model top-two paired z (p 0.901; MDE 0.083; resolvable False)",
+   "source": "artifact/followup/analysis_final2.json:ogb.bace.z",
+   "script": "cr_new_models.py"
+  },
+  {
+   "id": "new.pcs.bace",
+   "number": 0.46,
+   "meaning": "bace new-model flat-prior PCS of the observed leader",
+   "source": "artifact/followup/analysis_final2.json:ogb.bace.pcs_flat_prior",
+   "script": "cr_new_models.py"
+  },
+  {
+   "id": "new.gap.bbbp",
+   "number": 0.007,
+   "meaning": "bbbp new-model top-two gap (qwen3 vs molformer)",
+   "source": "artifact/followup/analysis_final2.json:ogb.bbbp.gap",
+   "script": "cr_new_models.py"
+  },
+  {
+   "id": "new.z.bbbp",
+   "number": 0.27,
+   "meaning": "bbbp new-model top-two paired z (p 0.783; MDE 0.071; resolvable False)",
+   "source": "artifact/followup/analysis_final2.json:ogb.bbbp.z",
+   "script": "cr_new_models.py"
+  },
+  {
+   "id": "new.pcs.bbbp",
+   "number": 0.44,
+   "meaning": "bbbp new-model flat-prior PCS of the observed leader",
+   "source": "artifact/followup/analysis_final2.json:ogb.bbbp.pcs_flat_prior",
+   "script": "cr_new_models.py"
+  },
+  {
+   "id": "new.gap.clintox",
+   "number": 0.0015,
+   "meaning": "clintox new-model top-two gap (molformer vs qwen3)",
+   "source": "artifact/followup/analysis_final2.json:ogb.clintox.gap",
+   "script": "cr_new_models.py"
+  },
+  {
+   "id": "new.z.clintox",
+   "number": 0.26,
+   "meaning": "clintox new-model top-two paired z (p 0.793; MDE 0.016; resolvable False)",
+   "source": "artifact/followup/analysis_final2.json:ogb.clintox.z",
+   "script": "cr_new_models.py"
+  },
+  {
+   "id": "new.pcs.clintox",
+   "number": 0.58,
+   "meaning": "clintox new-model flat-prior PCS of the observed leader",
+   "source": "artifact/followup/analysis_final2.json:ogb.clintox.pcs_flat_prior",
+   "script": "cr_new_models.py"
+  },
+  {
+   "id": "new.gap.sider",
+   "number": 0.0189,
+   "meaning": "sider new-model top-two gap (unimol vs molformer)",
+   "source": "artifact/followup/analysis_final2.json:ogb.sider.gap",
+   "script": "cr_new_models.py"
+  },
+  {
+   "id": "new.z.sider",
+   "number": 0.75,
+   "meaning": "sider new-model top-two paired z (p 0.453; MDE 0.071; resolvable False)",
+   "source": "artifact/followup/analysis_final2.json:ogb.sider.z",
+   "script": "cr_new_models.py"
+  },
+  {
+   "id": "new.pcs.sider",
+   "number": 0.69,
+   "meaning": "sider new-model flat-prior PCS of the observed leader",
+   "source": "artifact/followup/analysis_final2.json:ogb.sider.pcs_flat_prior",
+   "script": "cr_new_models.py"
+  },
+  {
+   "id": "new.gap.tox21",
+   "number": 0.0244,
+   "meaning": "tox21 new-model top-two gap (molformer vs qwen3)",
+   "source": "artifact/followup/analysis_final2.json:ogb.tox21.gap",
+   "script": "cr_new_models.py"
+  },
+  {
+   "id": "new.z.tox21",
+   "number": 1.75,
+   "meaning": "tox21 new-model top-two paired z (p 0.080; MDE 0.039; resolvable False)",
+   "source": "artifact/followup/analysis_final2.json:ogb.tox21.z",
+   "script": "cr_new_models.py"
+  },
+  {
+   "id": "new.pcs.tox21",
+   "number": 0.96,
+   "meaning": "tox21 new-model flat-prior PCS of the observed leader",
+   "source": "artifact/followup/analysis_final2.json:ogb.tox21.pcs_flat_prior",
+   "script": "cr_new_models.py"
+  },
+  {
+   "id": "new.gap.hiv",
+   "number": 0.0118,
+   "meaning": "hiv new-model top-two gap (chemberta2 vs molformer)",
+   "source": "artifact/followup/analysis_final2.json:ogb.hiv.gap",
+   "script": "cr_new_models.py"
+  },
+  {
+   "id": "new.z.hiv",
+   "number": 0.57,
+   "meaning": "hiv new-model top-two paired z (p 0.570; MDE 0.058; resolvable False)",
+   "source": "artifact/followup/analysis_final2.json:ogb.hiv.z",
+   "script": "cr_new_models.py"
+  },
+  {
+   "id": "new.pcs.hiv",
+   "number": 0.61,
+   "meaning": "hiv new-model flat-prior PCS of the observed leader",
+   "source": "artifact/followup/analysis_final2.json:ogb.hiv.pcs_flat_prior",
+   "script": "cr_new_models.py"
+  },
+  {
+   "id": "new.clintox.unimol_r.min",
+   "number": 0.23,
+   "meaning": "ClinTox: smallest r between Uni-Mol and any other model",
+   "source": "artifact/followup/analysis_final2.json:ogb.clintox.r",
+   "script": "cr_new_models.py"
+  },
+  {
+   "id": "new.clintox.unimol_r.max",
+   "number": 0.29,
+   "meaning": "ClinTox: largest r between Uni-Mol and any other model",
+   "source": "artifact/followup/analysis_final2.json:ogb.clintox.r",
+   "script": "cr_new_models.py"
+  },
+  {
+   "id": "new.unimol.tasks",
+   "number": "bace,bbbp,clintox,sider",
+   "meaning": "tasks with a Uni-Mol run (unseeded: SD 0 on BACE/ClinTox; BBBP runs at two batch sizes; SIDER 1 run)",
+   "source": "artifact/followup/analysis_final2.json:ogb.<task>.stats.unimol",
+   "script": "cr_new_models.py"
+  }
+ ],
+ "coverage": {
+  "bace": {
+   "qwen3": 3,
+   "chemberta2": 5,
+   "molformer": 5,
+   "unimol": 3,
+   "ecfp_lgbm": 5
+  },
+  "bbbp": {
+   "qwen3": 3,
+   "chemberta2": 5,
+   "molformer": 5,
+   "unimol": 3,
+   "ecfp_lgbm": 5
+  },
+  "clintox": {
+   "qwen3": 3,
+   "chemberta2": 5,
+   "molformer": 5,
+   "unimol": 3,
+   "ecfp_lgbm": 5
+  },
+  "sider": {
+   "qwen3": 3,
+   "chemberta2": 5,
+   "molformer": 5,
+   "unimol": 1,
+   "ecfp_lgbm": 5
+  },
+  "tox21": {
+   "qwen3": 3,
+   "chemberta2": 5,
+   "molformer": 5,
+   "ecfp_lgbm": 5
+  },
+  "hiv": {
+   "qwen3": 3,
+   "chemberta2": 5,
+   "molformer": 5,
+   "ecfp_lgbm": 5
+  }
+ },
+ "unimol_tasks": [
+  "bace",
+  "bbbp",
+  "clintox",
+  "sider"
+ ],
+ "unimol_stats": {
+  "bace": {
+   "n_seeds": 3,
+   "mean": 0.7651712745609459,
+   "sd": 0.0
+  },
+  "bbbp": {
+   "n_seeds": 3,
+   "mean": 0.6504308127572016,
+   "sd": 0.0441309884580226
+  },
+  "clintox": {
+   "n_seeds": 3,
+   "mean": 0.7879253119243735,
+   "sd": 0.0
+  },
+  "sider": {
+   "n_seeds": 1,
+   "mean": 0.6397578253884276,
+   "sd": null
+  }
+ },
+ "clintox_unimol_r": {
+  "qwen3|unimol": 0.28256235396217005,
+  "chemberta2|unimol": 0.29210626723163385,
+  "molformer|unimol": 0.2830019345176963,
+  "unimol|ecfp_lgbm": 0.23238346019831396
+ },
+ "all_resolvable": false
+}

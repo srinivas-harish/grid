@@ -1,0 +1,962 @@
+[
+ {
+  "dataset": "BACE",
+  "arch": "gin",
+  "seed": 0,
+  "auc": 0.796,
+  "hash": "ed8cb80ea8fa",
+  "sec": 4.4
+ },
+ {
+  "dataset": "BACE",
+  "arch": "gin",
+  "seed": 1,
+  "auc": 0.7647,
+  "hash": "5c1365e98370",
+  "sec": 3.8
+ },
+ {
+  "dataset": "BACE",
+  "arch": "gin",
+  "seed": 2,
+  "auc": 0.7858,
+  "hash": "0f0c1fa82cb7",
+  "sec": 7.2
+ },
+ {
+  "dataset": "BACE",
+  "arch": "gin",
+  "seed": 3,
+  "auc": 0.7884,
+  "hash": "361b642e176c",
+  "sec": 3.6
+ },
+ {
+  "dataset": "BACE",
+  "arch": "gin",
+  "seed": 4,
+  "auc": 0.7604,
+  "hash": "d0e3a7161fb8",
+  "sec": 3.8
+ },
+ {
+  "dataset": "BACE",
+  "arch": "gcn",
+  "seed": 0,
+  "auc": 0.7759,
+  "hash": "8df5cd8c94b2",
+  "sec": 4.2
+ },
+ {
+  "dataset": "BACE",
+  "arch": "gcn",
+  "seed": 1,
+  "auc": 0.7833,
+  "hash": "c377da4c88b5",
+  "sec": 4.3
+ },
+ {
+  "dataset": "BACE",
+  "arch": "gcn",
+  "seed": 2,
+  "auc": 0.7526,
+  "hash": "8de6f90cd1f5",
+  "sec": 4.4
+ },
+ {
+  "dataset": "BACE",
+  "arch": "gcn",
+  "seed": 3,
+  "auc": 0.7691,
+  "hash": "960fea68b204",
+  "sec": 4.2
+ },
+ {
+  "dataset": "BACE",
+  "arch": "gcn",
+  "seed": 4,
+  "auc": 0.7741,
+  "hash": "48d34ed740cf",
+  "sec": 4.2
+ },
+ {
+  "dataset": "BACE",
+  "arch": "gat",
+  "seed": 0,
+  "auc": 0.7357,
+  "hash": "1a600495e5e0",
+  "sec": 8.7
+ },
+ {
+  "dataset": "BACE",
+  "arch": "gat",
+  "seed": 1,
+  "auc": 0.7268,
+  "hash": "134a4b9be5f6",
+  "sec": 5.0
+ },
+ {
+  "dataset": "BACE",
+  "arch": "gat",
+  "seed": 2,
+  "auc": 0.7435,
+  "hash": "8207d67a117c",
+  "sec": 5.1
+ },
+ {
+  "dataset": "BACE",
+  "arch": "gat",
+  "seed": 3,
+  "auc": 0.7411,
+  "hash": "7f531e409005",
+  "sec": 5.0
+ },
+ {
+  "dataset": "BACE",
+  "arch": "gat",
+  "seed": 4,
+  "auc": 0.7567,
+  "hash": "2aa0546a4c7d",
+  "sec": 5.0
+ },
+ {
+  "dataset": "BACE",
+  "arch": "attentivefp",
+  "seed": 0,
+  "auc": 0.8098,
+  "hash": "80c86a584c39",
+  "sec": 6.7
+ },
+ {
+  "dataset": "BACE",
+  "arch": "attentivefp",
+  "seed": 1,
+  "auc": 0.8324,
+  "hash": "6bb20cdbf49c",
+  "sec": 10.4
+ },
+ {
+  "dataset": "BACE",
+  "arch": "attentivefp",
+  "seed": 2,
+  "auc": 0.8237,
+  "hash": "814fa53190c0",
+  "sec": 6.9
+ },
+ {
+  "dataset": "BACE",
+  "arch": "attentivefp",
+  "seed": 3,
+  "auc": 0.7964,
+  "hash": "f3bd66eb2b9d",
+  "sec": 7.1
+ },
+ {
+  "dataset": "BACE",
+  "arch": "attentivefp",
+  "seed": 4,
+  "auc": 0.8557,
+  "hash": "b10a75b657ab",
+  "sec": 6.8
+ },
+ {
+  "dataset": "BBBP",
+  "arch": "gin",
+  "seed": 0,
+  "auc": 0.7031,
+  "hash": "fee782855e3a",
+  "sec": 4.6
+ },
+ {
+  "dataset": "BBBP",
+  "arch": "gin",
+  "seed": 1,
+  "auc": 0.6894,
+  "hash": "a8e193d2f7ba",
+  "sec": 8.2
+ },
+ {
+  "dataset": "BBBP",
+  "arch": "gin",
+  "seed": 2,
+  "auc": 0.679,
+  "hash": "f9cb7f2631b7",
+  "sec": 4.3
+ },
+ {
+  "dataset": "BBBP",
+  "arch": "gin",
+  "seed": 3,
+  "auc": 0.6701,
+  "hash": "d33511242ee3",
+  "sec": 4.4
+ },
+ {
+  "dataset": "BBBP",
+  "arch": "gin",
+  "seed": 4,
+  "auc": 0.6372,
+  "hash": "0fc8dbd416ae",
+  "sec": 4.4
+ },
+ {
+  "dataset": "BBBP",
+  "arch": "gcn",
+  "seed": 0,
+  "auc": 0.6758,
+  "hash": "b0ffbe00a65e",
+  "sec": 5.1
+ },
+ {
+  "dataset": "BBBP",
+  "arch": "gcn",
+  "seed": 1,
+  "auc": 0.6797,
+  "hash": "397f98fb1346",
+  "sec": 4.9
+ },
+ {
+  "dataset": "BBBP",
+  "arch": "gcn",
+  "seed": 2,
+  "auc": 0.6803,
+  "hash": "9ec0eeb9a06c",
+  "sec": 4.9
+ },
+ {
+  "dataset": "BBBP",
+  "arch": "gcn",
+  "seed": 3,
+  "auc": 0.6944,
+  "hash": "f067c7190043",
+  "sec": 8.7
+ },
+ {
+  "dataset": "BBBP",
+  "arch": "gcn",
+  "seed": 4,
+  "auc": 0.6943,
+  "hash": "d85192070fa6",
+  "sec": 4.7
+ },
+ {
+  "dataset": "BBBP",
+  "arch": "gat",
+  "seed": 0,
+  "auc": 0.699,
+  "hash": "95810b77df5a",
+  "sec": 6.0
+ },
+ {
+  "dataset": "BBBP",
+  "arch": "gat",
+  "seed": 1,
+  "auc": 0.698,
+  "hash": "8f829be06f1a",
+  "sec": 6.1
+ },
+ {
+  "dataset": "BBBP",
+  "arch": "gat",
+  "seed": 2,
+  "auc": 0.7134,
+  "hash": "08c22253caa6",
+  "sec": 6.0
+ },
+ {
+  "dataset": "BBBP",
+  "arch": "gat",
+  "seed": 3,
+  "auc": 0.6969,
+  "hash": "0221eb5e0f12",
+  "sec": 6.3
+ },
+ {
+  "dataset": "BBBP",
+  "arch": "gat",
+  "seed": 4,
+  "auc": 0.7006,
+  "hash": "86b13f0e1fa6",
+  "sec": 9.9
+ },
+ {
+  "dataset": "BBBP",
+  "arch": "attentivefp",
+  "seed": 0,
+  "auc": 0.6727,
+  "hash": "c1af5575358f",
+  "sec": 8.8
+ },
+ {
+  "dataset": "BBBP",
+  "arch": "attentivefp",
+  "seed": 1,
+  "auc": 0.6724,
+  "hash": "ff334e028d24",
+  "sec": 8.2
+ },
+ {
+  "dataset": "BBBP",
+  "arch": "attentivefp",
+  "seed": 2,
+  "auc": 0.6863,
+  "hash": "499320dffff1",
+  "sec": 8.6
+ },
+ {
+  "dataset": "BBBP",
+  "arch": "attentivefp",
+  "seed": 3,
+  "auc": 0.6815,
+  "hash": "626bd6d7078e",
+  "sec": 12.0
+ },
+ {
+  "dataset": "BBBP",
+  "arch": "attentivefp",
+  "seed": 4,
+  "auc": 0.6675,
+  "hash": "000fd227d9d3",
+  "sec": 8.8
+ },
+ {
+  "dataset": "ClinTox",
+  "arch": "gin",
+  "seed": 0,
+  "auc": 0.9073,
+  "hash": "961b0982f805",
+  "sec": 4.2
+ },
+ {
+  "dataset": "ClinTox",
+  "arch": "gin",
+  "seed": 1,
+  "auc": 0.8681,
+  "hash": "2b0ccf379fbc",
+  "sec": 3.8
+ },
+ {
+  "dataset": "ClinTox",
+  "arch": "gin",
+  "seed": 2,
+  "auc": 0.8689,
+  "hash": "779f1e17c158",
+  "sec": 4.0
+ },
+ {
+  "dataset": "ClinTox",
+  "arch": "gin",
+  "seed": 3,
+  "auc": 0.9033,
+  "hash": "986c823209ab",
+  "sec": 4.0
+ },
+ {
+  "dataset": "ClinTox",
+  "arch": "gin",
+  "seed": 4,
+  "auc": 0.9265,
+  "hash": "525d84534c18",
+  "sec": 7.4
+ },
+ {
+  "dataset": "ClinTox",
+  "arch": "gcn",
+  "seed": 0,
+  "auc": 0.8745,
+  "hash": "42900c52d03f",
+  "sec": 4.1
+ },
+ {
+  "dataset": "ClinTox",
+  "arch": "gcn",
+  "seed": 1,
+  "auc": 0.8953,
+  "hash": "d16a6be0f869",
+  "sec": 4.0
+ },
+ {
+  "dataset": "ClinTox",
+  "arch": "gcn",
+  "seed": 2,
+  "auc": 0.8793,
+  "hash": "157bac4198d5",
+  "sec": 4.0
+ },
+ {
+  "dataset": "ClinTox",
+  "arch": "gcn",
+  "seed": 3,
+  "auc": 0.8737,
+  "hash": "71d96bb83c84",
+  "sec": 3.9
+ },
+ {
+  "dataset": "ClinTox",
+  "arch": "gcn",
+  "seed": 4,
+  "auc": 0.8865,
+  "hash": "994bbe7af2d7",
+  "sec": 4.1
+ },
+ {
+  "dataset": "ClinTox",
+  "arch": "gat",
+  "seed": 0,
+  "auc": 0.8649,
+  "hash": "916454544d7d",
+  "sec": 5.1
+ },
+ {
+  "dataset": "ClinTox",
+  "arch": "gat",
+  "seed": 1,
+  "auc": 0.8761,
+  "hash": "4b04a50d67a8",
+  "sec": 8.8
+ },
+ {
+  "dataset": "ClinTox",
+  "arch": "gat",
+  "seed": 2,
+  "auc": 0.8633,
+  "hash": "a659b07e512d",
+  "sec": 5.2
+ },
+ {
+  "dataset": "ClinTox",
+  "arch": "gat",
+  "seed": 3,
+  "auc": 0.8729,
+  "hash": "dd4eddd1ea89",
+  "sec": 5.3
+ },
+ {
+  "dataset": "ClinTox",
+  "arch": "gat",
+  "seed": 4,
+  "auc": 0.8865,
+  "hash": "894bba6dec2c",
+  "sec": 4.9
+ },
+ {
+  "dataset": "ClinTox",
+  "arch": "attentivefp",
+  "seed": 0,
+  "auc": 0.9392,
+  "hash": "d9376216cf2b",
+  "sec": 6.8
+ },
+ {
+  "dataset": "ClinTox",
+  "arch": "attentivefp",
+  "seed": 1,
+  "auc": 0.8657,
+  "hash": "bc844c310fe9",
+  "sec": 7.0
+ },
+ {
+  "dataset": "ClinTox",
+  "arch": "attentivefp",
+  "seed": 2,
+  "auc": 0.8913,
+  "hash": "75c6c0794552",
+  "sec": 10.6
+ },
+ {
+  "dataset": "ClinTox",
+  "arch": "attentivefp",
+  "seed": 3,
+  "auc": 0.8753,
+  "hash": "db6776539356",
+  "sec": 7.0
+ },
+ {
+  "dataset": "ClinTox",
+  "arch": "attentivefp",
+  "seed": 4,
+  "auc": 0.8793,
+  "hash": "9d75b2d71ef2",
+  "sec": 6.7
+ },
+ {
+  "dataset": "SIDER",
+  "arch": "gin",
+  "seed": 0,
+  "auc": 0.5731,
+  "hash": "933f833141a6",
+  "sec": 3.8
+ },
+ {
+  "dataset": "SIDER",
+  "arch": "gin",
+  "seed": 1,
+  "auc": 0.6057,
+  "hash": "7d81158fd33b",
+  "sec": 3.4
+ },
+ {
+  "dataset": "SIDER",
+  "arch": "gin",
+  "seed": 2,
+  "auc": 0.618,
+  "hash": "01e4e3d91f17",
+  "sec": 3.5
+ },
+ {
+  "dataset": "SIDER",
+  "arch": "gin",
+  "seed": 3,
+  "auc": 0.6204,
+  "hash": "a632f26022de",
+  "sec": 7.0
+ },
+ {
+  "dataset": "SIDER",
+  "arch": "gin",
+  "seed": 4,
+  "auc": 0.5489,
+  "hash": "a464ce6dcb73",
+  "sec": 3.8
+ },
+ {
+  "dataset": "SIDER",
+  "arch": "gcn",
+  "seed": 0,
+  "auc": 0.5897,
+  "hash": "380bece2e464",
+  "sec": 4.1
+ },
+ {
+  "dataset": "SIDER",
+  "arch": "gcn",
+  "seed": 1,
+  "auc": 0.5729,
+  "hash": "71097a24e85f",
+  "sec": 3.8
+ },
+ {
+  "dataset": "SIDER",
+  "arch": "gcn",
+  "seed": 2,
+  "auc": 0.5599,
+  "hash": "691682ef9df0",
+  "sec": 3.8
+ },
+ {
+  "dataset": "SIDER",
+  "arch": "gcn",
+  "seed": 3,
+  "auc": 0.5868,
+  "hash": "c844b3a7479c",
+  "sec": 3.7
+ },
+ {
+  "dataset": "SIDER",
+  "arch": "gcn",
+  "seed": 4,
+  "auc": 0.5874,
+  "hash": "06338ee88b56",
+  "sec": 3.9
+ },
+ {
+  "dataset": "SIDER",
+  "arch": "gat",
+  "seed": 0,
+  "auc": 0.5998,
+  "hash": "b0ff1db8cb17",
+  "sec": 4.9
+ },
+ {
+  "dataset": "SIDER",
+  "arch": "gat",
+  "seed": 1,
+  "auc": 0.6157,
+  "hash": "af7c3026ec96",
+  "sec": 8.3
+ },
+ {
+  "dataset": "SIDER",
+  "arch": "gat",
+  "seed": 2,
+  "auc": 0.6098,
+  "hash": "351132711759",
+  "sec": 4.7
+ },
+ {
+  "dataset": "SIDER",
+  "arch": "gat",
+  "seed": 3,
+  "auc": 0.62,
+  "hash": "9bdc9a62c332",
+  "sec": 5.1
+ },
+ {
+  "dataset": "SIDER",
+  "arch": "gat",
+  "seed": 4,
+  "auc": 0.6178,
+  "hash": "7e9a035d6289",
+  "sec": 4.8
+ },
+ {
+  "dataset": "SIDER",
+  "arch": "attentivefp",
+  "seed": 0,
+  "auc": 0.5638,
+  "hash": "5198f43caf7b",
+  "sec": 6.2
+ },
+ {
+  "dataset": "SIDER",
+  "arch": "attentivefp",
+  "seed": 1,
+  "auc": 0.5526,
+  "hash": "2cace25cc08b",
+  "sec": 6.1
+ },
+ {
+  "dataset": "SIDER",
+  "arch": "attentivefp",
+  "seed": 2,
+  "auc": 0.5746,
+  "hash": "4530dc19bdec",
+  "sec": 9.6
+ },
+ {
+  "dataset": "SIDER",
+  "arch": "attentivefp",
+  "seed": 3,
+  "auc": 0.557,
+  "hash": "9c680c5a9327",
+  "sec": 6.1
+ },
+ {
+  "dataset": "SIDER",
+  "arch": "attentivefp",
+  "seed": 4,
+  "auc": 0.543,
+  "hash": "5801f8e6dc81",
+  "sec": 6.2
+ },
+ {
+  "dataset": "Tox21",
+  "arch": "gin",
+  "seed": 0,
+  "auc": 0.749,
+  "hash": "a7954af76f8c",
+  "sec": 15.2
+ },
+ {
+  "dataset": "Tox21",
+  "arch": "gin",
+  "seed": 1,
+  "auc": 0.766,
+  "hash": "63766de1ab57",
+  "sec": 17.6
+ },
+ {
+  "dataset": "Tox21",
+  "arch": "gin",
+  "seed": 2,
+  "auc": 0.7554,
+  "hash": "f87c80b619b2",
+  "sec": 15.0
+ },
+ {
+  "dataset": "Tox21",
+  "arch": "gin",
+  "seed": 3,
+  "auc": 0.747,
+  "hash": "7e17bdc4306c",
+  "sec": 17.9
+ },
+ {
+  "dataset": "Tox21",
+  "arch": "gin",
+  "seed": 4,
+  "auc": 0.7639,
+  "hash": "d41f061a6d0b",
+  "sec": 15.1
+ },
+ {
+  "dataset": "Tox21",
+  "arch": "gcn",
+  "seed": 0,
+  "auc": 0.7239,
+  "hash": "4c8b5f5237f6",
+  "sec": 22.2
+ },
+ {
+  "dataset": "Tox21",
+  "arch": "gcn",
+  "seed": 1,
+  "auc": 0.7185,
+  "hash": "aa3086441dc3",
+  "sec": 18.0
+ },
+ {
+  "dataset": "Tox21",
+  "arch": "gcn",
+  "seed": 2,
+  "auc": 0.7448,
+  "hash": "0a4519edb3d3",
+  "sec": 20.5
+ },
+ {
+  "dataset": "Tox21",
+  "arch": "gcn",
+  "seed": 3,
+  "auc": 0.7285,
+  "hash": "fd296a1a648f",
+  "sec": 17.2
+ },
+ {
+  "dataset": "Tox21",
+  "arch": "gcn",
+  "seed": 4,
+  "auc": 0.7345,
+  "hash": "e586fab12720",
+  "sec": 20.2
+ },
+ {
+  "dataset": "Tox21",
+  "arch": "gat",
+  "seed": 0,
+  "auc": 0.7351,
+  "hash": "9ed4f74ae1db",
+  "sec": 27.5
+ },
+ {
+  "dataset": "Tox21",
+  "arch": "gat",
+  "seed": 1,
+  "auc": 0.7653,
+  "hash": "f6ccc74e7e81",
+  "sec": 22.5
+ },
+ {
+  "dataset": "Tox21",
+  "arch": "gat",
+  "seed": 2,
+  "auc": 0.7375,
+  "hash": "ad5cfb59faff",
+  "sec": 25.7
+ },
+ {
+  "dataset": "Tox21",
+  "arch": "gat",
+  "seed": 3,
+  "auc": 0.7463,
+  "hash": "b8f472d1352d",
+  "sec": 26.1
+ },
+ {
+  "dataset": "Tox21",
+  "arch": "gat",
+  "seed": 4,
+  "auc": 0.7329,
+  "hash": "d3cf62707847",
+  "sec": 22.3
+ },
+ {
+  "dataset": "Tox21",
+  "arch": "attentivefp",
+  "seed": 0,
+  "auc": 0.7192,
+  "hash": "d0feff04ade4",
+  "sec": 32.6
+ },
+ {
+  "dataset": "Tox21",
+  "arch": "attentivefp",
+  "seed": 1,
+  "auc": 0.7041,
+  "hash": "d880d38b4761",
+  "sec": 33.6
+ },
+ {
+  "dataset": "Tox21",
+  "arch": "attentivefp",
+  "seed": 2,
+  "auc": 0.7292,
+  "hash": "e4d6e81d9059",
+  "sec": 34.5
+ },
+ {
+  "dataset": "Tox21",
+  "arch": "attentivefp",
+  "seed": 3,
+  "auc": 0.7769,
+  "hash": "d4605f6df2aa",
+  "sec": 33.5
+ },
+ {
+  "dataset": "Tox21",
+  "arch": "attentivefp",
+  "seed": 4,
+  "auc": 0.7238,
+  "hash": "9859e793011d",
+  "sec": 34.8
+ },
+ {
+  "dataset": "HIV",
+  "arch": "gin",
+  "seed": 0,
+  "auc": 0.726,
+  "hash": "68a0a1258815",
+  "sec": 137.1
+ },
+ {
+  "dataset": "HIV",
+  "arch": "gin",
+  "seed": 1,
+  "auc": 0.776,
+  "hash": "da68d14874c2",
+  "sec": 115.3
+ },
+ {
+  "dataset": "HIV",
+  "arch": "gin",
+  "seed": 2,
+  "auc": 0.7329,
+  "hash": "d9909bb47874",
+  "sec": 121.1
+ },
+ {
+  "dataset": "HIV",
+  "arch": "gin",
+  "seed": 3,
+  "auc": 0.758,
+  "hash": "5b2df0880e75",
+  "sec": 114.8
+ },
+ {
+  "dataset": "HIV",
+  "arch": "gin",
+  "seed": 4,
+  "auc": 0.7554,
+  "hash": "c3be3d13d2a3",
+  "sec": 114.3
+ },
+ {
+  "dataset": "HIV",
+  "arch": "gcn",
+  "seed": 0,
+  "auc": 0.7636,
+  "hash": "9287b0818ed6",
+  "sec": 139.3
+ },
+ {
+  "dataset": "HIV",
+  "arch": "gcn",
+  "seed": 1,
+  "auc": 0.7803,
+  "hash": "d01964c8bbe2",
+  "sec": 129.3
+ },
+ {
+  "dataset": "HIV",
+  "arch": "gcn",
+  "seed": 2,
+  "auc": 0.762,
+  "hash": "ced133d98f97",
+  "sec": 134.0
+ },
+ {
+  "dataset": "HIV",
+  "arch": "gcn",
+  "seed": 3,
+  "auc": 0.7613,
+  "hash": "ec4fbcaee0ff",
+  "sec": 128.1
+ },
+ {
+  "dataset": "HIV",
+  "arch": "gcn",
+  "seed": 4,
+  "auc": 0.7802,
+  "hash": "6a52597cde23",
+  "sec": 123.5
+ },
+ {
+  "dataset": "HIV",
+  "arch": "gat",
+  "seed": 0,
+  "auc": 0.7576,
+  "hash": "a01cd12f0f3f",
+  "sec": 158.1
+ },
+ {
+  "dataset": "HIV",
+  "arch": "gat",
+  "seed": 1,
+  "auc": 0.7596,
+  "hash": "16670692eb17",
+  "sec": 154.5
+ },
+ {
+  "dataset": "HIV",
+  "arch": "gat",
+  "seed": 2,
+  "auc": 0.7294,
+  "hash": "cc36b022b086",
+  "sec": 154.9
+ },
+ {
+  "dataset": "HIV",
+  "arch": "gat",
+  "seed": 3,
+  "auc": 0.7337,
+  "hash": "7c50cd6cb6aa",
+  "sec": 158.1
+ },
+ {
+  "dataset": "HIV",
+  "arch": "gat",
+  "seed": 4,
+  "auc": 0.7282,
+  "hash": "2ac0537ce329",
+  "sec": 154.8
+ },
+ {
+  "dataset": "HIV",
+  "arch": "attentivefp",
+  "seed": 0,
+  "auc": 0.7601,
+  "hash": "a41ad68c1ac5",
+  "sec": 212.7
+ },
+ {
+  "dataset": "HIV",
+  "arch": "attentivefp",
+  "seed": 1,
+  "auc": 0.7618,
+  "hash": "e5e6d4087473",
+  "sec": 207.9
+ },
+ {
+  "dataset": "HIV",
+  "arch": "attentivefp",
+  "seed": 2,
+  "auc": 0.7282,
+  "hash": "ba5bf7ffa79b",
+  "sec": 222.2
+ },
+ {
+  "dataset": "HIV",
+  "arch": "attentivefp",
+  "seed": 3,
+  "auc": 0.7144,
+  "hash": "3a6b8e162b4b",
+  "sec": 211.1
+ },
+ {
+  "dataset": "HIV",
+  "arch": "attentivefp",
+  "seed": 4,
+  "auc": 0.7611,
+  "hash": "6f238dae05e2",
+  "sec": 210.4
+ }
+]

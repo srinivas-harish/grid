@@ -1,0 +1,31 @@
+{
+ "script": "cr_calibration.py",
+ "numbers": [
+  {
+   "id": "calib.nested.slope",
+   "number": 1.01,
+   "meaning": "calibration slope, observed on nested-half predicted reversal rate, 240 pairs",
+   "source": "artifact/regen_20261209/calibration.json (delta, se_diff, obs_flip_halfsplit)",
+   "script": "cr_calibration.py"
+  },
+  {
+   "id": "calib.nested.rmse",
+   "number": 0.033,
+   "meaning": "RMSE of nested-half prediction against observed reversal rate",
+   "source": "artifact/regen_20261209/calibration.json (delta, se_diff, obs_flip_halfsplit)",
+   "script": "cr_calibration.py"
+  },
+  {
+   "id": "calib.n_pairs",
+   "number": 240,
+   "meaning": "MoleculeNet model pairs in the calibration",
+   "source": "artifact/regen_20261209/calibration.json (delta, se_diff, obs_flip_halfsplit)",
+   "script": "cr_calibration.py"
+  }
+ ],
+ "nested": {
+  "slope": 1.007732476874753,
+  "rmse": 0.03323441137411451,
+  "n": 240
+ }
+}

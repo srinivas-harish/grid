@@ -1,0 +1,112 @@
+{
+ "script": "cr_higgs.py",
+ "numbers": [
+  {
+   "id": "higgs.1e7.slope",
+   "number": 1.01,
+   "meaning": "calibration slope, predicted vs observed reversal rate, test sizes 152 to 10000000 (1.0120)",
+   "source": "artifact/followup/higgs_1e7.json:rows",
+   "script": "cr_higgs.py"
+  },
+  {
+   "id": "higgs.1e7.rmse",
+   "number": 0.025,
+   "meaning": "RMSE predicted vs observed reversal rate (0.0254)",
+   "source": "artifact/followup/higgs_1e7.json:rows",
+   "script": "cr_higgs.py"
+  },
+  {
+   "id": "higgs.1e7.n_points",
+   "number": 262,
+   "meaning": "informative (model pair, test size) points behind slope and RMSE; printed as \"262 pairs\". 105 distinct model pairs x 6 test sizes = 630 points before the >0.01 filter",
+   "source": "artifact/followup/higgs_1e7.json:rows",
+   "script": "cr_higgs.py"
+  },
+  {
+   "id": "higgs.1e7.n_model_pairs",
+   "number": 105,
+   "meaning": "distinct model pairs (15 models: 5 families x 3 seeds)",
+   "source": "artifact/followup/higgs_1e7.json:rows",
+   "script": "cr_higgs.py"
+  },
+  {
+   "id": "higgs.1e7.n_min",
+   "number": 152,
+   "meaning": "smallest HIGGS test size",
+   "source": "artifact/followup/higgs_1e7.json:rows.n",
+   "script": "cr_higgs.py"
+  },
+  {
+   "id": "higgs.1e7.n_max",
+   "number": 10000000,
+   "meaning": "largest HIGGS test size (n_pool)",
+   "source": "artifact/followup/higgs_1e7.json:n_pool",
+   "script": "cr_higgs.py"
+  },
+  {
+   "id": "higgs.1e7.train_events",
+   "number": 1000000,
+   "meaning": "training events (first 1e6 of HIGGS)",
+   "source": "artifact/followup/code/higgs_1e7.py",
+   "script": "cr_higgs.py"
+  },
+  {
+   "id": "higgs.sub.n_max",
+   "number": 500000,
+   "meaning": "largest test size in the 500,000-event HIGGS run",
+   "source": "artifact/higgs_subsample.json:n",
+   "script": "cr_higgs.py"
+  },
+  {
+   "id": "higgs.sub.slope",
+   "number": 1.0,
+   "meaning": "500,000-event HIGGS run slope with the same filter (24 points, n 152-500000)",
+   "source": "artifact/higgs_subsample.json",
+   "script": "cr_higgs.py"
+  },
+  {
+   "id": "higgs.sub.rmse",
+   "number": 0.015,
+   "meaning": "500,000-event HIGGS run RMSE with the same filter",
+   "source": "artifact/higgs_subsample.json",
+   "script": "cr_higgs.py"
+  },
+  {
+   "id": "higgs.range.decades",
+   "number": 4.82,
+   "meaning": "decades spanned by test sizes 152 to 10000000 (log10 ratio)",
+   "source": "artifact/followup/higgs_1e7.json:rows",
+   "script": "cr_higgs.py"
+  },
+  {
+   "id": "higgs.sub.range.decades",
+   "number": 3.52,
+   "meaning": "decades spanned by the 500,000-event run, 152 to 500000",
+   "source": "artifact/higgs_subsample.json",
+   "script": "cr_higgs.py"
+  }
+ ],
+ "points_by_n": {
+  "152": 105,
+  "1000": 69,
+  "10000": 59,
+  "100000": 16,
+  "1000000": 10,
+  "10000000": 3
+ },
+ "test_sizes": [
+  152,
+  1000,
+  10000,
+  100000,
+  1000000,
+  10000000
+ ],
+ "sub_test_sizes": [
+  152,
+  1000,
+  10000,
+  100000,
+  500000
+ ]
+}

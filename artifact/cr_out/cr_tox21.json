@@ -1,0 +1,53 @@
+{
+ "script": "cr_tox21.py",
+ "numbers": [
+  {
+   "id": "tox21.auc.emb_chemberta",
+   "number": 0.7704,
+   "meaning": "Tox21 emb_chemberta test AUROC (709 labelled molecules, 32 positives)",
+   "source": "artifact/predictions/Tox21/emb_chemberta.csv",
+   "script": "cr_tox21.py"
+  },
+  {
+   "id": "tox21.auc.emb_molformer",
+   "number": 0.7827,
+   "meaning": "Tox21 emb_molformer test AUROC (709 labelled molecules, 32 positives)",
+   "source": "artifact/predictions/Tox21/emb_molformer.csv",
+   "script": "cr_tox21.py"
+  },
+  {
+   "id": "tox21.auc.fp_lgbm",
+   "number": 0.7688,
+   "meaning": "Tox21 fp_lgbm test AUROC (709 labelled molecules, 32 positives)",
+   "source": "artifact/predictions/Tox21/fp_lgbm.csv",
+   "script": "cr_tox21.py"
+  },
+  {
+   "id": "tox21.auc.fp_rf",
+   "number": 0.7623,
+   "meaning": "Tox21 fp_rf test AUROC (709 labelled molecules, 32 positives)",
+   "source": "artifact/predictions/Tox21/fp_rf.csv",
+   "script": "cr_tox21.py"
+  },
+  {
+   "id": "tox21.auc.min",
+   "number": 0.76,
+   "meaning": "smallest of the four Tox21 fingerprint/embedding AUROCs",
+   "source": "predictions/Tox21/*.csv",
+   "script": "cr_tox21.py"
+  },
+  {
+   "id": "tox21.auc.max",
+   "number": 0.78,
+   "meaning": "largest of the four Tox21 fingerprint/embedding AUROCs",
+   "source": "predictions/Tox21/*.csv",
+   "script": "cr_tox21.py"
+  }
+ ],
+ "aucs": {
+  "emb_chemberta": 0.7703563515509602,
+  "emb_molformer": 0.7826578655834564,
+  "fp_lgbm": 0.7687869276218611,
+  "fp_rf": 0.7622553545051698
+ }
+}

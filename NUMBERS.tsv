@@ -1,0 +1,351 @@
+id	number	meaning	source_file:key	script
+T1.r_meas	0.78	measured between-architecture r (median of 36 deep-architecture pairs), Table 1 MDE_{r=.78} column	artifact/deep_r.json:deep_r_median	cr_table1_pvalues.py
+T1.r_reseed	0.88	r between reseeded copies of one architecture (ladder: Same arch., different seed; 0.877)	artifact/ladder.json:rungs[Same arch., different seed].r	cr_table1_pvalues.py
+T1.se.bace	0.0306	BACE Table 1 SE of the task-averaged AUROC (molecule bootstrap, 2000 resamples)	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)	cr_table1_pvalues.py
+T1.margin.bace	0.001	BACE top-two gap Delta_12 (Uni-Mol 0.857 vs GEM 0.856)	artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.mde_r0.bace	0.121	BACE paired MDE at r=0	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)	cr_table1_pvalues.py
+T1.mde_r09.bace	0.038	BACE paired MDE at r=0.9	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)	cr_table1_pvalues.py
+T1.mde_r078.bace	0.057	BACE paired MDE at measured r=0.78	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); deep_r.json	cr_table1_pvalues.py
+T1.short_r09.bace	38.3	BACE shortfall MDE/margin at r=0.9	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.mde_cross_r.bace	1.0	BACE r at which MDE equals the margin (Table 1 crossing column)	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.seed_sigma.bace	0.015	BACE deep-model seed SD (mean over 4 architectures of SD over 5 seeds)	artifact/gnn_matrix.json	cr_table1_pvalues.py
+T1.p.bace.r078	0.961	BACE two-sided paired p of top-two gap at r=0.78	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.z.bace.r078	0.049	BACE paired z of top-two gap at r=0.78	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.p.bace.r090	0.942	BACE two-sided paired p of top-two gap at r=0.9	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.z.bace.r090	0.073	BACE paired z of top-two gap at r=0.9	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.p.bace.r095	0.918	BACE two-sided paired p of top-two gap at r=0.95	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.z.bace.r095	0.103	BACE paired z of top-two gap at r=0.95	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.se.bbbp	0.0357	BBBP Table 1 SE of the task-averaged AUROC (molecule bootstrap, 2000 resamples)	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)	cr_table1_pvalues.py
+T1.margin.bbbp	0.007	BBBP top-two gap Delta_12 (MolCLR 0.736 vs Uni-Mol 0.729)	artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.mde_r0.bbbp	0.141	BBBP paired MDE at r=0	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)	cr_table1_pvalues.py
+T1.mde_r09.bbbp	0.045	BBBP paired MDE at r=0.9	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)	cr_table1_pvalues.py
+T1.mde_r078.bbbp	0.066	BBBP paired MDE at measured r=0.78	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); deep_r.json	cr_table1_pvalues.py
+T1.short_r09.bbbp	6.4	BBBP shortfall MDE/margin at r=0.9	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.mde_cross_r.bbbp	1.0	BBBP r at which MDE equals the margin (Table 1 crossing column)	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.seed_sigma.bbbp	0.012	BBBP deep-model seed SD (mean over 4 architectures of SD over 5 seeds)	artifact/gnn_matrix.json	cr_table1_pvalues.py
+T1.p.bbbp.r078	0.767	BBBP two-sided paired p of top-two gap at r=0.78	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.z.bbbp.r078	0.296	BBBP paired z of top-two gap at r=0.78	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.p.bbbp.r090	0.661	BBBP two-sided paired p of top-two gap at r=0.9	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.z.bbbp.r090	0.438	BBBP paired z of top-two gap at r=0.9	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.p.bbbp.r095	0.535	BBBP two-sided paired p of top-two gap at r=0.95	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.z.bbbp.r095	0.62	BBBP paired z of top-two gap at r=0.95	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.se.clintox	0.013	ClinTox Table 1 SE of the task-averaged AUROC (molecule bootstrap, 2000 resamples)	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)	cr_table1_pvalues.py
+T1.margin.clintox	0.013	ClinTox top-two gap Delta_12 (MolCLR 0.932 vs Uni-Mol 0.919)	artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.mde_r0.clintox	0.052	ClinTox paired MDE at r=0	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)	cr_table1_pvalues.py
+T1.mde_r09.clintox	0.016	ClinTox paired MDE at r=0.9	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)	cr_table1_pvalues.py
+T1.mde_r078.clintox	0.024	ClinTox paired MDE at measured r=0.78	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); deep_r.json	cr_table1_pvalues.py
+T1.short_r09.clintox	1.3	ClinTox shortfall MDE/margin at r=0.9	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.mde_cross_r.clintox	0.94	ClinTox r at which MDE equals the margin (Table 1 crossing column)	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.seed_sigma.clintox	0.018	ClinTox deep-model seed SD (mean over 4 architectures of SD over 5 seeds)	artifact/gnn_matrix.json	cr_table1_pvalues.py
+T1.p.clintox.r078	0.132	ClinTox two-sided paired p of top-two gap at r=0.78	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.z.clintox.r078	1.508	ClinTox paired z of top-two gap at r=0.78	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.p.clintox.r090	0.025	ClinTox two-sided paired p of top-two gap at r=0.9	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.z.clintox.r090	2.236	ClinTox paired z of top-two gap at r=0.9	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.p.clintox.r095	0.002	ClinTox two-sided paired p of top-two gap at r=0.95	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.z.clintox.r095	3.162	ClinTox paired z of top-two gap at r=0.95	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.se.sider	0.0184	SIDER Table 1 SE of the task-averaged AUROC (molecule bootstrap, 2000 resamples)	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)	cr_table1_pvalues.py
+T1.margin.sider	0.001	SIDER top-two gap Delta_12 (GEM 0.672 vs ECFP 0.671)	artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.mde_r0.sider	0.073	SIDER paired MDE at r=0	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)	cr_table1_pvalues.py
+T1.mde_r09.sider	0.023	SIDER paired MDE at r=0.9	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)	cr_table1_pvalues.py
+T1.mde_r078.sider	0.034	SIDER paired MDE at measured r=0.78	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); deep_r.json	cr_table1_pvalues.py
+T1.short_r09.sider	23.1	SIDER shortfall MDE/margin at r=0.9	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.mde_cross_r.sider	1.0	SIDER r at which MDE equals the margin (Table 1 crossing column)	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.seed_sigma.sider	0.016	SIDER deep-model seed SD (mean over 4 architectures of SD over 5 seeds)	artifact/gnn_matrix.json	cr_table1_pvalues.py
+T1.p.sider.r078	0.935	SIDER two-sided paired p of top-two gap at r=0.78	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.z.sider.r078	0.082	SIDER paired z of top-two gap at r=0.78	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.p.sider.r090	0.903	SIDER two-sided paired p of top-two gap at r=0.9	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.z.sider.r090	0.122	SIDER paired z of top-two gap at r=0.9	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.p.sider.r095	0.864	SIDER two-sided paired p of top-two gap at r=0.95	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.z.sider.r095	0.172	SIDER paired z of top-two gap at r=0.95	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.se.tox21	0.0153	Tox21 Table 1 SE of the task-averaged AUROC (molecule bootstrap, 2000 resamples)	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)	cr_table1_pvalues.py
+T1.margin.tox21	0.002	Tox21 top-two gap Delta_12 (MolCLR 0.798 vs Uni-Mol 0.796)	artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.mde_r0.tox21	0.061	Tox21 paired MDE at r=0	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)	cr_table1_pvalues.py
+T1.mde_r09.tox21	0.019	Tox21 paired MDE at r=0.9	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)	cr_table1_pvalues.py
+T1.mde_r078.tox21	0.028	Tox21 paired MDE at measured r=0.78	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); deep_r.json	cr_table1_pvalues.py
+T1.short_r09.tox21	9.6	Tox21 shortfall MDE/margin at r=0.9	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.mde_cross_r.tox21	1.0	Tox21 r at which MDE equals the margin (Table 1 crossing column)	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.seed_sigma.tox21	0.015	Tox21 deep-model seed SD (mean over 4 architectures of SD over 5 seeds)	artifact/gnn_matrix.json	cr_table1_pvalues.py
+T1.p.tox21.r078	0.844	Tox21 two-sided paired p of top-two gap at r=0.78	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.z.tox21.r078	0.197	Tox21 paired z of top-two gap at r=0.78	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.p.tox21.r090	0.77	Tox21 two-sided paired p of top-two gap at r=0.9	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.z.tox21.r090	0.292	Tox21 paired z of top-two gap at r=0.9	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.p.tox21.r095	0.679	Tox21 two-sided paired p of top-two gap at r=0.95	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.z.tox21.r095	0.413	Tox21 paired z of top-two gap at r=0.95	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.se.hiv	0.0245	HIV Table 1 SE of the task-averaged AUROC (molecule bootstrap, 2000 resamples)	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)	cr_table1_pvalues.py
+T1.margin.hiv	0.0	HIV top-two gap Delta_12 (Uni-Mol 0.808 vs MOLTOP 0.808)	artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.mde_r0.hiv	0.097	HIV paired MDE at r=0	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)	cr_table1_pvalues.py
+T1.mde_r09.hiv	0.031	HIV paired MDE at r=0.9	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)	cr_table1_pvalues.py
+T1.mde_r078.hiv	0.046	HIV paired MDE at measured r=0.78	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); deep_r.json	cr_table1_pvalues.py
+T1.seed_sigma.hiv	0.017	HIV deep-model seed SD (mean over 4 architectures of SD over 5 seeds)	artifact/gnn_matrix.json	cr_table1_pvalues.py
+T1.p.hiv.r078	1.0	HIV two-sided paired p of top-two gap at r=0.78	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.z.hiv.r078	0.0	HIV paired z of top-two gap at r=0.78	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.p.hiv.r090	1.0	HIV two-sided paired p of top-two gap at r=0.9	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.z.hiv.r090	0.0	HIV paired z of top-two gap at r=0.9	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.p.hiv.r095	1.0	HIV two-sided paired p of top-two gap at r=0.95	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.z.hiv.r095	0.0	HIV paired z of top-two gap at r=0.95	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.clintox.r_cross_p05	0.87	ClinTox: r above which paired p < 0.05 (paper: r >= 0.87)	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.clintox.r_cross_p05_bonf6	0.928	ClinTox: r above which p < 0.05/6 (Bonferroni over six tasks)	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.clintox.mde_cross_r	0.936	ClinTox: r at which MDE = 0.013 gap (paper: caption r = 0.94)	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.clintox.p.r087	0.0499	ClinTox p at r=0.87	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)	cr_table1_pvalues.py
+T1.clintox.p.r093	0.0075	ClinTox p at r=0.93 (Bonferroni threshold 0.05/6=0.00833)	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE)	cr_table1_pvalues.py
+T1.five_tasks.min_p_r_le_095	0.535	smallest p over the five non-ClinTox tasks at any r <= 0.95 (attained by BBBP at r=0.95); all > 0.5	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.r_cross_p05.bace	0.9999	BACE: r above which paired p < 0.05 (HIV: never, tied)	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.r_cross_p05.bbbp	0.995	BBBP: r above which paired p < 0.05 (HIV: never, tied)	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.r_cross_p05.sider	0.9996	SIDER: r above which paired p < 0.05 (HIV: never, tied)	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.r_cross_p05.tox21	0.9978	Tox21: r above which paired p < 0.05 (HIV: never, tied)	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+T1.r_cross_p05.hiv	never (tie)	HIV: r above which paired p < 0.05 (HIV: never, tied)	artifact/report_final.json:<task>.ci_lo,ci_hi -> (hi-lo)/3.92 (== src/incumbents.py SE); artifact/leaderboard.json:<task> top two	cr_table1_pvalues.py
+seedz.bace	0.18	BACE seed-only z, Uni-Mol (0.857, SD 0.002, n=3) vs GEM (0.856, SD 0.011, n=4)	artifact/published_seed_stats.json (Uni-Mol 3 seeds, MolCLR 3, GEM 4); leaderboard.json top two	cr_seed_z.py
+seedz.bbbp	1.55	BBBP seed-only z, MolCLR (0.736, SD 0.005, n=3) vs Uni-Mol (0.729, SD 0.006, n=3)	artifact/published_seed_stats.json (Uni-Mol 3 seeds, MolCLR 3, GEM 4); leaderboard.json top two	cr_seed_z.py
+seedz.clintox	0.91	ClinTox seed-only z, MolCLR (0.932, SD 0.017, n=3) vs Uni-Mol (0.919, SD 0.018, n=3)	artifact/published_seed_stats.json (Uni-Mol 3 seeds, MolCLR 3, GEM 4); leaderboard.json top two	cr_seed_z.py
+seedz.tox21	0.4	Tox21 seed-only z, MolCLR (0.798, SD 0.007, n=3) vs Uni-Mol (0.796, SD 0.005, n=3)	artifact/published_seed_stats.json (Uni-Mol 3 seeds, MolCLR 3, GEM 4); leaderboard.json top two	cr_seed_z.py
+seedz.hiv	0.0	HIV top two ['Uni-Mol', 'MOLTOP'] report an identical 0.808 (tie; MOLTOP has no published run SD here)	artifact/published_seed_stats.json (Uni-Mol 3 seeds, MolCLR 3, GEM 4); leaderboard.json top two	cr_seed_z.py
+seedz.runs.unimol	3	Uni-Mol published runs (seeds)	artifact/published_seed_stats.json (Uni-Mol 3 seeds, MolCLR 3, GEM 4); leaderboard.json top two	cr_seed_z.py
+seedz.runs.molclr	3	MolCLR published runs	artifact/published_seed_stats.json (Uni-Mol 3 seeds, MolCLR 3, GEM 4); leaderboard.json top two	cr_seed_z.py
+seedz.runs.gem	4	GEM published runs	artifact/published_seed_stats.json (Uni-Mol 3 seeds, MolCLR 3, GEM 4); leaderboard.json top two	cr_seed_z.py
+seedz.max	1.55	largest seed-only z over the four tasks with published SDs for both leaders (SIDER: ECFP has none)	artifact/published_seed_stats.json (Uni-Mol 3 seeds, MolCLR 3, GEM 4); leaderboard.json top two	cr_seed_z.py
+new.r.median	0.53	median pairwise r among the four pretrained models over the tasks each ran on (30 task-pairs; 0.5256)	artifact/followup/analysis_final2.json:ogb.<task>.r	cr_new_models.py
+new.r.min	0.26	smallest pretrained-pair r (0.2612)	artifact/followup/analysis_final2.json:ogb.<task>.r	cr_new_models.py
+new.r.max	0.95	largest pretrained-pair r (0.9458)	artifact/followup/analysis_final2.json:ogb.<task>.r	cr_new_models.py
+new.r.n_pairs	30	number of pretrained task-pairs behind the median r (Uni-Mol on 4 tasks x 6 pairs + 2 tasks x 3 pairs)	artifact/followup/analysis_final2.json:ogb.<task>.r	cr_new_models.py
+new.r.median_incl_ecfp	0.52	median r including the ECFP-LightGBM baseline (52 task-pairs; range 0.14-0.95)	artifact/followup/analysis_final2.json:ogb.<task>.r	cr_new_models.py
+new.seed_sd.median	0.011	median seed SD of the three transformers over six tasks (18 values; 0.0114; range 0.001-0.042)	artifact/followup/analysis_final2.json:ogb.<task>.stats.<model>.sd	cr_new_models.py
+new.z.max	1.75	largest top-two z among the new models, tox21 (molformer vs qwen3, gap 0.0244, p 0.080)	artifact/followup/analysis_final2.json:ogb.tox21.z	cr_new_models.py
+new.gap.bace	0.0037	bace new-model top-two gap (molformer vs ecfp_lgbm)	artifact/followup/analysis_final2.json:ogb.bace.gap	cr_new_models.py
+new.z.bace	0.12	bace new-model top-two paired z (p 0.901; MDE 0.083; resolvable False)	artifact/followup/analysis_final2.json:ogb.bace.z	cr_new_models.py
+new.pcs.bace	0.46	bace new-model flat-prior PCS of the observed leader	artifact/followup/analysis_final2.json:ogb.bace.pcs_flat_prior	cr_new_models.py
+new.gap.bbbp	0.007	bbbp new-model top-two gap (qwen3 vs molformer)	artifact/followup/analysis_final2.json:ogb.bbbp.gap	cr_new_models.py
+new.z.bbbp	0.27	bbbp new-model top-two paired z (p 0.783; MDE 0.071; resolvable False)	artifact/followup/analysis_final2.json:ogb.bbbp.z	cr_new_models.py
+new.pcs.bbbp	0.44	bbbp new-model flat-prior PCS of the observed leader	artifact/followup/analysis_final2.json:ogb.bbbp.pcs_flat_prior	cr_new_models.py
+new.gap.clintox	0.0015	clintox new-model top-two gap (molformer vs qwen3)	artifact/followup/analysis_final2.json:ogb.clintox.gap	cr_new_models.py
+new.z.clintox	0.26	clintox new-model top-two paired z (p 0.793; MDE 0.016; resolvable False)	artifact/followup/analysis_final2.json:ogb.clintox.z	cr_new_models.py
+new.pcs.clintox	0.58	clintox new-model flat-prior PCS of the observed leader	artifact/followup/analysis_final2.json:ogb.clintox.pcs_flat_prior	cr_new_models.py
+new.gap.sider	0.0189	sider new-model top-two gap (unimol vs molformer)	artifact/followup/analysis_final2.json:ogb.sider.gap	cr_new_models.py
+new.z.sider	0.75	sider new-model top-two paired z (p 0.453; MDE 0.071; resolvable False)	artifact/followup/analysis_final2.json:ogb.sider.z	cr_new_models.py
+new.pcs.sider	0.69	sider new-model flat-prior PCS of the observed leader	artifact/followup/analysis_final2.json:ogb.sider.pcs_flat_prior	cr_new_models.py
+new.gap.tox21	0.0244	tox21 new-model top-two gap (molformer vs qwen3)	artifact/followup/analysis_final2.json:ogb.tox21.gap	cr_new_models.py
+new.z.tox21	1.75	tox21 new-model top-two paired z (p 0.080; MDE 0.039; resolvable False)	artifact/followup/analysis_final2.json:ogb.tox21.z	cr_new_models.py
+new.pcs.tox21	0.96	tox21 new-model flat-prior PCS of the observed leader	artifact/followup/analysis_final2.json:ogb.tox21.pcs_flat_prior	cr_new_models.py
+new.gap.hiv	0.0118	hiv new-model top-two gap (chemberta2 vs molformer)	artifact/followup/analysis_final2.json:ogb.hiv.gap	cr_new_models.py
+new.z.hiv	0.57	hiv new-model top-two paired z (p 0.570; MDE 0.058; resolvable False)	artifact/followup/analysis_final2.json:ogb.hiv.z	cr_new_models.py
+new.pcs.hiv	0.61	hiv new-model flat-prior PCS of the observed leader	artifact/followup/analysis_final2.json:ogb.hiv.pcs_flat_prior	cr_new_models.py
+new.clintox.unimol_r.min	0.23	ClinTox: smallest r between Uni-Mol and any other model	artifact/followup/analysis_final2.json:ogb.clintox.r	cr_new_models.py
+new.clintox.unimol_r.max	0.29	ClinTox: largest r between Uni-Mol and any other model	artifact/followup/analysis_final2.json:ogb.clintox.r	cr_new_models.py
+new.unimol.tasks	bace,bbbp,clintox,sider	tasks with a Uni-Mol run (unseeded: SD 0 on BACE/ClinTox; BBBP runs at two batch sizes; SIDER 1 run)	artifact/followup/analysis_final2.json:ogb.<task>.stats.unimol	cr_new_models.py
+pool.n_pairs	39	model pairs with ten complete folds over tasks ['bace', 'bbbp', 'clintox', 'sider', 'tox21']	artifact/followup/analysis_final2.json:cv.<task>.<pair>	cr_pooling.py
+pool.mde_ratio.median	3.4	median shrinkage of the paired MDE, OGB single split / ten pooled folds (3.422; IQR 2.59-4.18)	artifact/followup/analysis_final2.json:cv.<task>.<pair>.mde_ratio	cr_pooling.py
+pool.mde_ratio.predicted	3.2	predicted shrinkage sqrt(10) (= sqrt(N_pooled/n_test) for ten equal folds)	arithmetic	cr_pooling.py
+pool.resolvable.pooled	25	pairs resolvable with ten folds pooled (|delta| >= pooled MDE)	artifact/followup/analysis_final2.json:cv.<task>.<pair>.resolvable	cr_pooling.py
+pool.resolvable.ogb	7	same pairs and deltas resolvable at the single-OGB-split MDE	artifact/followup/analysis_final2.json:cv.<task>.<pair>.ogb_mde	cr_pooling.py
+pool.resolvable.min_gap	0.029	smallest |gap| among pooled-resolvable pairs (0.0290)	artifact/followup/analysis_final2.json:cv.<task>.<pair>.delta	cr_pooling.py
+pool.small.n	7	pairs with |gap| < 0.01	artifact/followup/analysis_final2.json:cv.<task>.<pair>.delta	cr_pooling.py
+pool.small.resolvable	0	pairs with |gap| < 0.01 that become resolvable when pooled	artifact/followup/analysis_final2.json:cv.<task>.<pair>.resolvable	cr_pooling.py
+higgs.1e7.slope	1.01	calibration slope, predicted vs observed reversal rate, test sizes 152 to 10000000 (1.0120)	artifact/followup/higgs_1e7.json:rows	cr_higgs.py
+higgs.1e7.rmse	0.025	RMSE predicted vs observed reversal rate (0.0254)	artifact/followup/higgs_1e7.json:rows	cr_higgs.py
+higgs.1e7.n_points	262	informative (model pair, test size) points behind slope and RMSE; printed as "262 pairs". 105 distinct model pairs x 6 test sizes = 630 points before the >0.01 filter	artifact/followup/higgs_1e7.json:rows	cr_higgs.py
+higgs.1e7.n_model_pairs	105	distinct model pairs (15 models: 5 families x 3 seeds)	artifact/followup/higgs_1e7.json:rows	cr_higgs.py
+higgs.1e7.n_min	152	smallest HIGGS test size	artifact/followup/higgs_1e7.json:rows.n	cr_higgs.py
+higgs.1e7.n_max	10000000	largest HIGGS test size (n_pool)	artifact/followup/higgs_1e7.json:n_pool	cr_higgs.py
+higgs.1e7.train_events	1000000	training events (first 1e6 of HIGGS)	artifact/followup/code/higgs_1e7.py	cr_higgs.py
+higgs.sub.n_max	500000	largest test size in the 500,000-event HIGGS run	artifact/higgs_subsample.json:n	cr_higgs.py
+higgs.sub.slope	1.0	500,000-event HIGGS run slope with the same filter (24 points, n 152-500000)	artifact/higgs_subsample.json	cr_higgs.py
+higgs.sub.rmse	0.015	500,000-event HIGGS run RMSE with the same filter	artifact/higgs_subsample.json	cr_higgs.py
+higgs.range.decades	4.82	decades spanned by test sizes 152 to 10000000 (log10 ratio)	artifact/followup/higgs_1e7.json:rows	cr_higgs.py
+higgs.sub.range.decades	3.52	decades spanned by the 500,000-event run, 152 to 500000	artifact/higgs_subsample.json	cr_higgs.py
+pcs.bace.integral	0.354	BACE PCS integral at the observed top-five AUROCs (published 0.354)	artifact/leaderboard.json; report_final.json (SE); src/selection.py model at r=0.9; selection_results.json:BACE.PCS	cr_pcs.py
+pcs.bace.posterior_mc	0.354	BACE flat-prior posterior P(observed leader is truly best), Monte Carlo 2e6 draws (MC SE 0.0003)	artifact/leaderboard.json; report_final.json (SE); src/selection.py model at r=0.9	cr_pcs.py
+pcs.hiv.integral	0.271	HIV PCS integral at the observed top-five AUROCs (published 0.271)	artifact/leaderboard.json; report_final.json (SE); src/selection.py model at r=0.9; selection_results.json:HIV.PCS	cr_pcs.py
+pcs.hiv.posterior_mc	0.271	HIV flat-prior posterior P(observed leader is truly best), Monte Carlo 2e6 draws (MC SE 0.0003)	artifact/leaderboard.json; report_final.json (SE); src/selection.py model at r=0.9	cr_pcs.py
+pcs.bace.plugin_mean	0.59	BACE plug-in PCS averaged over redrawn boards (truth = published board of 12 entries, top five reselected; 0.587 +- 0.001)	artifact/leaderboard.json; report_final.json (SE); src/selection.py model at r=0.9	cr_pcs.py
+pcs.bace.plugin_mean_top5truth	0.59	BACE plug-in PCS averaged over redrawn boards, truth = published top five only (0.592 +- 0.001)	artifact/leaderboard.json; report_final.json (SE); src/selection.py model at r=0.9	cr_pcs.py
+pcs.bace.true	0.35	BACE true PCS when the published board is the truth (= PCS integral, 0.354)	artifact/leaderboard.json; report_final.json (SE); src/selection.py model at r=0.9	cr_pcs.py
+pcs.hiv.plugin_mean	0.53	HIV plug-in PCS averaged over redrawn boards (true 0.271)	artifact/leaderboard.json; report_final.json (SE); src/selection.py model at r=0.9	cr_pcs.py
+pcs.range.min	0.27	smallest published PCS among the six tasks (HIV)	artifact/selection_results.json:<task>.PCS	cr_pcs.py
+pcs.range.near_tied_max	0.35	PCS on the two tasks whose top five are near-tied and not rejected as a tie (BACE 0.354, HIV 0.271)	artifact/selection_results.json:<task>.PCS,p_exchangeable	cr_pcs.py
+pcs.n_tasks_below_0.9	5	tasks whose published PCS < 0.9 (reported as ties under the PCS<0.9 rule): ['BACE', 'BBBP', 'HIV', 'SIDER', 'Tox21']	artifact/selection_results.json:<task>.PCS	cr_pcs.py
+ogb.gap.bace	0.001	BACE OGB-split-only top-two gap (Uni-Mol 0.857 vs GEM 0.856)	artifact/leaderboard.json; artifact/split_provenance.json; report_final.json (SE)	cr_ogb_only.py
+ogb.short_r09.bace	38.3	BACE OGB-split-only shortfall at r=0.9 (MDE 0.0383)	artifact/leaderboard.json; artifact/split_provenance.json; report_final.json (SE)	cr_ogb_only.py
+ogb.gap.bbbp	0.005	BBBP OGB-split-only top-two gap (Uni-Mol 0.729 vs GEM 0.724)	artifact/leaderboard.json; artifact/split_provenance.json; report_final.json (SE)	cr_ogb_only.py
+ogb.short_r09.bbbp	8.9	BBBP OGB-split-only shortfall at r=0.9 (MDE 0.0447)	artifact/leaderboard.json; artifact/split_provenance.json; report_final.json (SE)	cr_ogb_only.py
+ogb.gap.clintox	0.013	ClinTox OGB-split-only top-two gap (Uni-Mol 0.919 vs D-MPNN 0.906)	artifact/leaderboard.json; artifact/split_provenance.json; report_final.json (SE)	cr_ogb_only.py
+ogb.short_r09.clintox	1.3	ClinTox OGB-split-only shortfall at r=0.9 (MDE 0.0163)	artifact/leaderboard.json; artifact/split_provenance.json; report_final.json (SE)	cr_ogb_only.py
+ogb.gap.sider	0.001	SIDER OGB-split-only top-two gap (GEM 0.672 vs ECFP 0.671)	artifact/leaderboard.json; artifact/split_provenance.json; report_final.json (SE)	cr_ogb_only.py
+ogb.short_r09.sider	23.1	SIDER OGB-split-only shortfall at r=0.9 (MDE 0.0231)	artifact/leaderboard.json; artifact/split_provenance.json; report_final.json (SE)	cr_ogb_only.py
+ogb.gap.tox21	0.015	Tox21 OGB-split-only top-two gap (Uni-Mol 0.796 vs GEM 0.781)	artifact/leaderboard.json; artifact/split_provenance.json; report_final.json (SE)	cr_ogb_only.py
+ogb.short_r09.tox21	1.3	Tox21 OGB-split-only shortfall at r=0.9 (MDE 0.0192)	artifact/leaderboard.json; artifact/split_provenance.json; report_final.json (SE)	cr_ogb_only.py
+ogb.gap.hiv	0.0	HIV OGB-split-only top-two gap (Uni-Mol 0.808 vs MOLTOP 0.808)	artifact/leaderboard.json; artifact/split_provenance.json; report_final.json (SE)	cr_ogb_only.py
+ogb.short_r09.hiv	tie	HIV OGB-split-only shortfall at r=0.9 (MDE 0.0307)	artifact/leaderboard.json; artifact/split_provenance.json; report_final.json (SE)	cr_ogb_only.py
+ogb.short_r09.min	1.3	smallest OGB-split-only shortfall at r=0.9 (paper: 1.3x)	artifact/leaderboard.json; artifact/split_provenance.json; report_final.json (SE)	cr_ogb_only.py
+ogb.short_r09.max	38.3	largest OGB-split-only shortfall at r=0.9 (paper: 38x)	artifact/leaderboard.json; artifact/split_provenance.json; report_final.json (SE)	cr_ogb_only.py
+split.molclr_overlap.bace	80.3	MolCLR chirality-free test set: % of molecules shared with the OGB test set on BACE (122/152)	the test-set sizes stated in each source paper (transcribed in split_provenance.json)	cr_ogb_only.py
+split.molclr_overlap.bbbp	90.7	MolCLR chirality-free test set: % of molecules shared with the OGB test set on BBBP (185/204)	the test-set sizes stated in each source paper (transcribed in split_provenance.json)	cr_ogb_only.py
+hiv.d0001.nreq_mde.r090	3876000	HIV: test size at which a 0.001 gap reaches the paired MDE at r=0.9 (MDE 0.0307; n (MDE/0.001)^2 = 3,875,507)	artifact/report_final.json (HIV SE 0.0245); leaderboard.json:HIV top five; n_test 4113	cr_hiv_bounds.py
+hiv.d0001.nreq_mde.r078	8526000	HIV: test size at which a 0.001 gap reaches the paired MDE at r=0.78 (MDE 0.0455; n (MDE/0.001)^2 = 8,526,116)	artifact/report_final.json (HIV SE 0.0245); leaderboard.json:HIV top five; n_test 4113	cr_hiv_bounds.py
+hiv.d0001.pcs90.floor	811000	HIV: two-model floor of the PCS>=0.9 required size at Delta_12=0.001, r=0.9 (810,948)	artifact/report_final.json (HIV SE 0.0245); leaderboard.json:HIV top five; n_test 4113; src/req_n.py two_model_floor	cr_hiv_bounds.py
+hiv.d0001.pcs90.ceiling	1669000	HIV: five-entry ceiling = floor x 2.058 (1,668,548)	artifact/report_final.json (HIV SE 0.0245); leaderboard.json:HIV top five; n_test 4113; src/req_n.py ceiling_factor	cr_hiv_bounds.py
+hiv.d0001.pcs90.K5.leader_up	811000	HIV: PCS>=0.9 required size over the full five-entry board [0.809, 0.808, 0.806, 0.806, 0.802] at r=0.9 (811,115)	artifact/report_final.json (HIV SE 0.0245); leaderboard.json:HIV top five; n_test 4113; src/req_n.py pcs_required_n	cr_hiv_bounds.py
+hiv.d0001.pcs90.K5.second_down	839000	HIV: PCS>=0.9 required size over the full five-entry board [0.808, 0.807, 0.806, 0.806, 0.802] at r=0.9 (839,228)	artifact/report_final.json (HIV SE 0.0245); leaderboard.json:HIV top five; n_test 4113; src/req_n.py pcs_required_n	cr_hiv_bounds.py
+hiv.d0001.p.r078	0.951	HIV: paired two-sided p if the gap were 0.001 at r=0.78 (z 0.062); lower bound on p for any gap below 0.001	artifact/report_final.json (HIV SE 0.0245); leaderboard.json:HIV top five; n_test 4113	cr_hiv_bounds.py
+hiv.d0001.p.r090	0.927	HIV: paired two-sided p if the gap were 0.001 at r=0.9 (z 0.091); lower bound on p for any gap below 0.001	artifact/report_final.json (HIV SE 0.0245); leaderboard.json:HIV top five; n_test 4113	cr_hiv_bounds.py
+hiv.d0001.p.r095	0.897	HIV: paired two-sided p if the gap were 0.001 at r=0.95 (z 0.129); lower bound on p for any gap below 0.001	artifact/report_final.json (HIV SE 0.0245); leaderboard.json:HIV top five; n_test 4113	cr_hiv_bounds.py
+T4.molhiv.n_pos	130	OGB ogbg-molhiv test positives	artifact/screen_table.json:rows_at_r0.9[id]; scalars from ogb.stanford.edu leaderboard	cr_table4.py
+T4.molhiv.n_neg	3983	OGB ogbg-molhiv test negatives	artifact/screen_table.json:rows_at_r0.9[id]; scalars from ogb.stanford.edu leaderboard	cr_table4.py
+T4.molhiv.auroc	0.8476	OGB ogbg-molhiv AUROC level (top entry; second 0.8475)	artifact/screen_table.json:rows_at_r0.9[id]; scalars from ogb.stanford.edu leaderboard	cr_table4.py
+T4.molhiv.margin	0.0001	OGB ogbg-molhiv top-two margin	artifact/screen_table.json:rows_at_r0.9[id]; scalars from ogb.stanford.edu leaderboard	cr_table4.py
+T4.molhiv.estimand	OGB ogbg-molhiv: single binary label, inhibition of HIV replication (molecule-level)	OGB ogbg-molhiv estimand	artifact/screen_estimands.json (from refs/cross_benchmark_screen.md)	cr_table4.py
+T4.molhiv.source	ogb.stanford.edu leaderboard	OGB ogbg-molhiv primary source of n_test, n_pos, n_neg, best, second, margin	artifact/refs/cross_benchmark_screen.md:source column	cr_table4.py
+T4.molhiv.short_r090	268.8	OGB ogbg-molhiv shortfall MDE/margin at r=0.9 (268.787; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.molhiv.short_r095	190.1	OGB ogbg-molhiv shortfall MDE/margin at r=0.95 (190.061; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.molhiv.short_r099	85.0	OGB ogbg-molhiv shortfall MDE/margin at r=0.99 (84.998; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.chexpert.n_pos	153	CheXpert (Atelectasis) test positives	artifact/screen_table.json:rows_at_r0.9[id]; scalars from stanfordmlgroup CheXpert LB	cr_table4.py
+T4.chexpert.n_neg	347	CheXpert (Atelectasis) test negatives	artifact/screen_table.json:rows_at_r0.9[id]; scalars from stanfordmlgroup CheXpert LB	cr_table4.py
+T4.chexpert.auroc	0.93	CheXpert (Atelectasis) AUROC level (top entry; second 0.93)	artifact/screen_table.json:rows_at_r0.9[id]; scalars from stanfordmlgroup CheXpert LB	cr_table4.py
+T4.chexpert.margin	0.001	CheXpert (Atelectasis) top-two margin	artifact/screen_table.json:rows_at_r0.9[id]; scalars from stanfordmlgroup CheXpert LB	cr_table4.py
+T4.chexpert.estimand	CheXpert: Atelectasis observation on chest radiographs (study-level); the leaderboard score is the mean AUROC over 5 observations, the class counts and variance are Atelectasis's	CheXpert (Atelectasis) estimand	artifact/screen_estimands.json (from refs/cross_benchmark_screen.md)	cr_table4.py
+T4.chexpert.source	stanfordmlgroup CheXpert LB	CheXpert (Atelectasis) primary source of n_test, n_pos, n_neg, best, second, margin	artifact/refs/cross_benchmark_screen.md:source column	cr_table4.py
+T4.chexpert.short_r090	18.5	CheXpert (Atelectasis) shortfall MDE/margin at r=0.9 (18.493; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.chexpert.short_r095	13.1	CheXpert (Atelectasis) shortfall MDE/margin at r=0.95 (13.076; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.chexpert.short_r099	5.8	CheXpert (Atelectasis) shortfall MDE/margin at r=0.99 (5.848; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.camelyon16.n_pos	49	CAMELYON16 test positives	artifact/screen_table.json:rows_at_r0.9[id]; scalars from camelyon16 grand-challenge	cr_table4.py
+T4.camelyon16.n_neg	80	CAMELYON16 test negatives	artifact/screen_table.json:rows_at_r0.9[id]; scalars from camelyon16 grand-challenge	cr_table4.py
+T4.camelyon16.auroc	0.9935	CAMELYON16 AUROC level (top entry; second 0.9763)	artifact/screen_table.json:rows_at_r0.9[id]; scalars from camelyon16 grand-challenge	cr_table4.py
+T4.camelyon16.margin	0.0172	CAMELYON16 top-two margin	artifact/screen_table.json:rows_at_r0.9[id]; scalars from camelyon16 grand-challenge	cr_table4.py
+T4.camelyon16.estimand	CAMELYON16: slide-level lymph-node metastasis, tumor vs normal whole-slide image	CAMELYON16 estimand	artifact/screen_estimands.json (from refs/cross_benchmark_screen.md)	cr_table4.py
+T4.camelyon16.source	camelyon16 grand-challenge	CAMELYON16 primary source of n_test, n_pos, n_neg, best, second, margin	artifact/refs/cross_benchmark_screen.md:source column	cr_table4.py
+T4.camelyon16.short_r090	0.6	CAMELYON16 shortfall MDE/margin at r=0.9 (0.596; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.camelyon16.short_r095	0.42	CAMELYON16 shortfall MDE/margin at r=0.95 (0.422; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.camelyon16.short_r099	0.19	CAMELYON16 shortfall MDE/margin at r=0.99 (0.189; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.mimic_ihm.n_pos	428	MIMIC-III IHM test positives	artifact/screen_table.json:rows_at_r0.9[id]; scalars from Harutyunyan 2019 arXiv1703.07771	cr_table4.py
+T4.mimic_ihm.n_neg	2808	MIMIC-III IHM test negatives	artifact/screen_table.json:rows_at_r0.9[id]; scalars from Harutyunyan 2019 arXiv1703.07771	cr_table4.py
+T4.mimic_ihm.auroc	0.8629	MIMIC-III IHM AUROC level (top entry; second 0.8571)	artifact/screen_table.json:rows_at_r0.9[id]; scalars from Harutyunyan 2019 arXiv1703.07771	cr_table4.py
+T4.mimic_ihm.margin	0.0058	MIMIC-III IHM top-two margin	artifact/screen_table.json:rows_at_r0.9[id]; scalars from Harutyunyan 2019 arXiv1703.07771	cr_table4.py
+T4.mimic_ihm.estimand	MIMIC-III IHM: in-hospital mortality of an ICU stay (single binary label); n_pos from the stated 13.23% positive rate	MIMIC-III IHM estimand	artifact/screen_estimands.json (from refs/cross_benchmark_screen.md)	cr_table4.py
+T4.mimic_ihm.source	Harutyunyan 2019 arXiv1703.07771	MIMIC-III IHM primary source of n_test, n_pos, n_neg, best, second, margin	artifact/refs/cross_benchmark_screen.md:source column	cr_table4.py
+T4.mimic_ihm.short_r090	2.5	MIMIC-III IHM shortfall MDE/margin at r=0.9 (2.493; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.mimic_ihm.short_r095	1.8	MIMIC-III IHM shortfall MDE/margin at r=0.95 (1.763; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.mimic_ihm.short_r099	0.79	MIMIC-III IHM shortfall MDE/margin at r=0.99 (0.788; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.isic2017.n_pos	117	ISIC 2017 (melanoma) test positives	artifact/screen_table.json:rows_at_r0.9[id]; scalars from Codella 2017 arXiv1710.05006	cr_table4.py
+T4.isic2017.n_neg	483	ISIC 2017 (melanoma) test negatives	artifact/screen_table.json:rows_at_r0.9[id]; scalars from Codella 2017 arXiv1710.05006	cr_table4.py
+T4.isic2017.auroc	0.911	ISIC 2017 (melanoma) AUROC level (top entry; second 0.91)	artifact/screen_table.json:rows_at_r0.9[id]; scalars from Codella 2017 arXiv1710.05006	cr_table4.py
+T4.isic2017.margin	0.001	ISIC 2017 (melanoma) top-two margin	artifact/screen_table.json:rows_at_r0.9[id]; scalars from Codella 2017 arXiv1710.05006	cr_table4.py
+T4.isic2017.estimand	ISIC 2017: melanoma vs other lesions (dermoscopic image); the leaderboard score is the mean over 2 tasks, the class counts and variance are melanoma's	ISIC 2017 (melanoma) estimand	artifact/screen_estimands.json (from refs/cross_benchmark_screen.md)	cr_table4.py
+T4.isic2017.source	Codella 2017 arXiv1710.05006	ISIC 2017 (melanoma) primary source of n_test, n_pos, n_neg, best, second, margin	artifact/refs/cross_benchmark_screen.md:source column	cr_table4.py
+T4.isic2017.short_r090	23.3	ISIC 2017 (melanoma) shortfall MDE/margin at r=0.9 (23.262; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.isic2017.short_r095	16.4	ISIC 2017 (melanoma) shortfall MDE/margin at r=0.95 (16.449; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.isic2017.short_r099	7.4	ISIC 2017 (melanoma) shortfall MDE/margin at r=0.99 (7.356; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.herg.n_pos	97	TDC hERG test positives	artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group	cr_table4.py
+T4.herg.n_neg	35	TDC hERG test negatives	artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group	cr_table4.py
+T4.herg.auroc	0.88	TDC hERG AUROC level (top entry; second 0.875)	artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group	cr_table4.py
+T4.herg.margin	0.005	TDC hERG top-two margin	artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group	cr_table4.py
+T4.herg.estimand	TDC hERG: hERG channel blockade (single binary label, molecule-level)	TDC hERG estimand	artifact/screen_estimands.json (from refs/cross_benchmark_screen.md)	cr_table4.py
+T4.herg.source	tdcommons.ai admet_group	TDC hERG primary source of n_test, n_pos, n_neg, best, second, margin	artifact/refs/cross_benchmark_screen.md:source column	cr_table4.py
+T4.herg.short_r090	7.3	TDC hERG shortfall MDE/margin at r=0.9 (7.289; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.herg.short_r095	5.2	TDC hERG shortfall MDE/margin at r=0.95 (5.154; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.herg.short_r099	2.3	TDC hERG shortfall MDE/margin at r=0.99 (2.305; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.ames.n_pos	870	TDC Ames test positives	artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group	cr_table4.py
+T4.ames.n_neg	587	TDC Ames test negatives	artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group	cr_table4.py
+T4.ames.auroc	0.871	TDC Ames AUROC level (top entry; second 0.87)	artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group	cr_table4.py
+T4.ames.margin	0.001	TDC Ames top-two margin	artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group	cr_table4.py
+T4.ames.estimand	TDC Ames: Ames mutagenicity (single binary label, molecule-level)	TDC Ames estimand	artifact/screen_estimands.json (from refs/cross_benchmark_screen.md)	cr_table4.py
+T4.ames.source	tdcommons.ai admet_group	TDC Ames primary source of n_test, n_pos, n_neg, best, second, margin	artifact/refs/cross_benchmark_screen.md:source column	cr_table4.py
+T4.ames.short_r090	11.4	TDC Ames shortfall MDE/margin at r=0.9 (11.351; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.ames.short_r095	8.0	TDC Ames shortfall MDE/margin at r=0.95 (8.027; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.ames.short_r099	3.6	TDC Ames shortfall MDE/margin at r=0.99 (3.590; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.bbb.n_pos	328	TDC BBB_Martins test positives	artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group	cr_table4.py
+T4.bbb.n_neg	78	TDC BBB_Martins test negatives	artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group	cr_table4.py
+T4.bbb.auroc	0.924	TDC BBB_Martins AUROC level (top entry; second 0.92)	artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group	cr_table4.py
+T4.bbb.margin	0.004	TDC BBB_Martins top-two margin	artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group	cr_table4.py
+T4.bbb.estimand	TDC BBB_Martins: blood-brain-barrier penetration (single binary label, molecule-level)	TDC BBB_Martins estimand	artifact/screen_estimands.json (from refs/cross_benchmark_screen.md)	cr_table4.py
+T4.bbb.source	tdcommons.ai admet_group	TDC BBB_Martins primary source of n_test, n_pos, n_neg, best, second, margin	artifact/refs/cross_benchmark_screen.md:source column	cr_table4.py
+T4.bbb.short_r090	4.1	TDC BBB_Martins shortfall MDE/margin at r=0.9 (4.056; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.bbb.short_r095	2.9	TDC BBB_Martins shortfall MDE/margin at r=0.95 (2.868; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.bbb.short_r099	1.3	TDC BBB_Martins shortfall MDE/margin at r=0.99 (1.282; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.dili.n_pos	50	TDC DILI test positives	artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group	cr_table4.py
+T4.dili.n_neg	46	TDC DILI test negatives	artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group	cr_table4.py
+T4.dili.auroc	0.956	TDC DILI AUROC level (top entry; second 0.925)	artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group	cr_table4.py
+T4.dili.margin	0.031	TDC DILI top-two margin	artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group	cr_table4.py
+T4.dili.estimand	TDC DILI: drug-induced liver injury (single binary label, molecule-level)	TDC DILI estimand	artifact/screen_estimands.json (from refs/cross_benchmark_screen.md)	cr_table4.py
+T4.dili.source	tdcommons.ai admet_group	TDC DILI primary source of n_test, n_pos, n_neg, best, second, margin	artifact/refs/cross_benchmark_screen.md:source column	cr_table4.py
+T4.dili.short_r090	0.87	TDC DILI shortfall MDE/margin at r=0.9 (0.865; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.dili.short_r095	0.61	TDC DILI shortfall MDE/margin at r=0.95 (0.612; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.dili.short_r099	0.27	TDC DILI shortfall MDE/margin at r=0.99 (0.274; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.pgp.n_pos	124	TDC Pgp_Broccatelli test positives	artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group	cr_table4.py
+T4.pgp.n_neg	121	TDC Pgp_Broccatelli test negatives	artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group	cr_table4.py
+T4.pgp.auroc	0.938	TDC Pgp_Broccatelli AUROC level (top entry; second 0.935)	artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group	cr_table4.py
+T4.pgp.margin	0.003	TDC Pgp_Broccatelli top-two margin	artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group	cr_table4.py
+T4.pgp.estimand	TDC Pgp_Broccatelli: P-glycoprotein inhibition (single binary label, molecule-level)	TDC Pgp_Broccatelli estimand	artifact/screen_estimands.json (from refs/cross_benchmark_screen.md)	cr_table4.py
+T4.pgp.source	tdcommons.ai admet_group	TDC Pgp_Broccatelli primary source of n_test, n_pos, n_neg, best, second, margin	artifact/refs/cross_benchmark_screen.md:source column	cr_table4.py
+T4.pgp.short_r090	6.7	TDC Pgp_Broccatelli shortfall MDE/margin at r=0.9 (6.693; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.pgp.short_r095	4.7	TDC Pgp_Broccatelli shortfall MDE/margin at r=0.95 (4.733; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.pgp.short_r099	2.1	TDC Pgp_Broccatelli shortfall MDE/margin at r=0.99 (2.117; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.bioav.n_pos	97	TDC Bioavailability_Ma test positives	artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group	cr_table4.py
+T4.bioav.n_neg	31	TDC Bioavailability_Ma test negatives	artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group	cr_table4.py
+T4.bioav.auroc	0.942	TDC Bioavailability_Ma AUROC level (top entry; second 0.938)	artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group	cr_table4.py
+T4.bioav.margin	0.004	TDC Bioavailability_Ma top-two margin	artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group	cr_table4.py
+T4.bioav.estimand	TDC Bioavailability_Ma: oral bioavailability (single binary label, molecule-level)	TDC Bioavailability_Ma estimand	artifact/screen_estimands.json (from refs/cross_benchmark_screen.md)	cr_table4.py
+T4.bioav.source	tdcommons.ai admet_group	TDC Bioavailability_Ma primary source of n_test, n_pos, n_neg, best, second, margin	artifact/refs/cross_benchmark_screen.md:source column	cr_table4.py
+T4.bioav.short_r090	6.1	TDC Bioavailability_Ma shortfall MDE/margin at r=0.9 (6.091; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.bioav.short_r095	4.3	TDC Bioavailability_Ma shortfall MDE/margin at r=0.95 (4.307; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.bioav.short_r099	1.9	TDC Bioavailability_Ma shortfall MDE/margin at r=0.99 (1.926; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.hia.n_pos	90	TDC HIA_Hou test positives	artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group	cr_table4.py
+T4.hia.n_neg	27	TDC HIA_Hou test negatives	artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group	cr_table4.py
+T4.hia.auroc	0.993	TDC HIA_Hou AUROC level (top entry; second 0.99)	artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group	cr_table4.py
+T4.hia.margin	0.003	TDC HIA_Hou top-two margin	artifact/screen_table.json:rows_at_r0.9[id]; scalars from tdcommons.ai admet_group	cr_table4.py
+T4.hia.estimand	TDC HIA_Hou: human intestinal absorption (single binary label, molecule-level)	TDC HIA_Hou estimand	artifact/screen_estimands.json (from refs/cross_benchmark_screen.md)	cr_table4.py
+T4.hia.source	tdcommons.ai admet_group	TDC HIA_Hou primary source of n_test, n_pos, n_neg, best, second, margin	artifact/refs/cross_benchmark_screen.md:source column	cr_table4.py
+T4.hia.short_r090	2.7	TDC HIA_Hou shortfall MDE/margin at r=0.9 (2.696; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.hia.short_r095	1.9	TDC HIA_Hou shortfall MDE/margin at r=0.95 (1.907; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.hia.short_r099	0.85	TDC HIA_Hou shortfall MDE/margin at r=0.99 (0.853; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.criteo.n_pos	2184000	Criteo (CTR) test positives	artifact/screen_table.json:rows_at_r0.9[id]; scalars from BARS/FuxiCTR openbenchmark.github.io/BARS	cr_table4.py
+T4.criteo.n_neg	6216000	Criteo (CTR) test negatives	artifact/screen_table.json:rows_at_r0.9[id]; scalars from BARS/FuxiCTR openbenchmark.github.io/BARS	cr_table4.py
+T4.criteo.auroc	0.814	Criteo (CTR) AUROC level (top entry; second 0.813)	artifact/screen_table.json:rows_at_r0.9[id]; scalars from BARS/FuxiCTR openbenchmark.github.io/BARS	cr_table4.py
+T4.criteo.margin	0.001	Criteo (CTR) top-two margin	artifact/screen_table.json:rows_at_r0.9[id]; scalars from BARS/FuxiCTR openbenchmark.github.io/BARS	cr_table4.py
+T4.criteo.estimand	Criteo: display-ad click-through (click vs no click, impression-level); positive control	Criteo (CTR) estimand	artifact/screen_estimands.json (from refs/cross_benchmark_screen.md)	cr_table4.py
+T4.criteo.source	BARS/FuxiCTR openbenchmark.github.io/BARS	Criteo (CTR) primary source of n_test, n_pos, n_neg, best, second, margin	artifact/refs/cross_benchmark_screen.md:source column	cr_table4.py
+T4.criteo.short_r090	0.23	Criteo (CTR) shortfall MDE/margin at r=0.9 (0.234; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.criteo.short_r095	0.17	Criteo (CTR) shortfall MDE/margin at r=0.95 (0.166; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.criteo.short_r099	0.07	Criteo (CTR) shortfall MDE/margin at r=0.99 (0.074; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.higgs.n_pos	265000	HIGGS (deep vs shallow) test positives	artifact/screen_table.json:rows_at_r0.9[id]; scalars from UCI HIGGS; Baldi 2014 arXiv1402.4735	cr_table4.py
+T4.higgs.n_neg	235000	HIGGS (deep vs shallow) test negatives	artifact/screen_table.json:rows_at_r0.9[id]; scalars from UCI HIGGS; Baldi 2014 arXiv1402.4735	cr_table4.py
+T4.higgs.auroc	0.84	HIGGS (deep vs shallow) AUROC level (top entry; second 0.786)	artifact/screen_table.json:rows_at_r0.9[id]; scalars from UCI HIGGS; Baldi 2014 arXiv1402.4735	cr_table4.py
+T4.higgs.margin	0.0535	HIGGS (deep vs shallow) top-two margin	artifact/screen_table.json:rows_at_r0.9[id]; scalars from UCI HIGGS; Baldi 2014 arXiv1402.4735	cr_table4.py
+T4.higgs.estimand	HIGGS: signal (Higgs-boson process) vs background collision event; deep vs shallow MLP trained here; positive control	HIGGS (deep vs shallow) estimand	artifact/screen_estimands.json (from refs/cross_benchmark_screen.md)	cr_table4.py
+T4.higgs.source	UCI HIGGS; Baldi 2014 arXiv1402.4735	HIGGS (deep vs shallow) primary source of n_test, n_pos, n_neg, best, second, margin	artifact/refs/cross_benchmark_screen.md:source column	cr_table4.py
+T4.higgs.short_r090	0.01	HIGGS (deep vs shallow) shortfall MDE/margin at r=0.9 (0.013; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.higgs.short_r095	0.01	HIGGS (deep vs shallow) shortfall MDE/margin at r=0.95 (0.009; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.higgs.short_r099	0.0	HIGGS (deep vs shallow) shortfall MDE/margin at r=0.99 (0.004; >1 = unresolvable)	artifact/screen_table.json:rows_at_r0.9[id] n_pos,n_neg,best,margin; Hanley-McNeil (src/law.py)	cr_table4.py
+T4.n_unresolvable.r090	10	of the 12 screened leaderboards, number unresolvable at r=0.9	artifact/screen_table.json:rows_at_r0.9[id]	cr_table4.py
+T4.n_unresolvable.r095	10	of the 12 screened leaderboards, number unresolvable at r=0.95	artifact/screen_table.json:rows_at_r0.9[id]	cr_table4.py
+T4.n_unresolvable.r099	8	of the 12 screened leaderboards, number unresolvable at r=0.99	artifact/screen_table.json:rows_at_r0.9[id]	cr_table4.py
+tox21.auc.emb_chemberta	0.7704	Tox21 emb_chemberta test AUROC (709 labelled molecules, 32 positives)	artifact/predictions/Tox21/emb_chemberta.csv	cr_tox21.py
+tox21.auc.emb_molformer	0.7827	Tox21 emb_molformer test AUROC (709 labelled molecules, 32 positives)	artifact/predictions/Tox21/emb_molformer.csv	cr_tox21.py
+tox21.auc.fp_lgbm	0.7688	Tox21 fp_lgbm test AUROC (709 labelled molecules, 32 positives)	artifact/predictions/Tox21/fp_lgbm.csv	cr_tox21.py
+tox21.auc.fp_rf	0.7623	Tox21 fp_rf test AUROC (709 labelled molecules, 32 positives)	artifact/predictions/Tox21/fp_rf.csv	cr_tox21.py
+tox21.auc.min	0.76	smallest of the four Tox21 fingerprint/embedding AUROCs	predictions/Tox21/*.csv	cr_tox21.py
+tox21.auc.max	0.78	largest of the four Tox21 fingerprint/embedding AUROCs	predictions/Tox21/*.csv	cr_tox21.py
+seedci.df	16	degrees of freedom of the pooled seed SD (4 architectures x 5 seeds)	artifact/gnn_matrix.json	cr_misc.py
+seedci.lo	0.745	95% CI lower factor on the pooled seed SD, sqrt(df/chi2_.975)	arithmetic (chi-square)	cr_misc.py
+seedci.hi	1.522	95% CI upper factor on the pooled seed SD, sqrt(df/chi2_.025)	arithmetic (chi-square)	cr_misc.py
+seedci.lower_exceeds_margin	6	tasks where lower CI end of seed SD exceeds the top-two margin (ClinTox 0.0136 vs 0.013)	artifact/gnn_matrix.json; leaderboard.json	cr_misc.py
+c1.bace.se_boot	0.031	BACE bootstrap SE of the composition (molnet_table.json se_boot)	artifact/molnet_table.json:BACE.se_boot	cr_misc.py
+c1.bace.se_delong	0.034	BACE DeLong SE of the best single-task model	artifact/molnet_table.json:BACE.se_delong_task0	cr_misc.py
+c1.bace.reldiff_pct	8.0	BACE |bootstrap - DeLong| / DeLong, percent (paper: within 10%)	artifact/molnet_table.json:BACE	cr_misc.py
+c1.bbbp.se_boot	0.036	BBBP bootstrap SE of the composition (molnet_table.json se_boot)	artifact/molnet_table.json:BBBP.se_boot	cr_misc.py
+c1.bbbp.se_delong	0.036	BBBP DeLong SE of the best single-task model	artifact/molnet_table.json:BBBP.se_delong_task0	cr_misc.py
+c1.bbbp.reldiff_pct	0.3	BBBP |bootstrap - DeLong| / DeLong, percent (paper: within 10%)	artifact/molnet_table.json:BBBP	cr_misc.py
+c1.hiv.se_boot	0.025	HIV bootstrap SE of the composition (molnet_table.json se_boot)	artifact/molnet_table.json:HIV.se_boot	cr_misc.py
+c1.hiv.se_delong	0.023	HIV DeLong SE of the best single-task model	artifact/molnet_table.json:HIV.se_delong_task0	cr_misc.py
+c1.hiv.reldiff_pct	7.9	HIV |bootstrap - DeLong| / DeLong, percent (paper: within 10%)	artifact/molnet_table.json:HIV	cr_misc.py
+obs.tox21.top5_spread	0.034	observed-covariance board: Tox21 top-five spread	artifact/selection_observed.json:Tox21.top5_spread	cr_misc.py
+obs.tox21.pcs_vs_boot	0.012	Tox21: |full-covariance PCS - bootstrap rank-one frequency|	artifact/selection_observed.json:Tox21	cr_misc.py
+obs.max_gap	0.076	largest |full-covariance PCS - bootstrap rank-one frequency| over six tasks (ClinTox)	artifact/selection_observed.json	cr_misc.py
+obs.r_cross.median	0.58	median DeLong r over 36 cross-representation pairs	artifact/measured_r.json:[].r_delong	cr_misc.py
+obs.r_cross.median_prefix	0.568	cross-representation median r from deep_r.json	artifact/deep_r.json:cross_r_median	cr_misc.py
+reqn.d0005.r09.bace	8900	BACE: test size at which a 0.005 gap is resolvable at r=0.9 (n (MDE/0.005)^2; paper: "about 1e4")	report_final.json SE; molnet_table.json n_test	cr_misc.py
+reqn.d0005.r09.bbbp	16300	BBBP: test size at which a 0.005 gap is resolvable at r=0.9 (n (MDE/0.005)^2; paper: "about 1e4")	report_final.json SE; molnet_table.json n_test	cr_misc.py
+reqn.d0005.r09.clintox	1600	ClinTox: test size at which a 0.005 gap is resolvable at r=0.9 (n (MDE/0.005)^2; paper: "about 1e4")	report_final.json SE; molnet_table.json n_test	cr_misc.py
+reqn.d0005.r09.sider	3000	SIDER: test size at which a 0.005 gap is resolvable at r=0.9 (n (MDE/0.005)^2; paper: "about 1e4")	report_final.json SE; molnet_table.json n_test	cr_misc.py
+reqn.d0005.r09.tox21	11500	Tox21: test size at which a 0.005 gap is resolvable at r=0.9 (n (MDE/0.005)^2; paper: "about 1e4")	report_final.json SE; molnet_table.json n_test	cr_misc.py
+reqn.d0005.r09.hiv	155000	HIV: test size at which a 0.005 gap is resolvable at r=0.9 (n (MDE/0.005)^2; paper: "about 1e4")	report_final.json SE; molnet_table.json n_test	cr_misc.py
+calib.nested.slope	1.01	calibration slope, observed on nested-half predicted reversal rate, 240 pairs	artifact/regen_20261209/calibration.json (delta, se_diff, obs_flip_halfsplit)	cr_calibration.py
+calib.nested.rmse	0.033	RMSE of nested-half prediction against observed reversal rate	artifact/regen_20261209/calibration.json (delta, se_diff, obs_flip_halfsplit)	cr_calibration.py
+calib.n_pairs	240	MoleculeNet model pairs in the calibration	artifact/regen_20261209/calibration.json (delta, se_diff, obs_flip_halfsplit)	cr_calibration.py

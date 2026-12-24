@@ -1,0 +1,1682 @@
+[
+ {
+  "dataset": "BACE",
+  "delta": -0.0257,
+  "se_diff": 0.0295,
+  "pred_flip": 0.2687,
+  "obs_flip_halfsplit": 0.2188
+ },
+ {
+  "dataset": "BACE",
+  "delta": 0.021,
+  "se_diff": 0.014,
+  "pred_flip": 0.1439,
+  "obs_flip_halfsplit": 0.0938
+ },
+ {
+  "dataset": "BACE",
+  "delta": 0.072,
+  "se_diff": 0.0381,
+  "pred_flip": 0.0908,
+  "obs_flip_halfsplit": 0.05
+ },
+ {
+  "dataset": "BACE",
+  "delta": -0.0089,
+  "se_diff": 0.0188,
+  "pred_flip": 0.3696,
+  "obs_flip_halfsplit": 0.3063
+ },
+ {
+  "dataset": "BACE",
+  "delta": -0.0019,
+  "se_diff": 0.042,
+  "pred_flip": 0.4872,
+  "obs_flip_halfsplit": 0.5188
+ },
+ {
+  "dataset": "BACE",
+  "delta": 0.0829,
+  "se_diff": 0.0411,
+  "pred_flip": 0.077,
+  "obs_flip_halfsplit": 0.0
+ },
+ {
+  "dataset": "BACE",
+  "delta": -0.1288,
+  "se_diff": 0.0378,
+  "pred_flip": 0.008,
+  "obs_flip_halfsplit": 0.0
+ },
+ {
+  "dataset": "BACE",
+  "delta": -0.0174,
+  "se_diff": 0.0334,
+  "pred_flip": 0.3563,
+  "obs_flip_halfsplit": 0.3312
+ },
+ {
+  "dataset": "BACE",
+  "delta": 0.0763,
+  "se_diff": 0.0463,
+  "pred_flip": 0.1217,
+  "obs_flip_halfsplit": 0.0688
+ },
+ {
+  "dataset": "BACE",
+  "delta": -0.0273,
+  "se_diff": 0.0459,
+  "pred_flip": 0.3372,
+  "obs_flip_halfsplit": 0.275
+ },
+ {
+  "dataset": "BACE",
+  "delta": -0.0715,
+  "se_diff": 0.0423,
+  "pred_flip": 0.1161,
+  "obs_flip_halfsplit": 0.05
+ },
+ {
+  "dataset": "BACE",
+  "delta": 0.0662,
+  "se_diff": 0.0385,
+  "pred_flip": 0.112,
+  "obs_flip_halfsplit": 0.0563
+ },
+ {
+  "dataset": "BACE",
+  "delta": -0.0081,
+  "se_diff": 0.0385,
+  "pred_flip": 0.4409,
+  "obs_flip_halfsplit": 0.4813
+ },
+ {
+  "dataset": "BACE",
+  "delta": -0.1055,
+  "se_diff": 0.0401,
+  "pred_flip": 0.0312,
+  "obs_flip_halfsplit": 0.0
+ },
+ {
+  "dataset": "BACE",
+  "delta": 0.0273,
+  "se_diff": 0.0318,
+  "pred_flip": 0.272,
+  "obs_flip_halfsplit": 0.2375
+ },
+ {
+  "dataset": "BACE",
+  "delta": 0.0468,
+  "se_diff": 0.0477,
+  "pred_flip": 0.2442,
+  "obs_flip_halfsplit": 0.1437
+ },
+ {
+  "dataset": "BACE",
+  "delta": 0.0068,
+  "se_diff": 0.0207,
+  "pred_flip": 0.4084,
+  "obs_flip_halfsplit": 0.3438
+ },
+ {
+  "dataset": "BACE",
+  "delta": 0.0237,
+  "se_diff": 0.038,
+  "pred_flip": 0.3295,
+  "obs_flip_halfsplit": 0.2875
+ },
+ {
+  "dataset": "BACE",
+  "delta": 0.053,
+  "se_diff": 0.0378,
+  "pred_flip": 0.1609,
+  "obs_flip_halfsplit": 0.0688
+ },
+ {
+  "dataset": "BACE",
+  "delta": 0.0115,
+  "se_diff": 0.0274,
+  "pred_flip": 0.3835,
+  "obs_flip_halfsplit": 0.3875
+ },
+ {
+  "dataset": "BACE",
+  "delta": 0.0254,
+  "se_diff": 0.0299,
+  "pred_flip": 0.2738,
+  "obs_flip_halfsplit": 0.2437
+ },
+ {
+  "dataset": "BACE",
+  "delta": 0.0866,
+  "se_diff": 0.0311,
+  "pred_flip": 0.0245,
+  "obs_flip_halfsplit": 0.0063
+ },
+ {
+  "dataset": "BACE",
+  "delta": -0.0334,
+  "se_diff": 0.0292,
+  "pred_flip": 0.2092,
+  "obs_flip_halfsplit": 0.1375
+ },
+ {
+  "dataset": "BACE",
+  "delta": -0.052,
+  "se_diff": 0.0457,
+  "pred_flip": 0.2108,
+  "obs_flip_halfsplit": 0.1437
+ },
+ {
+  "dataset": "BACE",
+  "delta": -0.0616,
+  "se_diff": 0.0351,
+  "pred_flip": 0.1075,
+  "obs_flip_halfsplit": 0.025
+ },
+ {
+  "dataset": "BACE",
+  "delta": -0.0054,
+  "se_diff": 0.0182,
+  "pred_flip": 0.4171,
+  "obs_flip_halfsplit": 0.3688
+ },
+ {
+  "dataset": "BACE",
+  "delta": -0.0024,
+  "se_diff": 0.03,
+  "pred_flip": 0.4771,
+  "obs_flip_halfsplit": 0.5125
+ },
+ {
+  "dataset": "BACE",
+  "delta": 0.0137,
+  "se_diff": 0.0296,
+  "pred_flip": 0.3716,
+  "obs_flip_halfsplit": 0.2875
+ },
+ {
+  "dataset": "BACE",
+  "delta": 0.1283,
+  "se_diff": 0.0427,
+  "pred_flip": 0.0167,
+  "obs_flip_halfsplit": 0.0063
+ },
+ {
+  "dataset": "BACE",
+  "delta": 0.044,
+  "se_diff": 0.0338,
+  "pred_flip": 0.1789,
+  "obs_flip_halfsplit": 0.0938
+ },
+ {
+  "dataset": "BACE",
+  "delta": -0.0634,
+  "se_diff": 0.0424,
+  "pred_flip": 0.1451,
+  "obs_flip_halfsplit": 0.0625
+ },
+ {
+  "dataset": "BACE",
+  "delta": -0.0153,
+  "se_diff": 0.0463,
+  "pred_flip": 0.4077,
+  "obs_flip_halfsplit": 0.35
+ },
+ {
+  "dataset": "BACE",
+  "delta": -0.0043,
+  "se_diff": 0.0424,
+  "pred_flip": 0.4711,
+  "obs_flip_halfsplit": 0.5125
+ },
+ {
+  "dataset": "BACE",
+  "delta": -0.0723,
+  "se_diff": 0.0335,
+  "pred_flip": 0.0636,
+  "obs_flip_halfsplit": 0.0
+ },
+ {
+  "dataset": "BACE",
+  "delta": -0.0438,
+  "se_diff": 0.0334,
+  "pred_flip": 0.1768,
+  "obs_flip_halfsplit": 0.0938
+ },
+ {
+  "dataset": "BACE",
+  "delta": 0.0494,
+  "se_diff": 0.0402,
+  "pred_flip": 0.1927,
+  "obs_flip_halfsplit": 0.0813
+ },
+ {
+  "dataset": "BACE",
+  "delta": 0.0423,
+  "se_diff": 0.032,
+  "pred_flip": 0.1752,
+  "obs_flip_halfsplit": 0.125
+ },
+ {
+  "dataset": "BACE",
+  "delta": 0.0699,
+  "se_diff": 0.0344,
+  "pred_flip": 0.0752,
+  "obs_flip_halfsplit": 0.0187
+ },
+ {
+  "dataset": "BACE",
+  "delta": 0.0737,
+  "se_diff": 0.048,
+  "pred_flip": 0.1387,
+  "obs_flip_halfsplit": 0.0375
+ },
+ {
+  "dataset": "BACE",
+  "delta": -0.0045,
+  "se_diff": 0.0284,
+  "pred_flip": 0.4552,
+  "obs_flip_halfsplit": 0.45
+ },
+ {
+  "dataset": "BBBP",
+  "delta": 0.0491,
+  "se_diff": 0.0309,
+  "pred_flip": 0.1305,
+  "obs_flip_halfsplit": 0.05
+ },
+ {
+  "dataset": "BBBP",
+  "delta": 0.0596,
+  "se_diff": 0.0259,
+  "pred_flip": 0.0521,
+  "obs_flip_halfsplit": 0.0063
+ },
+ {
+  "dataset": "BBBP",
+  "delta": -0.0334,
+  "se_diff": 0.0294,
+  "pred_flip": 0.211,
+  "obs_flip_halfsplit": 0.1938
+ },
+ {
+  "dataset": "BBBP",
+  "delta": -0.0396,
+  "se_diff": 0.0299,
+  "pred_flip": 0.1742,
+  "obs_flip_halfsplit": 0.0688
+ },
+ {
+  "dataset": "BBBP",
+  "delta": 0.0138,
+  "se_diff": 0.0432,
+  "pred_flip": 0.4103,
+  "obs_flip_halfsplit": 0.4188
+ },
+ {
+  "dataset": "BBBP",
+  "delta": 0.0114,
+  "se_diff": 0.0293,
+  "pred_flip": 0.3919,
+  "obs_flip_halfsplit": 0.3688
+ },
+ {
+  "dataset": "BBBP",
+  "delta": 0.0443,
+  "se_diff": 0.03,
+  "pred_flip": 0.1481,
+  "obs_flip_halfsplit": 0.0688
+ },
+ {
+  "dataset": "BBBP",
+  "delta": -0.0006,
+  "se_diff": 0.0159,
+  "pred_flip": 0.4897,
+  "obs_flip_halfsplit": 0.4875
+ },
+ {
+  "dataset": "BBBP",
+  "delta": 0.0021,
+  "se_diff": 0.0364,
+  "pred_flip": 0.4839,
+  "obs_flip_halfsplit": 0.525
+ },
+ {
+  "dataset": "BBBP",
+  "delta": -0.0241,
+  "se_diff": 0.0204,
+  "pred_flip": 0.2021,
+  "obs_flip_halfsplit": 0.1437
+ },
+ {
+  "dataset": "BBBP",
+  "delta": 0.0242,
+  "se_diff": 0.0262,
+  "pred_flip": 0.2567,
+  "obs_flip_halfsplit": 0.225
+ },
+ {
+  "dataset": "BBBP",
+  "delta": 0.0192,
+  "se_diff": 0.0178,
+  "pred_flip": 0.2229,
+  "obs_flip_halfsplit": 0.1625
+ },
+ {
+  "dataset": "BBBP",
+  "delta": -0.0155,
+  "se_diff": 0.0187,
+  "pred_flip": 0.2793,
+  "obs_flip_halfsplit": 0.15
+ },
+ {
+  "dataset": "BBBP",
+  "delta": 0.0117,
+  "se_diff": 0.0259,
+  "pred_flip": 0.3748,
+  "obs_flip_halfsplit": 0.4188
+ },
+ {
+  "dataset": "BBBP",
+  "delta": -0.0815,
+  "se_diff": 0.0309,
+  "pred_flip": 0.0312,
+  "obs_flip_halfsplit": 0.0
+ },
+ {
+  "dataset": "BBBP",
+  "delta": 0.0162,
+  "se_diff": 0.0312,
+  "pred_flip": 0.3567,
+  "obs_flip_halfsplit": 0.325
+ },
+ {
+  "dataset": "BBBP",
+  "delta": -0.014,
+  "se_diff": 0.0178,
+  "pred_flip": 0.2888,
+  "obs_flip_halfsplit": 0.2313
+ },
+ {
+  "dataset": "BBBP",
+  "delta": -0.0407,
+  "se_diff": 0.0217,
+  "pred_flip": 0.0928,
+  "obs_flip_halfsplit": 0.0312
+ },
+ {
+  "dataset": "BBBP",
+  "delta": -0.021,
+  "se_diff": 0.0163,
+  "pred_flip": 0.1812,
+  "obs_flip_halfsplit": 0.1313
+ },
+ {
+  "dataset": "BBBP",
+  "delta": 0.0274,
+  "se_diff": 0.0416,
+  "pred_flip": 0.3208,
+  "obs_flip_halfsplit": 0.2375
+ },
+ {
+  "dataset": "BBBP",
+  "delta": 0.043,
+  "se_diff": 0.0256,
+  "pred_flip": 0.1177,
+  "obs_flip_halfsplit": 0.0688
+ },
+ {
+  "dataset": "BBBP",
+  "delta": 0.0122,
+  "se_diff": 0.0275,
+  "pred_flip": 0.3775,
+  "obs_flip_halfsplit": 0.3625
+ },
+ {
+  "dataset": "BBBP",
+  "delta": 0.0762,
+  "se_diff": 0.0268,
+  "pred_flip": 0.0222,
+  "obs_flip_halfsplit": 0.0
+ },
+ {
+  "dataset": "BBBP",
+  "delta": 0.0283,
+  "se_diff": 0.0241,
+  "pred_flip": 0.2032,
+  "obs_flip_halfsplit": 0.0938
+ },
+ {
+  "dataset": "BBBP",
+  "delta": 0.0055,
+  "se_diff": 0.0384,
+  "pred_flip": 0.4594,
+  "obs_flip_halfsplit": 0.475
+ },
+ {
+  "dataset": "BBBP",
+  "delta": -0.0148,
+  "se_diff": 0.0155,
+  "pred_flip": 0.2498,
+  "obs_flip_halfsplit": 0.1875
+ },
+ {
+  "dataset": "BBBP",
+  "delta": 0.0022,
+  "se_diff": 0.0373,
+  "pred_flip": 0.4836,
+  "obs_flip_halfsplit": 0.4938
+ },
+ {
+  "dataset": "BBBP",
+  "delta": 0.0026,
+  "se_diff": 0.0267,
+  "pred_flip": 0.473,
+  "obs_flip_halfsplit": 0.4938
+ },
+ {
+  "dataset": "BBBP",
+  "delta": -0.0136,
+  "se_diff": 0.0217,
+  "pred_flip": 0.329,
+  "obs_flip_halfsplit": 0.2812
+ },
+ {
+  "dataset": "BBBP",
+  "delta": 0.0617,
+  "se_diff": 0.0255,
+  "pred_flip": 0.0437,
+  "obs_flip_halfsplit": 0.0063
+ },
+ {
+  "dataset": "BBBP",
+  "delta": 0.008,
+  "se_diff": 0.0282,
+  "pred_flip": 0.4205,
+  "obs_flip_halfsplit": 0.3625
+ },
+ {
+  "dataset": "BBBP",
+  "delta": -0.0114,
+  "se_diff": 0.0258,
+  "pred_flip": 0.377,
+  "obs_flip_halfsplit": 0.3312
+ },
+ {
+  "dataset": "BBBP",
+  "delta": -0.0513,
+  "se_diff": 0.0236,
+  "pred_flip": 0.0622,
+  "obs_flip_halfsplit": 0.0125
+ },
+ {
+  "dataset": "BBBP",
+  "delta": -0.0665,
+  "se_diff": 0.0249,
+  "pred_flip": 0.0294,
+  "obs_flip_halfsplit": 0.0063
+ },
+ {
+  "dataset": "BBBP",
+  "delta": 0.0088,
+  "se_diff": 0.0196,
+  "pred_flip": 0.3756,
+  "obs_flip_halfsplit": 0.3187
+ },
+ {
+  "dataset": "BBBP",
+  "delta": 0.0271,
+  "se_diff": 0.0272,
+  "pred_flip": 0.2407,
+  "obs_flip_halfsplit": 0.1688
+ },
+ {
+  "dataset": "BBBP",
+  "delta": 0.0082,
+  "se_diff": 0.0407,
+  "pred_flip": 0.4436,
+  "obs_flip_halfsplit": 0.35
+ },
+ {
+  "dataset": "BBBP",
+  "delta": 0.0229,
+  "se_diff": 0.0189,
+  "pred_flip": 0.1968,
+  "obs_flip_halfsplit": 0.1437
+ },
+ {
+  "dataset": "BBBP",
+  "delta": -0.0372,
+  "se_diff": 0.0292,
+  "pred_flip": 0.1836,
+  "obs_flip_halfsplit": 0.175
+ },
+ {
+  "dataset": "BBBP",
+  "delta": -0.0081,
+  "se_diff": 0.0284,
+  "pred_flip": 0.42,
+  "obs_flip_halfsplit": 0.3625
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": 0.0655,
+  "se_diff": 0.0544,
+  "pred_flip": 0.1971,
+  "obs_flip_halfsplit": 0.1187
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": -0.024,
+  "se_diff": 0.0456,
+  "pred_flip": 0.3549,
+  "obs_flip_halfsplit": 0.35
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": 0.0711,
+  "se_diff": 0.0524,
+  "pred_flip": 0.1687,
+  "obs_flip_halfsplit": 0.1187
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": 0.0416,
+  "se_diff": 0.041,
+  "pred_flip": 0.2369,
+  "obs_flip_halfsplit": 0.175
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": -0.1167,
+  "se_diff": 0.0537,
+  "pred_flip": 0.0623,
+  "obs_flip_halfsplit": 0.0063
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": -0.1111,
+  "se_diff": 0.0451,
+  "pred_flip": 0.0409,
+  "obs_flip_halfsplit": 0.0375
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": 0.0631,
+  "se_diff": 0.0583,
+  "pred_flip": 0.2218,
+  "obs_flip_halfsplit": 0.1625
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": 0.0272,
+  "se_diff": 0.03,
+  "pred_flip": 0.2611,
+  "obs_flip_halfsplit": 0.2138
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": 0.0024,
+  "se_diff": 0.046,
+  "pred_flip": 0.4853,
+  "obs_flip_halfsplit": 0.5188
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": -0.1063,
+  "se_diff": 0.0519,
+  "pred_flip": 0.0736,
+  "obs_flip_halfsplit": 0.025
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": 0.0392,
+  "se_diff": 0.018,
+  "pred_flip": 0.0622,
+  "obs_flip_halfsplit": 0.025
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": 0.0104,
+  "se_diff": 0.0315,
+  "pred_flip": 0.4078,
+  "obs_flip_halfsplit": 0.3625
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": -0.0911,
+  "se_diff": 0.0457,
+  "pred_flip": 0.0791,
+  "obs_flip_halfsplit": 0.0312
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": -0.0304,
+  "se_diff": 0.0203,
+  "pred_flip": 0.145,
+  "obs_flip_halfsplit": 0.1562
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": -0.012,
+  "se_diff": 0.0411,
+  "pred_flip": 0.4183,
+  "obs_flip_halfsplit": 0.478
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": -0.0999,
+  "se_diff": 0.0523,
+  "pred_flip": 0.0884,
+  "obs_flip_halfsplit": 0.0252
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": 0.0112,
+  "se_diff": 0.0457,
+  "pred_flip": 0.4313,
+  "obs_flip_halfsplit": 0.4375
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": -0.0288,
+  "se_diff": 0.0518,
+  "pred_flip": 0.3472,
+  "obs_flip_halfsplit": 0.3711
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": 0.0096,
+  "se_diff": 0.0525,
+  "pred_flip": 0.4486,
+  "obs_flip_halfsplit": 0.4562
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": 0.0048,
+  "se_diff": 0.0191,
+  "pred_flip": 0.4294,
+  "obs_flip_halfsplit": 0.4188
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": -0.012,
+  "se_diff": 0.059,
+  "pred_flip": 0.4429,
+  "obs_flip_halfsplit": 0.4875
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": -0.0104,
+  "se_diff": 0.0154,
+  "pred_flip": 0.3162,
+  "obs_flip_halfsplit": 0.2875
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": -0.0248,
+  "se_diff": 0.0178,
+  "pred_flip": 0.1619,
+  "obs_flip_halfsplit": 0.075
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": 0.0072,
+  "se_diff": 0.0254,
+  "pred_flip": 0.4207,
+  "obs_flip_halfsplit": 0.3688
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": 0.0128,
+  "se_diff": 0.0197,
+  "pred_flip": 0.3232,
+  "obs_flip_halfsplit": 0.3
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": -0.008,
+  "se_diff": 0.0438,
+  "pred_flip": 0.4487,
+  "obs_flip_halfsplit": 0.375
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": -0.0032,
+  "se_diff": 0.0429,
+  "pred_flip": 0.479,
+  "obs_flip_halfsplit": 0.425
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": -0.0472,
+  "se_diff": 0.0276,
+  "pred_flip": 0.1132,
+  "obs_flip_halfsplit": 0.0813
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": 0.0528,
+  "se_diff": 0.0237,
+  "pred_flip": 0.0579,
+  "obs_flip_halfsplit": 0.0125
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": 0.0192,
+  "se_diff": 0.0418,
+  "pred_flip": 0.3728,
+  "obs_flip_halfsplit": 0.2625
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": -0.0663,
+  "se_diff": 0.0423,
+  "pred_flip": 0.1337,
+  "obs_flip_halfsplit": 0.1329
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": 0.0064,
+  "se_diff": 0.0234,
+  "pred_flip": 0.4233,
+  "obs_flip_halfsplit": 0.3937
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": -0.1247,
+  "se_diff": 0.0428,
+  "pred_flip": 0.0196,
+  "obs_flip_halfsplit": 0.0
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": 0.0176,
+  "se_diff": 0.0438,
+  "pred_flip": 0.3881,
+  "obs_flip_halfsplit": 0.4313
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": 0.0016,
+  "se_diff": 0.0278,
+  "pred_flip": 0.4838,
+  "obs_flip_halfsplit": 0.4625
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": -0.0448,
+  "se_diff": 0.0433,
+  "pred_flip": 0.2322,
+  "obs_flip_halfsplit": 0.1875
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": 0.012,
+  "se_diff": 0.0417,
+  "pred_flip": 0.4195,
+  "obs_flip_halfsplit": 0.3812
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": 0.0232,
+  "se_diff": 0.0404,
+  "pred_flip": 0.3424,
+  "obs_flip_halfsplit": 0.2812
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": 0.0296,
+  "se_diff": 0.0173,
+  "pred_flip": 0.1129,
+  "obs_flip_halfsplit": 0.0688
+ },
+ {
+  "dataset": "ClinTox",
+  "delta": 0.02,
+  "se_diff": 0.0462,
+  "pred_flip": 0.3799,
+  "obs_flip_halfsplit": 0.3563
+ },
+ {
+  "dataset": "SIDER",
+  "delta": 0.0558,
+  "se_diff": 0.0266,
+  "pred_flip": 0.0692,
+  "obs_flip_halfsplit": 0.0063
+ },
+ {
+  "dataset": "SIDER",
+  "delta": -0.0416,
+  "se_diff": 0.0434,
+  "pred_flip": 0.249,
+  "obs_flip_halfsplit": 0.1437
+ },
+ {
+  "dataset": "SIDER",
+  "delta": 0.0426,
+  "se_diff": 0.0392,
+  "pred_flip": 0.2213,
+  "obs_flip_halfsplit": 0.1313
+ },
+ {
+  "dataset": "SIDER",
+  "delta": -0.0259,
+  "se_diff": 0.0418,
+  "pred_flip": 0.3305,
+  "obs_flip_halfsplit": 0.3375
+ },
+ {
+  "dataset": "SIDER",
+  "delta": 0.0297,
+  "se_diff": 0.053,
+  "pred_flip": 0.3463,
+  "obs_flip_halfsplit": 0.3312
+ },
+ {
+  "dataset": "SIDER",
+  "delta": 0.0674,
+  "se_diff": 0.044,
+  "pred_flip": 0.1393,
+  "obs_flip_halfsplit": 0.0813
+ },
+ {
+  "dataset": "SIDER",
+  "delta": -0.0546,
+  "se_diff": 0.0473,
+  "pred_flip": 0.2071,
+  "obs_flip_halfsplit": 0.1375
+ },
+ {
+  "dataset": "SIDER",
+  "delta": 0.0267,
+  "se_diff": 0.0537,
+  "pred_flip": 0.3624,
+  "obs_flip_halfsplit": 0.3125
+ },
+ {
+  "dataset": "SIDER",
+  "delta": 0.0081,
+  "se_diff": 0.0154,
+  "pred_flip": 0.3556,
+  "obs_flip_halfsplit": 0.325
+ },
+ {
+  "dataset": "SIDER",
+  "delta": 0.031,
+  "se_diff": 0.0404,
+  "pred_flip": 0.2933,
+  "obs_flip_halfsplit": 0.2313
+ },
+ {
+  "dataset": "SIDER",
+  "delta": -0.0073,
+  "se_diff": 0.0409,
+  "pred_flip": 0.4501,
+  "obs_flip_halfsplit": 0.4437
+ },
+ {
+  "dataset": "SIDER",
+  "delta": 0.0568,
+  "se_diff": 0.0479,
+  "pred_flip": 0.2013,
+  "obs_flip_halfsplit": 0.1187
+ },
+ {
+  "dataset": "SIDER",
+  "delta": -0.0275,
+  "se_diff": 0.0428,
+  "pred_flip": 0.3249,
+  "obs_flip_halfsplit": 0.2375
+ },
+ {
+  "dataset": "SIDER",
+  "delta": -0.0102,
+  "se_diff": 0.0198,
+  "pred_flip": 0.3579,
+  "obs_flip_halfsplit": 0.3
+ },
+ {
+  "dataset": "SIDER",
+  "delta": -0.041,
+  "se_diff": 0.0514,
+  "pred_flip": 0.2863,
+  "obs_flip_halfsplit": 0.2687
+ },
+ {
+  "dataset": "SIDER",
+  "delta": 0.0161,
+  "se_diff": 0.0446,
+  "pred_flip": 0.3992,
+  "obs_flip_halfsplit": 0.425
+ },
+ {
+  "dataset": "SIDER",
+  "delta": -0.0202,
+  "se_diff": 0.0191,
+  "pred_flip": 0.2264,
+  "obs_flip_halfsplit": 0.1562
+ },
+ {
+  "dataset": "SIDER",
+  "delta": -0.0634,
+  "se_diff": 0.0467,
+  "pred_flip": 0.1684,
+  "obs_flip_halfsplit": 0.1313
+ },
+ {
+  "dataset": "SIDER",
+  "delta": -0.075,
+  "se_diff": 0.0433,
+  "pred_flip": 0.1103,
+  "obs_flip_halfsplit": 0.0437
+ },
+ {
+  "dataset": "SIDER",
+  "delta": -0.0128,
+  "se_diff": 0.0391,
+  "pred_flip": 0.4087,
+  "obs_flip_halfsplit": 0.4313
+ },
+ {
+  "dataset": "SIDER",
+  "delta": -0.01,
+  "se_diff": 0.016,
+  "pred_flip": 0.3294,
+  "obs_flip_halfsplit": 0.3
+ },
+ {
+  "dataset": "SIDER",
+  "delta": 0.0352,
+  "se_diff": 0.0428,
+  "pred_flip": 0.2805,
+  "obs_flip_halfsplit": 0.2562
+ },
+ {
+  "dataset": "SIDER",
+  "delta": -0.0177,
+  "se_diff": 0.0388,
+  "pred_flip": 0.3738,
+  "obs_flip_halfsplit": 0.2188
+ },
+ {
+  "dataset": "SIDER",
+  "delta": -0.0084,
+  "se_diff": 0.0415,
+  "pred_flip": 0.4428,
+  "obs_flip_halfsplit": 0.3812
+ },
+ {
+  "dataset": "SIDER",
+  "delta": -0.0306,
+  "se_diff": 0.0275,
+  "pred_flip": 0.2156,
+  "obs_flip_halfsplit": 0.125
+ },
+ {
+  "dataset": "SIDER",
+  "delta": -0.012,
+  "se_diff": 0.0365,
+  "pred_flip": 0.4081,
+  "obs_flip_halfsplit": 0.4
+ },
+ {
+  "dataset": "SIDER",
+  "delta": -0.0379,
+  "se_diff": 0.0407,
+  "pred_flip": 0.2553,
+  "obs_flip_halfsplit": 0.1562
+ },
+ {
+  "dataset": "SIDER",
+  "delta": 0.0695,
+  "se_diff": 0.0506,
+  "pred_flip": 0.1655,
+  "obs_flip_halfsplit": 0.125
+ },
+ {
+  "dataset": "SIDER",
+  "delta": -0.0287,
+  "se_diff": 0.0386,
+  "pred_flip": 0.2998,
+  "obs_flip_halfsplit": 0.2375
+ },
+ {
+  "dataset": "SIDER",
+  "delta": 0.0149,
+  "se_diff": 0.0486,
+  "pred_flip": 0.4141,
+  "obs_flip_halfsplit": 0.3438
+ },
+ {
+  "dataset": "SIDER",
+  "delta": -0.0788,
+  "se_diff": 0.0499,
+  "pred_flip": 0.1321,
+  "obs_flip_halfsplit": 0.0688
+ },
+ {
+  "dataset": "SIDER",
+  "delta": 0.0283,
+  "se_diff": 0.0262,
+  "pred_flip": 0.223,
+  "obs_flip_halfsplit": 0.1187
+ },
+ {
+  "dataset": "SIDER",
+  "delta": 0.0257,
+  "se_diff": 0.0524,
+  "pred_flip": 0.3641,
+  "obs_flip_halfsplit": 0.325
+ },
+ {
+  "dataset": "SIDER",
+  "delta": 0.0208,
+  "se_diff": 0.036,
+  "pred_flip": 0.3413,
+  "obs_flip_halfsplit": 0.2687
+ },
+ {
+  "dataset": "SIDER",
+  "delta": 0.0167,
+  "se_diff": 0.0296,
+  "pred_flip": 0.3451,
+  "obs_flip_halfsplit": 0.3187
+ },
+ {
+  "dataset": "SIDER",
+  "delta": -0.0024,
+  "se_diff": 0.0364,
+  "pred_flip": 0.4818,
+  "obs_flip_halfsplit": 0.4437
+ },
+ {
+  "dataset": "SIDER",
+  "delta": 0.0652,
+  "se_diff": 0.0447,
+  "pred_flip": 0.1511,
+  "obs_flip_halfsplit": 0.0688
+ },
+ {
+  "dataset": "SIDER",
+  "delta": -0.0795,
+  "se_diff": 0.0505,
+  "pred_flip": 0.1327,
+  "obs_flip_halfsplit": 0.0813
+ },
+ {
+  "dataset": "SIDER",
+  "delta": 0.0073,
+  "se_diff": 0.043,
+  "pred_flip": 0.4524,
+  "obs_flip_halfsplit": 0.475
+ },
+ {
+  "dataset": "SIDER",
+  "delta": -0.0183,
+  "se_diff": 0.0284,
+  "pred_flip": 0.3248,
+  "obs_flip_halfsplit": 0.2687
+ },
+ {
+  "dataset": "Tox21",
+  "delta": 0.0367,
+  "se_diff": 0.0304,
+  "pred_flip": 0.1966,
+  "obs_flip_halfsplit": 0.1562
+ },
+ {
+  "dataset": "Tox21",
+  "delta": -0.0007,
+  "se_diff": 0.0224,
+  "pred_flip": 0.4907,
+  "obs_flip_halfsplit": 0.5188
+ },
+ {
+  "dataset": "Tox21",
+  "delta": -0.0315,
+  "se_diff": 0.039,
+  "pred_flip": 0.284,
+  "obs_flip_halfsplit": 0.2687
+ },
+ {
+  "dataset": "Tox21",
+  "delta": -0.024,
+  "se_diff": 0.034,
+  "pred_flip": 0.3091,
+  "obs_flip_halfsplit": 0.3187
+ },
+ {
+  "dataset": "Tox21",
+  "delta": 0.0269,
+  "se_diff": 0.0277,
+  "pred_flip": 0.2466,
+  "obs_flip_halfsplit": 0.2437
+ },
+ {
+  "dataset": "Tox21",
+  "delta": 0.0324,
+  "se_diff": 0.0267,
+  "pred_flip": 0.1959,
+  "obs_flip_halfsplit": 0.1125
+ },
+ {
+  "dataset": "Tox21",
+  "delta": 0.0021,
+  "se_diff": 0.0323,
+  "pred_flip": 0.4814,
+  "obs_flip_halfsplit": 0.4938
+ },
+ {
+  "dataset": "Tox21",
+  "delta": 0.0215,
+  "se_diff": 0.0304,
+  "pred_flip": 0.3086,
+  "obs_flip_halfsplit": 0.275
+ },
+ {
+  "dataset": "Tox21",
+  "delta": 0.0252,
+  "se_diff": 0.0413,
+  "pred_flip": 0.3327,
+  "obs_flip_halfsplit": 0.2812
+ },
+ {
+  "dataset": "Tox21",
+  "delta": -0.024,
+  "se_diff": 0.0399,
+  "pred_flip": 0.335,
+  "obs_flip_halfsplit": 0.2812
+ },
+ {
+  "dataset": "Tox21",
+  "delta": 0.0114,
+  "se_diff": 0.0407,
+  "pred_flip": 0.4219,
+  "obs_flip_halfsplit": 0.3812
+ },
+ {
+  "dataset": "Tox21",
+  "delta": -0.0535,
+  "se_diff": 0.0452,
+  "pred_flip": 0.2016,
+  "obs_flip_halfsplit": 0.0938
+ },
+ {
+  "dataset": "Tox21",
+  "delta": -0.0356,
+  "se_diff": 0.0453,
+  "pred_flip": 0.2891,
+  "obs_flip_halfsplit": 0.2
+ },
+ {
+  "dataset": "Tox21",
+  "delta": 0.0084,
+  "se_diff": 0.0475,
+  "pred_flip": 0.4505,
+  "obs_flip_halfsplit": 0.4437
+ },
+ {
+  "dataset": "Tox21",
+  "delta": -0.0288,
+  "se_diff": 0.0378,
+  "pred_flip": 0.2954,
+  "obs_flip_halfsplit": 0.2125
+ },
+ {
+  "dataset": "Tox21",
+  "delta": 0.0305,
+  "se_diff": 0.0316,
+  "pred_flip": 0.2477,
+  "obs_flip_halfsplit": 0.1875
+ },
+ {
+  "dataset": "Tox21",
+  "delta": -0.0137,
+  "se_diff": 0.0407,
+  "pred_flip": 0.4058,
+  "obs_flip_halfsplit": 0.4
+ },
+ {
+  "dataset": "Tox21",
+  "delta": -0.0298,
+  "se_diff": 0.029,
+  "pred_flip": 0.2339,
+  "obs_flip_halfsplit": 0.1187
+ },
+ {
+  "dataset": "Tox21",
+  "delta": -0.0452,
+  "se_diff": 0.0446,
+  "pred_flip": 0.2371,
+  "obs_flip_halfsplit": 0.1625
+ },
+ {
+  "dataset": "Tox21",
+  "delta": -0.0179,
+  "se_diff": 0.0285,
+  "pred_flip": 0.3284,
+  "obs_flip_halfsplit": 0.3
+ },
+ {
+  "dataset": "Tox21",
+  "delta": 0.0162,
+  "se_diff": 0.0311,
+  "pred_flip": 0.3561,
+  "obs_flip_halfsplit": 0.325
+ },
+ {
+  "dataset": "Tox21",
+  "delta": -0.0231,
+  "se_diff": 0.0277,
+  "pred_flip": 0.2776,
+  "obs_flip_halfsplit": 0.2562
+ },
+ {
+  "dataset": "Tox21",
+  "delta": 0.0156,
+  "se_diff": 0.0337,
+  "pred_flip": 0.3714,
+  "obs_flip_halfsplit": 0.3688
+ },
+ {
+  "dataset": "Tox21",
+  "delta": -0.016,
+  "se_diff": 0.0217,
+  "pred_flip": 0.301,
+  "obs_flip_halfsplit": 0.2313
+ },
+ {
+  "dataset": "Tox21",
+  "delta": -0.0401,
+  "se_diff": 0.0345,
+  "pred_flip": 0.2053,
+  "obs_flip_halfsplit": 0.1313
+ },
+ {
+  "dataset": "Tox21",
+  "delta": -0.0264,
+  "se_diff": 0.0364,
+  "pred_flip": 0.3042,
+  "obs_flip_halfsplit": 0.2625
+ },
+ {
+  "dataset": "Tox21",
+  "delta": -0.0468,
+  "se_diff": 0.0329,
+  "pred_flip": 0.1574,
+  "obs_flip_halfsplit": 0.0938
+ },
+ {
+  "dataset": "Tox21",
+  "delta": 0.0415,
+  "se_diff": 0.0424,
+  "pred_flip": 0.2446,
+  "obs_flip_halfsplit": 0.1437
+ },
+ {
+  "dataset": "Tox21",
+  "delta": -0.0233,
+  "se_diff": 0.0456,
+  "pred_flip": 0.359,
+  "obs_flip_halfsplit": 0.3438
+ },
+ {
+  "dataset": "Tox21",
+  "delta": -0.0663,
+  "se_diff": 0.0478,
+  "pred_flip": 0.1636,
+  "obs_flip_halfsplit": 0.1062
+ },
+ {
+  "dataset": "Tox21",
+  "delta": -0.0198,
+  "se_diff": 0.0333,
+  "pred_flip": 0.3374,
+  "obs_flip_halfsplit": 0.2625
+ },
+ {
+  "dataset": "Tox21",
+  "delta": -0.0022,
+  "se_diff": 0.0277,
+  "pred_flip": 0.4775,
+  "obs_flip_halfsplit": 0.4875
+ },
+ {
+  "dataset": "Tox21",
+  "delta": -0.0582,
+  "se_diff": 0.0451,
+  "pred_flip": 0.1808,
+  "obs_flip_halfsplit": 0.125
+ },
+ {
+  "dataset": "Tox21",
+  "delta": -0.0641,
+  "se_diff": 0.0445,
+  "pred_flip": 0.1541,
+  "obs_flip_halfsplit": 0.075
+ },
+ {
+  "dataset": "Tox21",
+  "delta": 0.0007,
+  "se_diff": 0.026,
+  "pred_flip": 0.4925,
+  "obs_flip_halfsplit": 0.5125
+ },
+ {
+  "dataset": "Tox21",
+  "delta": -0.0424,
+  "se_diff": 0.0381,
+  "pred_flip": 0.216,
+  "obs_flip_halfsplit": 0.1875
+ },
+ {
+  "dataset": "Tox21",
+  "delta": 0.0139,
+  "se_diff": 0.0246,
+  "pred_flip": 0.3448,
+  "obs_flip_halfsplit": 0.3312
+ },
+ {
+  "dataset": "Tox21",
+  "delta": -0.0022,
+  "se_diff": 0.0096,
+  "pred_flip": 0.4349,
+  "obs_flip_halfsplit": 0.4125
+ },
+ {
+  "dataset": "Tox21",
+  "delta": -0.0134,
+  "se_diff": 0.0456,
+  "pred_flip": 0.4179,
+  "obs_flip_halfsplit": 0.3438
+ },
+ {
+  "dataset": "Tox21",
+  "delta": -0.0278,
+  "se_diff": 0.03,
+  "pred_flip": 0.2563,
+  "obs_flip_halfsplit": 0.1938
+ },
+ {
+  "dataset": "HIV",
+  "delta": 0.0149,
+  "se_diff": 0.0235,
+  "pred_flip": 0.3271,
+  "obs_flip_halfsplit": 0.2625
+ },
+ {
+  "dataset": "HIV",
+  "delta": -0.0012,
+  "se_diff": 0.0138,
+  "pred_flip": 0.4746,
+  "obs_flip_halfsplit": 0.55
+ },
+ {
+  "dataset": "HIV",
+  "delta": 0.0301,
+  "se_diff": 0.0131,
+  "pred_flip": 0.0524,
+  "obs_flip_halfsplit": 0.025
+ },
+ {
+  "dataset": "HIV",
+  "delta": -0.0554,
+  "se_diff": 0.0206,
+  "pred_flip": 0.0284,
+  "obs_flip_halfsplit": 0.0063
+ },
+ {
+  "dataset": "HIV",
+  "delta": 0.0354,
+  "se_diff": 0.0211,
+  "pred_flip": 0.1177,
+  "obs_flip_halfsplit": 0.0437
+ },
+ {
+  "dataset": "HIV",
+  "delta": -0.0403,
+  "se_diff": 0.0205,
+  "pred_flip": 0.0826,
+  "obs_flip_halfsplit": 0.0437
+ },
+ {
+  "dataset": "HIV",
+  "delta": 0.0466,
+  "se_diff": 0.0173,
+  "pred_flip": 0.028,
+  "obs_flip_halfsplit": 0.0
+ },
+ {
+  "dataset": "HIV",
+  "delta": 0.0242,
+  "se_diff": 0.0215,
+  "pred_flip": 0.2136,
+  "obs_flip_halfsplit": 0.1437
+ },
+ {
+  "dataset": "HIV",
+  "delta": 0.0208,
+  "se_diff": 0.0214,
+  "pred_flip": 0.2458,
+  "obs_flip_halfsplit": 0.2
+ },
+ {
+  "dataset": "HIV",
+  "delta": 0.0265,
+  "se_diff": 0.0234,
+  "pred_flip": 0.2117,
+  "obs_flip_halfsplit": 0.0875
+ },
+ {
+  "dataset": "HIV",
+  "delta": 0.0458,
+  "se_diff": 0.028,
+  "pred_flip": 0.1237,
+  "obs_flip_halfsplit": 0.025
+ },
+ {
+  "dataset": "HIV",
+  "delta": 0.0508,
+  "se_diff": 0.0157,
+  "pred_flip": 0.0112,
+  "obs_flip_halfsplit": 0.0063
+ },
+ {
+  "dataset": "HIV",
+  "delta": -0.0045,
+  "se_diff": 0.0185,
+  "pred_flip": 0.4323,
+  "obs_flip_halfsplit": 0.375
+ },
+ {
+  "dataset": "HIV",
+  "delta": 0.0055,
+  "se_diff": 0.0248,
+  "pred_flip": 0.438,
+  "obs_flip_halfsplit": 0.3625
+ },
+ {
+  "dataset": "HIV",
+  "delta": 0.0336,
+  "se_diff": 0.0192,
+  "pred_flip": 0.1079,
+  "obs_flip_halfsplit": 0.05
+ },
+ {
+  "dataset": "HIV",
+  "delta": 0.0016,
+  "se_diff": 0.0117,
+  "pred_flip": 0.4606,
+  "obs_flip_halfsplit": 0.4188
+ },
+ {
+  "dataset": "HIV",
+  "delta": -0.0298,
+  "se_diff": 0.0223,
+  "pred_flip": 0.1726,
+  "obs_flip_halfsplit": 0.1
+ },
+ {
+  "dataset": "HIV",
+  "delta": 0.0191,
+  "se_diff": 0.0216,
+  "pred_flip": 0.266,
+  "obs_flip_halfsplit": 0.1688
+ },
+ {
+  "dataset": "HIV",
+  "delta": -0.0444,
+  "se_diff": 0.0192,
+  "pred_flip": 0.0508,
+  "obs_flip_halfsplit": 0.0187
+ },
+ {
+  "dataset": "HIV",
+  "delta": -0.0165,
+  "se_diff": 0.0216,
+  "pred_flip": 0.2949,
+  "obs_flip_halfsplit": 0.2437
+ },
+ {
+  "dataset": "HIV",
+  "delta": -0.0077,
+  "se_diff": 0.0225,
+  "pred_flip": 0.404,
+  "obs_flip_halfsplit": 0.35
+ },
+ {
+  "dataset": "HIV",
+  "delta": -0.0251,
+  "se_diff": 0.0211,
+  "pred_flip": 0.1996,
+  "obs_flip_halfsplit": 0.0813
+ },
+ {
+  "dataset": "HIV",
+  "delta": -0.026,
+  "se_diff": 0.0207,
+  "pred_flip": 0.1876,
+  "obs_flip_halfsplit": 0.0875
+ },
+ {
+  "dataset": "HIV",
+  "delta": -0.0469,
+  "se_diff": 0.0232,
+  "pred_flip": 0.0765,
+  "obs_flip_halfsplit": 0.0187
+ },
+ {
+  "dataset": "HIV",
+  "delta": -0.0202,
+  "se_diff": 0.0241,
+  "pred_flip": 0.2767,
+  "obs_flip_halfsplit": 0.2188
+ },
+ {
+  "dataset": "HIV",
+  "delta": -0.009,
+  "se_diff": 0.0218,
+  "pred_flip": 0.3851,
+  "obs_flip_halfsplit": 0.35
+ },
+ {
+  "dataset": "HIV",
+  "delta": 0.0336,
+  "se_diff": 0.0213,
+  "pred_flip": 0.1319,
+  "obs_flip_halfsplit": 0.0875
+ },
+ {
+  "dataset": "HIV",
+  "delta": -0.001,
+  "se_diff": 0.0236,
+  "pred_flip": 0.4884,
+  "obs_flip_halfsplit": 0.4313
+ },
+ {
+  "dataset": "HIV",
+  "delta": -0.0412,
+  "se_diff": 0.019,
+  "pred_flip": 0.0621,
+  "obs_flip_halfsplit": 0.0063
+ },
+ {
+  "dataset": "HIV",
+  "delta": -0.0351,
+  "se_diff": 0.0219,
+  "pred_flip": 0.1278,
+  "obs_flip_halfsplit": 0.0312
+ },
+ {
+  "dataset": "HIV",
+  "delta": 0.0026,
+  "se_diff": 0.0239,
+  "pred_flip": 0.4694,
+  "obs_flip_halfsplit": 0.3937
+ },
+ {
+  "dataset": "HIV",
+  "delta": 0.024,
+  "se_diff": 0.0216,
+  "pred_flip": 0.2163,
+  "obs_flip_halfsplit": 0.1313
+ },
+ {
+  "dataset": "HIV",
+  "delta": -0.0586,
+  "se_diff": 0.0196,
+  "pred_flip": 0.0171,
+  "obs_flip_halfsplit": 0.0
+ },
+ {
+  "dataset": "HIV",
+  "delta": -0.0884,
+  "se_diff": 0.0217,
+  "pred_flip": 0.002,
+  "obs_flip_halfsplit": 0.0
+ },
+ {
+  "dataset": "HIV",
+  "delta": -0.0035,
+  "se_diff": 0.0217,
+  "pred_flip": 0.455,
+  "obs_flip_halfsplit": 0.4062
+ },
+ {
+  "dataset": "HIV",
+  "delta": -0.041,
+  "se_diff": 0.0263,
+  "pred_flip": 0.1349,
+  "obs_flip_halfsplit": 0.0375
+ },
+ {
+  "dataset": "HIV",
+  "delta": -0.0741,
+  "se_diff": 0.0209,
+  "pred_flip": 0.0062,
+  "obs_flip_halfsplit": 0.0
+ },
+ {
+  "dataset": "HIV",
+  "delta": 0.0023,
+  "se_diff": 0.0132,
+  "pred_flip": 0.4504,
+  "obs_flip_halfsplit": 0.45
+ },
+ {
+  "dataset": "HIV",
+  "delta": 0.0228,
+  "se_diff": 0.0179,
+  "pred_flip": 0.1844,
+  "obs_flip_halfsplit": 0.0625
+ },
+ {
+  "dataset": "HIV",
+  "delta": -0.0002,
+  "se_diff": 0.0205,
+  "pred_flip": 0.4969,
+  "obs_flip_halfsplit": 0.45
+ }
+]

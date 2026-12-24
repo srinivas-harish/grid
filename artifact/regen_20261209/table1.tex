@@ -1,0 +1,16 @@
+\begin{table*}[t]\centering\small
+\caption{MoleculeNet resolvability on the pinned OGB deterministic scaffold split \citep{hu2020ogb,wu2018moleculenet}. Margin is $\Delta_{12}$, the gap between the top two entries of the \emph{same} five-entry cluster scored in Table~\ref{tab:selection} (full clusters with sources in Table~\ref{tab:entries}), so the two-model floor of the required test size is recomputable from this row; the leaders are named in Table~\ref{tab:entries}. HIV's top two report an identical AUROC to three decimals, an exact tie no test set can order. MDE is the calibrated paired minimum detectable effect from the measured bootstrap variance, Monte-Carlo validated to reach 0.80 power (the three legs); on the single-task rows it agrees with the Hanley--McNeil analytic form to within 5\%. Shortfall = MDE/margin at $r=0.9$, a correlation set high to be conservative. Seed $\sigma$ is the deep-model test-AUC standard deviation over five seeds (mean over four architectures). No row is resolvable at any $r$, and on every dataset the deep-model seed noise exceeds the reported margin.}
+\label{tab:molnet}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Dataset & $n_{\text{test}}$ & margin & MDE$_{r=0}$ & MDE$_{r=.9}$ & MDE$_{r=.78}$ & short.$_{r=.9}$ & crossing $r$ & seed $\sigma$ \\
+\midrule
+BACE & 152 & 0.001 & 0.121 & 0.038 & 0.057 & 38.3$\times$ & 1.00 & 0.015 \\
+Tox21 & 784 & 0.002 & 0.061 & 0.019 & 0.028 & 9.6$\times$ & 1.00 & 0.015 \\
+HIV & 4113 & 0.000 & 0.097 & 0.031 & 0.046 & \emph{tie} & $1$ & 0.017 \\
+BBBP & 204 & 0.007 & 0.141 & 0.045 & 0.066 & 6.4$\times$ & 1.00 & 0.012 \\
+SIDER & 143 & 0.001 & 0.073 & 0.023 & 0.034 & 23.1$\times$ & 1.00 & 0.016 \\
+ClinTox & 148 & 0.013 & 0.052 & 0.016 & 0.024 & 1.3$\times$ & 0.94 & 0.018 \\
+\bottomrule
+\end{tabular}
+\end{table*}

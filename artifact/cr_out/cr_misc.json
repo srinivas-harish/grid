@@ -1,0 +1,181 @@
+{
+ "script": "cr_misc.py",
+ "numbers": [
+  {
+   "id": "seedci.df",
+   "number": 16,
+   "meaning": "degrees of freedom of the pooled seed SD (4 architectures x 5 seeds)",
+   "source": "artifact/gnn_matrix.json",
+   "script": "cr_misc.py"
+  },
+  {
+   "id": "seedci.lo",
+   "number": 0.745,
+   "meaning": "95% CI lower factor on the pooled seed SD, sqrt(df/chi2_.975)",
+   "source": "arithmetic (chi-square)",
+   "script": "cr_misc.py"
+  },
+  {
+   "id": "seedci.hi",
+   "number": 1.522,
+   "meaning": "95% CI upper factor on the pooled seed SD, sqrt(df/chi2_.025)",
+   "source": "arithmetic (chi-square)",
+   "script": "cr_misc.py"
+  },
+  {
+   "id": "seedci.lower_exceeds_margin",
+   "number": 6,
+   "meaning": "tasks where lower CI end of seed SD exceeds the top-two margin (ClinTox 0.0136 vs 0.013)",
+   "source": "artifact/gnn_matrix.json; leaderboard.json",
+   "script": "cr_misc.py"
+  },
+  {
+   "id": "c1.bace.se_boot",
+   "number": 0.031,
+   "meaning": "BACE bootstrap SE of the composition (molnet_table.json se_boot)",
+   "source": "artifact/molnet_table.json:BACE.se_boot",
+   "script": "cr_misc.py"
+  },
+  {
+   "id": "c1.bace.se_delong",
+   "number": 0.034,
+   "meaning": "BACE DeLong SE of the best single-task model",
+   "source": "artifact/molnet_table.json:BACE.se_delong_task0",
+   "script": "cr_misc.py"
+  },
+  {
+   "id": "c1.bace.reldiff_pct",
+   "number": 8.0,
+   "meaning": "BACE |bootstrap - DeLong| / DeLong, percent (paper: within 10%)",
+   "source": "artifact/molnet_table.json:BACE",
+   "script": "cr_misc.py"
+  },
+  {
+   "id": "c1.bbbp.se_boot",
+   "number": 0.036,
+   "meaning": "BBBP bootstrap SE of the composition (molnet_table.json se_boot)",
+   "source": "artifact/molnet_table.json:BBBP.se_boot",
+   "script": "cr_misc.py"
+  },
+  {
+   "id": "c1.bbbp.se_delong",
+   "number": 0.036,
+   "meaning": "BBBP DeLong SE of the best single-task model",
+   "source": "artifact/molnet_table.json:BBBP.se_delong_task0",
+   "script": "cr_misc.py"
+  },
+  {
+   "id": "c1.bbbp.reldiff_pct",
+   "number": 0.3,
+   "meaning": "BBBP |bootstrap - DeLong| / DeLong, percent (paper: within 10%)",
+   "source": "artifact/molnet_table.json:BBBP",
+   "script": "cr_misc.py"
+  },
+  {
+   "id": "c1.hiv.se_boot",
+   "number": 0.025,
+   "meaning": "HIV bootstrap SE of the composition (molnet_table.json se_boot)",
+   "source": "artifact/molnet_table.json:HIV.se_boot",
+   "script": "cr_misc.py"
+  },
+  {
+   "id": "c1.hiv.se_delong",
+   "number": 0.023,
+   "meaning": "HIV DeLong SE of the best single-task model",
+   "source": "artifact/molnet_table.json:HIV.se_delong_task0",
+   "script": "cr_misc.py"
+  },
+  {
+   "id": "c1.hiv.reldiff_pct",
+   "number": 7.9,
+   "meaning": "HIV |bootstrap - DeLong| / DeLong, percent (paper: within 10%)",
+   "source": "artifact/molnet_table.json:HIV",
+   "script": "cr_misc.py"
+  },
+  {
+   "id": "obs.tox21.top5_spread",
+   "number": 0.034,
+   "meaning": "observed-covariance board: Tox21 top-five spread",
+   "source": "artifact/selection_observed.json:Tox21.top5_spread",
+   "script": "cr_misc.py"
+  },
+  {
+   "id": "obs.tox21.pcs_vs_boot",
+   "number": 0.012,
+   "meaning": "Tox21: |full-covariance PCS - bootstrap rank-one frequency|",
+   "source": "artifact/selection_observed.json:Tox21",
+   "script": "cr_misc.py"
+  },
+  {
+   "id": "obs.max_gap",
+   "number": 0.076,
+   "meaning": "largest |full-covariance PCS - bootstrap rank-one frequency| over six tasks (ClinTox)",
+   "source": "artifact/selection_observed.json",
+   "script": "cr_misc.py"
+  },
+  {
+   "id": "obs.r_cross.median",
+   "number": 0.58,
+   "meaning": "median DeLong r over 36 cross-representation pairs",
+   "source": "artifact/measured_r.json:[].r_delong",
+   "script": "cr_misc.py"
+  },
+  {
+   "id": "obs.r_cross.median_prefix",
+   "number": 0.568,
+   "meaning": "cross-representation median r from deep_r.json",
+   "source": "artifact/deep_r.json:cross_r_median",
+   "script": "cr_misc.py"
+  },
+  {
+   "id": "reqn.d0005.r09.bace",
+   "number": 8900,
+   "meaning": "BACE: test size at which a 0.005 gap is resolvable at r=0.9 (n (MDE/0.005)^2; paper: \"about 1e4\")",
+   "source": "report_final.json SE; molnet_table.json n_test",
+   "script": "cr_misc.py"
+  },
+  {
+   "id": "reqn.d0005.r09.bbbp",
+   "number": 16300,
+   "meaning": "BBBP: test size at which a 0.005 gap is resolvable at r=0.9 (n (MDE/0.005)^2; paper: \"about 1e4\")",
+   "source": "report_final.json SE; molnet_table.json n_test",
+   "script": "cr_misc.py"
+  },
+  {
+   "id": "reqn.d0005.r09.clintox",
+   "number": 1600,
+   "meaning": "ClinTox: test size at which a 0.005 gap is resolvable at r=0.9 (n (MDE/0.005)^2; paper: \"about 1e4\")",
+   "source": "report_final.json SE; molnet_table.json n_test",
+   "script": "cr_misc.py"
+  },
+  {
+   "id": "reqn.d0005.r09.sider",
+   "number": 3000,
+   "meaning": "SIDER: test size at which a 0.005 gap is resolvable at r=0.9 (n (MDE/0.005)^2; paper: \"about 1e4\")",
+   "source": "report_final.json SE; molnet_table.json n_test",
+   "script": "cr_misc.py"
+  },
+  {
+   "id": "reqn.d0005.r09.tox21",
+   "number": 11500,
+   "meaning": "Tox21: test size at which a 0.005 gap is resolvable at r=0.9 (n (MDE/0.005)^2; paper: \"about 1e4\")",
+   "source": "report_final.json SE; molnet_table.json n_test",
+   "script": "cr_misc.py"
+  },
+  {
+   "id": "reqn.d0005.r09.hiv",
+   "number": 155000,
+   "meaning": "HIV: test size at which a 0.005 gap is resolvable at r=0.9 (n (MDE/0.005)^2; paper: \"about 1e4\")",
+   "source": "report_final.json SE; molnet_table.json n_test",
+   "script": "cr_misc.py"
+  }
+ ],
+ "seed_sigma": {
+  "BACE": 0.015159042903881401,
+  "BBBP": 0.011995175998519127,
+  "ClinTox": 0.018233883095080484,
+  "SIDER": 0.015960670401124335,
+  "Tox21": 0.014857500554386959,
+  "HIV": 0.016992196085878996
+ }
+}

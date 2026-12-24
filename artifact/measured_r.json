@@ -1,0 +1,290 @@
+[
+  {
+    "dataset": "BBBP",
+    "pair": "emb_chemberta~emb_molformer",
+    "r_delong": 0.583,
+    "r_bootstrap": 0.561,
+    "auc_a": 0.692,
+    "auc_b": 0.662
+  },
+  {
+    "dataset": "BBBP",
+    "pair": "emb_chemberta~fp_lgbm",
+    "r_delong": 0.542,
+    "r_bootstrap": 0.608,
+    "auc_a": 0.692,
+    "auc_b": 0.719
+  },
+  {
+    "dataset": "BBBP",
+    "pair": "emb_chemberta~fp_rf",
+    "r_delong": 0.573,
+    "r_bootstrap": 0.638,
+    "auc_a": 0.692,
+    "auc_b": 0.734
+  },
+  {
+    "dataset": "BBBP",
+    "pair": "emb_molformer~fp_lgbm",
+    "r_delong": 0.57,
+    "r_bootstrap": 0.576,
+    "auc_a": 0.662,
+    "auc_b": 0.719
+  },
+  {
+    "dataset": "BBBP",
+    "pair": "emb_molformer~fp_rf",
+    "r_delong": 0.574,
+    "r_bootstrap": 0.566,
+    "auc_a": 0.662,
+    "auc_b": 0.734
+  },
+  {
+    "dataset": "BBBP",
+    "pair": "fp_lgbm~fp_rf",
+    "r_delong": 0.95,
+    "r_bootstrap": 0.936,
+    "auc_a": 0.719,
+    "auc_b": 0.734
+  },
+  {
+    "dataset": "BACE",
+    "pair": "emb_chemberta~emb_molformer",
+    "r_delong": 0.398,
+    "r_bootstrap": 0.349,
+    "auc_a": 0.712,
+    "auc_b": 0.727
+  },
+  {
+    "dataset": "BACE",
+    "pair": "emb_chemberta~fp_lgbm",
+    "r_delong": 0.593,
+    "r_bootstrap": 0.602,
+    "auc_a": 0.712,
+    "auc_b": 0.788
+  },
+  {
+    "dataset": "BACE",
+    "pair": "emb_chemberta~fp_rf",
+    "r_delong": 0.545,
+    "r_bootstrap": 0.571,
+    "auc_a": 0.712,
+    "auc_b": 0.828
+  },
+  {
+    "dataset": "BACE",
+    "pair": "emb_molformer~fp_lgbm",
+    "r_delong": 0.426,
+    "r_bootstrap": 0.451,
+    "auc_a": 0.727,
+    "auc_b": 0.788
+  },
+  {
+    "dataset": "BACE",
+    "pair": "emb_molformer~fp_rf",
+    "r_delong": 0.354,
+    "r_bootstrap": 0.38,
+    "auc_a": 0.727,
+    "auc_b": 0.828
+  },
+  {
+    "dataset": "BACE",
+    "pair": "fp_lgbm~fp_rf",
+    "r_delong": 0.899,
+    "r_bootstrap": 0.893,
+    "auc_a": 0.788,
+    "auc_b": 0.828
+  },
+  {
+    "dataset": "ClinTox",
+    "pair": "emb_chemberta~emb_molformer",
+    "r_delong": 0.861,
+    "r_bootstrap": 0.785,
+    "auc_a": 0.993,
+    "auc_b": 0.986
+  },
+  {
+    "dataset": "ClinTox",
+    "pair": "emb_chemberta~fp_lgbm",
+    "r_delong": -0.171,
+    "r_bootstrap": -0.195,
+    "auc_a": 0.993,
+    "auc_b": 0.92
+  },
+  {
+    "dataset": "ClinTox",
+    "pair": "emb_chemberta~fp_rf",
+    "r_delong": 0.438,
+    "r_bootstrap": 0.43,
+    "auc_a": 0.993,
+    "auc_b": 0.853
+  },
+  {
+    "dataset": "ClinTox",
+    "pair": "emb_molformer~fp_lgbm",
+    "r_delong": -0.098,
+    "r_bootstrap": -0.101,
+    "auc_a": 0.986,
+    "auc_b": 0.92
+  },
+  {
+    "dataset": "ClinTox",
+    "pair": "emb_molformer~fp_rf",
+    "r_delong": 0.404,
+    "r_bootstrap": 0.404,
+    "auc_a": 0.986,
+    "auc_b": 0.853
+  },
+  {
+    "dataset": "ClinTox",
+    "pair": "fp_lgbm~fp_rf",
+    "r_delong": 0.743,
+    "r_bootstrap": 0.717,
+    "auc_a": 0.92,
+    "auc_b": 0.853
+  },
+  {
+    "dataset": "SIDER",
+    "pair": "emb_chemberta~emb_molformer",
+    "r_delong": 0.323,
+    "r_bootstrap": 0.211,
+    "auc_a": 0.601,
+    "auc_b": 0.53
+  },
+  {
+    "dataset": "SIDER",
+    "pair": "emb_chemberta~fp_lgbm",
+    "r_delong": 0.596,
+    "r_bootstrap": 0.593,
+    "auc_a": 0.601,
+    "auc_b": 0.628
+  },
+  {
+    "dataset": "SIDER",
+    "pair": "emb_chemberta~fp_rf",
+    "r_delong": 0.566,
+    "r_bootstrap": 0.571,
+    "auc_a": 0.601,
+    "auc_b": 0.628
+  },
+  {
+    "dataset": "SIDER",
+    "pair": "emb_molformer~fp_lgbm",
+    "r_delong": 0.359,
+    "r_bootstrap": 0.363,
+    "auc_a": 0.53,
+    "auc_b": 0.628
+  },
+  {
+    "dataset": "SIDER",
+    "pair": "emb_molformer~fp_rf",
+    "r_delong": 0.416,
+    "r_bootstrap": 0.419,
+    "auc_a": 0.53,
+    "auc_b": 0.628
+  },
+  {
+    "dataset": "SIDER",
+    "pair": "fp_lgbm~fp_rf",
+    "r_delong": 0.883,
+    "r_bootstrap": 0.883,
+    "auc_a": 0.628,
+    "auc_b": 0.628
+  },
+  {
+    "dataset": "Tox21",
+    "pair": "emb_chemberta~emb_molformer",
+    "r_delong": 0.629,
+    "r_bootstrap": 0.622,
+    "auc_a": 0.77,
+    "auc_b": 0.783
+  },
+  {
+    "dataset": "Tox21",
+    "pair": "emb_chemberta~fp_lgbm",
+    "r_delong": 0.577,
+    "r_bootstrap": 0.593,
+    "auc_a": 0.77,
+    "auc_b": 0.769
+  },
+  {
+    "dataset": "Tox21",
+    "pair": "emb_chemberta~fp_rf",
+    "r_delong": 0.736,
+    "r_bootstrap": 0.766,
+    "auc_a": 0.77,
+    "auc_b": 0.762
+  },
+  {
+    "dataset": "Tox21",
+    "pair": "emb_molformer~fp_lgbm",
+    "r_delong": 0.661,
+    "r_bootstrap": 0.68,
+    "auc_a": 0.783,
+    "auc_b": 0.769
+  },
+  {
+    "dataset": "Tox21",
+    "pair": "emb_molformer~fp_rf",
+    "r_delong": 0.679,
+    "r_bootstrap": 0.707,
+    "auc_a": 0.783,
+    "auc_b": 0.762
+  },
+  {
+    "dataset": "Tox21",
+    "pair": "fp_lgbm~fp_rf",
+    "r_delong": 0.805,
+    "r_bootstrap": 0.824,
+    "auc_a": 0.769,
+    "auc_b": 0.762
+  },
+  {
+    "dataset": "HIV",
+    "pair": "emb_chemberta~emb_molformer",
+    "r_delong": 0.598,
+    "r_bootstrap": 0.557,
+    "auc_a": 0.761,
+    "auc_b": 0.737
+  },
+  {
+    "dataset": "HIV",
+    "pair": "emb_chemberta~fp_lgbm",
+    "r_delong": 0.644,
+    "r_bootstrap": 0.634,
+    "auc_a": 0.761,
+    "auc_b": 0.802
+  },
+  {
+    "dataset": "HIV",
+    "pair": "emb_chemberta~fp_rf",
+    "r_delong": 0.592,
+    "r_bootstrap": 0.563,
+    "auc_a": 0.761,
+    "auc_b": 0.817
+  },
+  {
+    "dataset": "HIV",
+    "pair": "emb_molformer~fp_lgbm",
+    "r_delong": 0.625,
+    "r_bootstrap": 0.569,
+    "auc_a": 0.737,
+    "auc_b": 0.802
+  },
+  {
+    "dataset": "HIV",
+    "pair": "emb_molformer~fp_rf",
+    "r_delong": 0.558,
+    "r_bootstrap": 0.445,
+    "auc_a": 0.737,
+    "auc_b": 0.817
+  },
+  {
+    "dataset": "HIV",
+    "pair": "fp_lgbm~fp_rf",
+    "r_delong": 0.855,
+    "r_bootstrap": 0.838,
+    "auc_a": 0.802,
+    "auc_b": 0.817
+  }
+]

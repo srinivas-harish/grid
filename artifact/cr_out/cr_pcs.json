@@ -1,0 +1,164 @@
+{
+ "script": "cr_pcs.py",
+ "numbers": [
+  {
+   "id": "pcs.bace.integral",
+   "number": 0.354,
+   "meaning": "BACE PCS integral at the observed top-five AUROCs (published 0.354)",
+   "source": "artifact/leaderboard.json; report_final.json (SE); src/selection.py model at r=0.9; selection_results.json:BACE.PCS",
+   "script": "cr_pcs.py"
+  },
+  {
+   "id": "pcs.bace.posterior_mc",
+   "number": 0.354,
+   "meaning": "BACE flat-prior posterior P(observed leader is truly best), Monte Carlo 2e6 draws (MC SE 0.0003)",
+   "source": "artifact/leaderboard.json; report_final.json (SE); src/selection.py model at r=0.9",
+   "script": "cr_pcs.py"
+  },
+  {
+   "id": "pcs.hiv.integral",
+   "number": 0.271,
+   "meaning": "HIV PCS integral at the observed top-five AUROCs (published 0.271)",
+   "source": "artifact/leaderboard.json; report_final.json (SE); src/selection.py model at r=0.9; selection_results.json:HIV.PCS",
+   "script": "cr_pcs.py"
+  },
+  {
+   "id": "pcs.hiv.posterior_mc",
+   "number": 0.271,
+   "meaning": "HIV flat-prior posterior P(observed leader is truly best), Monte Carlo 2e6 draws (MC SE 0.0003)",
+   "source": "artifact/leaderboard.json; report_final.json (SE); src/selection.py model at r=0.9",
+   "script": "cr_pcs.py"
+  },
+  {
+   "id": "pcs.bace.plugin_mean",
+   "number": 0.59,
+   "meaning": "BACE plug-in PCS averaged over redrawn boards (truth = published board of 12 entries, top five reselected; 0.587 +- 0.001)",
+   "source": "artifact/leaderboard.json; report_final.json (SE); src/selection.py model at r=0.9",
+   "script": "cr_pcs.py"
+  },
+  {
+   "id": "pcs.bace.plugin_mean_top5truth",
+   "number": 0.59,
+   "meaning": "BACE plug-in PCS averaged over redrawn boards, truth = published top five only (0.592 +- 0.001)",
+   "source": "artifact/leaderboard.json; report_final.json (SE); src/selection.py model at r=0.9",
+   "script": "cr_pcs.py"
+  },
+  {
+   "id": "pcs.bace.true",
+   "number": 0.35,
+   "meaning": "BACE true PCS when the published board is the truth (= PCS integral, 0.354)",
+   "source": "artifact/leaderboard.json; report_final.json (SE); src/selection.py model at r=0.9",
+   "script": "cr_pcs.py"
+  },
+  {
+   "id": "pcs.hiv.plugin_mean",
+   "number": 0.53,
+   "meaning": "HIV plug-in PCS averaged over redrawn boards (true 0.271)",
+   "source": "artifact/leaderboard.json; report_final.json (SE); src/selection.py model at r=0.9",
+   "script": "cr_pcs.py"
+  },
+  {
+   "id": "pcs.range.min",
+   "number": 0.27,
+   "meaning": "smallest published PCS among the six tasks (HIV)",
+   "source": "artifact/selection_results.json:<task>.PCS",
+   "script": "cr_pcs.py"
+  },
+  {
+   "id": "pcs.range.near_tied_max",
+   "number": 0.35,
+   "meaning": "PCS on the two tasks whose top five are near-tied and not rejected as a tie (BACE 0.354, HIV 0.271)",
+   "source": "artifact/selection_results.json:<task>.PCS,p_exchangeable",
+   "script": "cr_pcs.py"
+  },
+  {
+   "id": "pcs.n_tasks_below_0.9",
+   "number": 5,
+   "meaning": "tasks whose published PCS < 0.9 (reported as ties under the PCS<0.9 rule): ['BACE', 'BBBP', 'HIV', 'SIDER', 'Tox21']",
+   "source": "artifact/selection_results.json:<task>.PCS",
+   "script": "cr_pcs.py"
+  }
+ ],
+ "detail": {
+  "BACE": {
+   "pcs_integral": 0.35391579195889566,
+   "pcs_published": 0.354,
+   "posterior_mc": 0.3535655,
+   "posterior_mc_se": 0.00033805098521506334,
+   "plugin_mean_top5": 0.5922037692699298,
+   "plugin_mean_top5_se": 0.0011522047542660775,
+   "K_top5": 5,
+   "plugin_mean_full": 0.5868309123821875,
+   "plugin_mean_full_se": 0.0011488509554543746,
+   "K_full": 12
+  },
+  "HIV": {
+   "pcs_integral": 0.2706479054309141,
+   "pcs_published": 0.271,
+   "posterior_mc": 0.270562,
+   "posterior_mc_se": 0.0003141323002780835,
+   "plugin_mean_top5": 0.5492146292935779,
+   "plugin_mean_top5_se": 0.0011219051531374945,
+   "K_top5": 5,
+   "plugin_mean_full": 0.5328118593454203,
+   "plugin_mean_full_se": 0.0011136716518006873,
+   "K_full": 12
+  },
+  "BBBP": {
+   "pcs_integral": 0.5114219785236924,
+   "pcs_published": 0.511,
+   "posterior_mc": 0.511314,
+   "posterior_mc_se": 0.0003534628646718068,
+   "plugin_mean_top5": 0.6000331367126204,
+   "plugin_mean_top5_se": 0.0012004928297402434,
+   "K_top5": 5,
+   "plugin_mean_full": 0.5972080146949271,
+   "plugin_mean_full_se": 0.0011981811080708235,
+   "K_full": 12
+  },
+  "SIDER": {
+   "pcs_integral": 0.5267952295088638,
+   "pcs_published": 0.527,
+   "posterior_mc": 0.526995,
+   "posterior_mc_se": 0.00035303772459540354,
+   "plugin_mean_top5": 0.682860013886093,
+   "plugin_mean_top5_se": 0.001160373045264922,
+   "K_top5": 5,
+   "plugin_mean_full": 0.6779921909436867,
+   "plugin_mean_full_se": 0.0011656309136549336,
+   "K_full": 12
+  },
+  "Tox21": {
+   "pcs_integral": 0.6136547588025508,
+   "pcs_published": 0.614,
+   "posterior_mc": 0.613069,
+   "posterior_mc_se": 0.00034439468726956286,
+   "plugin_mean_top5": 0.7425561525667458,
+   "plugin_mean_top5_se": 0.0010630581156827197,
+   "K_top5": 5,
+   "plugin_mean_full": 0.7443848256363368,
+   "plugin_mean_full_se": 0.0010631549012492976,
+   "K_full": 12
+  },
+  "ClinTox": {
+   "pcs_integral": 0.9873245722530166,
+   "pcs_published": 0.987,
+   "posterior_mc": 0.9873725,
+   "posterior_mc_se": 7.895583019559104e-05,
+   "plugin_mean_top5": 0.9468089948129682,
+   "plugin_mean_top5_se": 0.000643842834974183,
+   "K_top5": 5,
+   "plugin_mean_full": 0.9451711653944849,
+   "plugin_mean_full_se": 0.0006606624148787274,
+   "K_full": 13
+  }
+ },
+ "published_pcs": {
+  "BACE": 0.354,
+  "BBBP": 0.511,
+  "ClinTox": 0.987,
+  "SIDER": 0.527,
+  "Tox21": 0.614,
+  "HIV": 0.271
+ }
+}

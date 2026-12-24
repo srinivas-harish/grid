@@ -1,0 +1,17 @@
+{
+ "_source": "Row names and caveat column of refs/cross_benchmark_screen.md (verified 2026-07-26) and screen_table.json. Where the leaderboard averages several labels, the screen's class counts and variance come from the one label named here.",
+ "molhiv": "OGB ogbg-molhiv: single binary label, inhibition of HIV replication (molecule-level)",
+ "chexpert": "CheXpert: Atelectasis observation on chest radiographs (study-level); the leaderboard score is the mean AUROC over 5 observations, the class counts and variance are Atelectasis's",
+ "camelyon16": "CAMELYON16: slide-level lymph-node metastasis, tumor vs normal whole-slide image",
+ "mimic_ihm": "MIMIC-III IHM: in-hospital mortality of an ICU stay (single binary label); n_pos from the stated 13.23% positive rate",
+ "isic2017": "ISIC 2017: melanoma vs other lesions (dermoscopic image); the leaderboard score is the mean over 2 tasks, the class counts and variance are melanoma's",
+ "herg": "TDC hERG: hERG channel blockade (single binary label, molecule-level)",
+ "ames": "TDC Ames: Ames mutagenicity (single binary label, molecule-level)",
+ "bbb": "TDC BBB_Martins: blood-brain-barrier penetration (single binary label, molecule-level)",
+ "dili": "TDC DILI: drug-induced liver injury (single binary label, molecule-level)",
+ "pgp": "TDC Pgp_Broccatelli: P-glycoprotein inhibition (single binary label, molecule-level)",
+ "bioav": "TDC Bioavailability_Ma: oral bioavailability (single binary label, molecule-level)",
+ "hia": "TDC HIA_Hou: human intestinal absorption (single binary label, molecule-level)",
+ "criteo": "Criteo: display-ad click-through (click vs no click, impression-level); positive control",
+ "higgs": "HIGGS: signal (Higgs-boson process) vs background collision event; deep vs shallow MLP trained here; positive control"
+}

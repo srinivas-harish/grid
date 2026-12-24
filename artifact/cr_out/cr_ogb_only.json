@@ -1,0 +1,371 @@
+{
+ "script": "cr_ogb_only.py",
+ "numbers": [
+  {
+   "id": "ogb.gap.bace",
+   "number": 0.001,
+   "meaning": "BACE OGB-split-only top-two gap (Uni-Mol 0.857 vs GEM 0.856)",
+   "source": "artifact/leaderboard.json; artifact/split_provenance.json; report_final.json (SE)",
+   "script": "cr_ogb_only.py"
+  },
+  {
+   "id": "ogb.short_r09.bace",
+   "number": 38.3,
+   "meaning": "BACE OGB-split-only shortfall at r=0.9 (MDE 0.0383)",
+   "source": "artifact/leaderboard.json; artifact/split_provenance.json; report_final.json (SE)",
+   "script": "cr_ogb_only.py"
+  },
+  {
+   "id": "ogb.gap.bbbp",
+   "number": 0.005,
+   "meaning": "BBBP OGB-split-only top-two gap (Uni-Mol 0.729 vs GEM 0.724)",
+   "source": "artifact/leaderboard.json; artifact/split_provenance.json; report_final.json (SE)",
+   "script": "cr_ogb_only.py"
+  },
+  {
+   "id": "ogb.short_r09.bbbp",
+   "number": 8.9,
+   "meaning": "BBBP OGB-split-only shortfall at r=0.9 (MDE 0.0447)",
+   "source": "artifact/leaderboard.json; artifact/split_provenance.json; report_final.json (SE)",
+   "script": "cr_ogb_only.py"
+  },
+  {
+   "id": "ogb.gap.clintox",
+   "number": 0.013,
+   "meaning": "ClinTox OGB-split-only top-two gap (Uni-Mol 0.919 vs D-MPNN 0.906)",
+   "source": "artifact/leaderboard.json; artifact/split_provenance.json; report_final.json (SE)",
+   "script": "cr_ogb_only.py"
+  },
+  {
+   "id": "ogb.short_r09.clintox",
+   "number": 1.3,
+   "meaning": "ClinTox OGB-split-only shortfall at r=0.9 (MDE 0.0163)",
+   "source": "artifact/leaderboard.json; artifact/split_provenance.json; report_final.json (SE)",
+   "script": "cr_ogb_only.py"
+  },
+  {
+   "id": "ogb.gap.sider",
+   "number": 0.001,
+   "meaning": "SIDER OGB-split-only top-two gap (GEM 0.672 vs ECFP 0.671)",
+   "source": "artifact/leaderboard.json; artifact/split_provenance.json; report_final.json (SE)",
+   "script": "cr_ogb_only.py"
+  },
+  {
+   "id": "ogb.short_r09.sider",
+   "number": 23.1,
+   "meaning": "SIDER OGB-split-only shortfall at r=0.9 (MDE 0.0231)",
+   "source": "artifact/leaderboard.json; artifact/split_provenance.json; report_final.json (SE)",
+   "script": "cr_ogb_only.py"
+  },
+  {
+   "id": "ogb.gap.tox21",
+   "number": 0.015,
+   "meaning": "Tox21 OGB-split-only top-two gap (Uni-Mol 0.796 vs GEM 0.781)",
+   "source": "artifact/leaderboard.json; artifact/split_provenance.json; report_final.json (SE)",
+   "script": "cr_ogb_only.py"
+  },
+  {
+   "id": "ogb.short_r09.tox21",
+   "number": 1.3,
+   "meaning": "Tox21 OGB-split-only shortfall at r=0.9 (MDE 0.0192)",
+   "source": "artifact/leaderboard.json; artifact/split_provenance.json; report_final.json (SE)",
+   "script": "cr_ogb_only.py"
+  },
+  {
+   "id": "ogb.gap.hiv",
+   "number": 0.0,
+   "meaning": "HIV OGB-split-only top-two gap (Uni-Mol 0.808 vs MOLTOP 0.808)",
+   "source": "artifact/leaderboard.json; artifact/split_provenance.json; report_final.json (SE)",
+   "script": "cr_ogb_only.py"
+  },
+  {
+   "id": "ogb.short_r09.hiv",
+   "number": "tie",
+   "meaning": "HIV OGB-split-only shortfall at r=0.9 (MDE 0.0307)",
+   "source": "artifact/leaderboard.json; artifact/split_provenance.json; report_final.json (SE)",
+   "script": "cr_ogb_only.py"
+  },
+  {
+   "id": "ogb.short_r09.min",
+   "number": 1.3,
+   "meaning": "smallest OGB-split-only shortfall at r=0.9 (paper: 1.3x)",
+   "source": "artifact/leaderboard.json; artifact/split_provenance.json; report_final.json (SE)",
+   "script": "cr_ogb_only.py"
+  },
+  {
+   "id": "ogb.short_r09.max",
+   "number": 38.3,
+   "meaning": "largest OGB-split-only shortfall at r=0.9 (paper: 38x)",
+   "source": "artifact/leaderboard.json; artifact/split_provenance.json; report_final.json (SE)",
+   "script": "cr_ogb_only.py"
+  },
+  {
+   "id": "split.molclr_overlap.bace",
+   "number": 80.3,
+   "meaning": "MolCLR chirality-free test set: % of molecules shared with the OGB test set on BACE (122/152)",
+   "source": "the test-set sizes stated in each source paper (transcribed in split_provenance.json)",
+   "script": "cr_ogb_only.py"
+  },
+  {
+   "id": "split.molclr_overlap.bbbp",
+   "number": 90.7,
+   "meaning": "MolCLR chirality-free test set: % of molecules shared with the OGB test set on BBBP (185/204)",
+   "source": "the test-set sizes stated in each source paper (transcribed in split_provenance.json)",
+   "script": "cr_ogb_only.py"
+  }
+ ],
+ "detail": {
+  "BACE": {
+   "top_two_ogb": [
+    [
+     "Uni-Mol",
+     0.857
+    ],
+    [
+     "GEM",
+     0.856
+    ]
+   ],
+   "gap": 0.001,
+   "mde_r09": 0.0383,
+   "shortfall_r09": 38.3,
+   "cluster_split": [
+    [
+     "Uni-Mol",
+     0.857,
+     "OGB"
+    ],
+    [
+     "GEM",
+     0.856,
+     "OGB"
+    ],
+    [
+     "KPGT",
+     0.855,
+     "chirality-free"
+    ],
+    [
+     "PretrainGNN",
+     0.845,
+     "OGB"
+    ],
+    [
+     "ECFP",
+     0.838,
+     "OGB"
+    ]
+   ]
+  },
+  "BBBP": {
+   "top_two_ogb": [
+    [
+     "Uni-Mol",
+     0.729
+    ],
+    [
+     "GEM",
+     0.724
+    ]
+   ],
+   "gap": 0.005,
+   "mde_r09": 0.0447,
+   "shortfall_r09": 8.9,
+   "cluster_split": [
+    [
+     "MolCLR",
+     0.736,
+     "chirality-free"
+    ],
+    [
+     "Uni-Mol",
+     0.729,
+     "OGB"
+    ],
+    [
+     "GEM",
+     0.724,
+     "OGB"
+    ],
+    [
+     "GraphMVP-C",
+     0.724,
+     "OGB"
+    ],
+    [
+     "D-MPNN",
+     0.71,
+     "OGB"
+    ]
+   ]
+  },
+  "ClinTox": {
+   "top_two_ogb": [
+    [
+     "Uni-Mol",
+     0.919
+    ],
+    [
+     "D-MPNN",
+     0.906
+    ]
+   ],
+   "gap": 0.013,
+   "mde_r09": 0.0163,
+   "shortfall_r09": 1.3,
+   "cluster_split": [
+    [
+     "MolCLR",
+     0.932,
+     "chirality-free"
+    ],
+    [
+     "Uni-Mol",
+     0.919,
+     "OGB"
+    ],
+    [
+     "D-MPNN",
+     0.906,
+     "OGB"
+    ],
+    [
+     "GEM",
+     0.901,
+     "OGB"
+    ],
+    [
+     "AttentiveFP",
+     0.847,
+     "OGB"
+    ]
+   ]
+  },
+  "SIDER": {
+   "top_two_ogb": [
+    [
+     "GEM",
+     0.672
+    ],
+    [
+     "ECFP",
+     0.671
+    ]
+   ],
+   "gap": 0.001,
+   "mde_r09": 0.0231,
+   "shortfall_r09": 23.1,
+   "cluster_split": [
+    [
+     "GEM",
+     0.672,
+     "OGB"
+    ],
+    [
+     "ECFP",
+     0.671,
+     "OGB"
+    ],
+    [
+     "MOLTOP",
+     0.66,
+     "OGB"
+    ],
+    [
+     "Uni-Mol",
+     0.659,
+     "OGB"
+    ],
+    [
+     "GROVER_large",
+     0.654,
+     "OGB"
+    ]
+   ]
+  },
+  "Tox21": {
+   "top_two_ogb": [
+    [
+     "Uni-Mol",
+     0.796
+    ],
+    [
+     "GEM",
+     0.781
+    ]
+   ],
+   "gap": 0.015,
+   "mde_r09": 0.0192,
+   "shortfall_r09": 1.3,
+   "cluster_split": [
+    [
+     "MolCLR",
+     0.798,
+     "chirality-free"
+    ],
+    [
+     "Uni-Mol",
+     0.796,
+     "OGB"
+    ],
+    [
+     "GEM",
+     0.781,
+     "OGB"
+    ],
+    [
+     "PretrainGNN",
+     0.781,
+     "OGB"
+    ],
+    [
+     "MOLTOP",
+     0.763,
+     "OGB"
+    ]
+   ]
+  },
+  "HIV": {
+   "top_two_ogb": [
+    [
+     "Uni-Mol",
+     0.808
+    ],
+    [
+     "MOLTOP",
+     0.808
+    ]
+   ],
+   "gap": 0.0,
+   "mde_r09": 0.0307,
+   "shortfall_r09": null,
+   "cluster_split": [
+    [
+     "Uni-Mol",
+     0.808,
+     "OGB"
+    ],
+    [
+     "MOLTOP",
+     0.808,
+     "OGB"
+    ],
+    [
+     "GEM",
+     0.806,
+     "OGB"
+    ],
+    [
+     "MolCLR",
+     0.806,
+     "chirality-free"
+    ],
+    [
+     "PretrainGNN",
+     0.802,
+     "OGB"
+    ]
+   ]
+  }
+ }
+}

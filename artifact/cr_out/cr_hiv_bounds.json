@@ -1,0 +1,103 @@
+{
+ "script": "cr_hiv_bounds.py",
+ "numbers": [
+  {
+   "id": "hiv.d0001.nreq_mde.r090",
+   "number": 3876000,
+   "meaning": "HIV: test size at which a 0.001 gap reaches the paired MDE at r=0.9 (MDE 0.0307; n (MDE/0.001)^2 = 3,875,507)",
+   "source": "artifact/report_final.json (HIV SE 0.0245); leaderboard.json:HIV top five; n_test 4113",
+   "script": "cr_hiv_bounds.py"
+  },
+  {
+   "id": "hiv.d0001.nreq_mde.r078",
+   "number": 8526000,
+   "meaning": "HIV: test size at which a 0.001 gap reaches the paired MDE at r=0.78 (MDE 0.0455; n (MDE/0.001)^2 = 8,526,116)",
+   "source": "artifact/report_final.json (HIV SE 0.0245); leaderboard.json:HIV top five; n_test 4113",
+   "script": "cr_hiv_bounds.py"
+  },
+  {
+   "id": "hiv.d0001.pcs90.floor",
+   "number": 811000,
+   "meaning": "HIV: two-model floor of the PCS>=0.9 required size at Delta_12=0.001, r=0.9 (810,948)",
+   "source": "artifact/report_final.json (HIV SE 0.0245); leaderboard.json:HIV top five; n_test 4113; src/req_n.py two_model_floor",
+   "script": "cr_hiv_bounds.py"
+  },
+  {
+   "id": "hiv.d0001.pcs90.ceiling",
+   "number": 1669000,
+   "meaning": "HIV: five-entry ceiling = floor x 2.058 (1,668,548)",
+   "source": "artifact/report_final.json (HIV SE 0.0245); leaderboard.json:HIV top five; n_test 4113; src/req_n.py ceiling_factor",
+   "script": "cr_hiv_bounds.py"
+  },
+  {
+   "id": "hiv.d0001.pcs90.K5.leader_up",
+   "number": 811000,
+   "meaning": "HIV: PCS>=0.9 required size over the full five-entry board [0.809, 0.808, 0.806, 0.806, 0.802] at r=0.9 (811,115)",
+   "source": "artifact/report_final.json (HIV SE 0.0245); leaderboard.json:HIV top five; n_test 4113; src/req_n.py pcs_required_n",
+   "script": "cr_hiv_bounds.py"
+  },
+  {
+   "id": "hiv.d0001.pcs90.K5.second_down",
+   "number": 839000,
+   "meaning": "HIV: PCS>=0.9 required size over the full five-entry board [0.808, 0.807, 0.806, 0.806, 0.802] at r=0.9 (839,228)",
+   "source": "artifact/report_final.json (HIV SE 0.0245); leaderboard.json:HIV top five; n_test 4113; src/req_n.py pcs_required_n",
+   "script": "cr_hiv_bounds.py"
+  },
+  {
+   "id": "hiv.d0001.p.r078",
+   "number": 0.951,
+   "meaning": "HIV: paired two-sided p if the gap were 0.001 at r=0.78 (z 0.062); lower bound on p for any gap below 0.001",
+   "source": "artifact/report_final.json (HIV SE 0.0245); leaderboard.json:HIV top five; n_test 4113",
+   "script": "cr_hiv_bounds.py"
+  },
+  {
+   "id": "hiv.d0001.p.r090",
+   "number": 0.927,
+   "meaning": "HIV: paired two-sided p if the gap were 0.001 at r=0.9 (z 0.091); lower bound on p for any gap below 0.001",
+   "source": "artifact/report_final.json (HIV SE 0.0245); leaderboard.json:HIV top five; n_test 4113",
+   "script": "cr_hiv_bounds.py"
+  },
+  {
+   "id": "hiv.d0001.p.r095",
+   "number": 0.897,
+   "meaning": "HIV: paired two-sided p if the gap were 0.001 at r=0.95 (z 0.129); lower bound on p for any gap below 0.001",
+   "source": "artifact/report_final.json (HIV SE 0.0245); leaderboard.json:HIV top five; n_test 4113",
+   "script": "cr_hiv_bounds.py"
+  }
+ ],
+ "detail": {
+  "top5_published": [
+   0.808,
+   0.808,
+   0.806,
+   0.806,
+   0.802
+  ],
+  "se": 0.0245,
+  "n0": 4113,
+  "mde_r090": 0.03069622146304994,
+  "nreq_mde_r090": 3875507.2038027043,
+  "mde_r078": 0.04552985423476488,
+  "nreq_mde_r078": 8526115.848365951,
+  "board_leader_up": [
+   0.809,
+   0.808,
+   0.806,
+   0.806,
+   0.802
+  ],
+  "pcs90_K5_leader_up": 811115.4201215081,
+  "board_second_down": [
+   0.808,
+   0.807,
+   0.806,
+   0.806,
+   0.802
+  ],
+  "pcs90_K5_second_down": 839227.7886042516,
+  "p_r078": 0.9509347917559204,
+  "p_r090": 0.9272795800068472,
+  "p_r095": 0.8973002362391194
+ },
+ "ceiling_factor": 2.0575269605158204
+}

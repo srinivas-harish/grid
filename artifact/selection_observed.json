@@ -1,0 +1,80 @@
+{
+ "BACE": {
+  "K": 8,
+  "best_model": "fp_rf",
+  "best_auc": 0.828,
+  "runnerup": "attentivefp",
+  "runnerup_auc": 0.81,
+  "obs_mean_r": 0.453,
+  "obs_mean_sigma": 0.0383,
+  "top5_spread": 0.052,
+  "PCS_observed_fullcov": 0.613,
+  "PCS_closedform": 0.538,
+  "bootstrap_rank1_freq": 0.613
+ },
+ "BBBP": {
+  "K": 8,
+  "best_model": "fp_rf",
+  "best_auc": 0.734,
+  "runnerup": "fp_lgbm",
+  "runnerup_auc": 0.719,
+  "obs_mean_r": 0.637,
+  "obs_mean_sigma": 0.0372,
+  "top5_spread": 0.042,
+  "PCS_observed_fullcov": 0.684,
+  "PCS_closedform": 0.564,
+  "bootstrap_rank1_freq": 0.688
+ },
+ "ClinTox": {
+  "K": 8,
+  "best_model": "emb_chemberta",
+  "best_auc": 0.993,
+  "runnerup": "emb_molformer",
+  "runnerup_auc": 0.986,
+  "obs_mean_r": 0.363,
+  "obs_mean_sigma": 0.0346,
+  "top5_spread": 0.086,
+  "PCS_observed_fullcov": 0.83,
+  "PCS_closedform": 0.543,
+  "bootstrap_rank1_freq": 0.906
+ },
+ "SIDER": {
+  "K": 8,
+  "best_model": "fp_lgbm",
+  "best_auc": 0.628,
+  "runnerup": "fp_rf",
+  "runnerup_auc": 0.628,
+  "obs_mean_r": 0.565,
+  "obs_mean_sigma": 0.0481,
+  "top5_spread": 0.039,
+  "PCS_observed_fullcov": 0.339,
+  "PCS_closedform": 0.362,
+  "bootstrap_rank1_freq": 0.335
+ },
+ "Tox21": {
+  "K": 8,
+  "best_model": "emb_molformer",
+  "best_auc": 0.783,
+  "runnerup": "emb_chemberta",
+  "runnerup_auc": 0.77,
+  "obs_mean_r": 0.745,
+  "obs_mean_sigma": 0.0541,
+  "top5_spread": 0.034,
+  "PCS_observed_fullcov": 0.377,
+  "PCS_closedform": 0.379,
+  "bootstrap_rank1_freq": 0.365
+ },
+ "HIV": {
+  "K": 8,
+  "best_model": "fp_rf",
+  "best_auc": 0.817,
+  "runnerup": "fp_lgbm",
+  "runnerup_auc": 0.802,
+  "obs_mean_r": 0.631,
+  "obs_mean_sigma": 0.0248,
+  "top5_spread": 0.056,
+  "PCS_observed_fullcov": 0.86,
+  "PCS_closedform": 0.744,
+  "bootstrap_rank1_freq": 0.865
+ }
+}

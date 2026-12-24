@@ -1,0 +1,33 @@
+{
+ "rungs": [
+  {
+   "rung": "Independent (floor)",
+   "r": 0.0,
+   "mde_at_SE0.025": 0.0991
+  },
+  {
+   "rung": "Different representations",
+   "r": 0.568,
+   "mde_at_SE0.025": 0.0651
+  },
+  {
+   "rung": "Different architectures",
+   "r": 0.78,
+   "mde_at_SE0.025": 0.0464
+  },
+  {
+   "rung": "Same arch., different seed",
+   "r": 0.877,
+   "mde_at_SE0.025": 0.0347
+  },
+  {
+   "rung": "Same model (limit)",
+   "r": 0.99,
+   "mde_at_SE0.025": 0.0099
+  }
+ ],
+ "SE_rep": 0.025,
+ "n_cross": 24,
+ "n_deeparch": 36,
+ "n_sameseed": 240
+}

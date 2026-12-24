@@ -1,0 +1,52 @@
+{
+ "_provenance": "Family-A deterministic Bemis-Murcko/OGB scaffold split only. Sources: GEM (Fang 2022 Table 1), MolCLR (Wang 2022 T1), GraphMVP (Liu 2022 T1), Uni-Mol (Zhou 2023 T2 via arXiv2311.02798+3D-Mol reproductions), MOLTOP (Adamczyk 2024 T2), SELFormer (Yuksel 2023 T5). EXCLUDED split-outliers: MolCLR BACE 0.890 (re-run 0.824), MolCLR SIDER 0.680 (re-run 0.589), KPGT BBBP 0.908 / Tox21 0.848 (anomalous). See refs/leaderboard_history.md.",
+ "BBBP": [
+  {"model": "MolCLR", "auc": 0.736, "year": 2022}, {"model": "Uni-Mol", "auc": 0.729, "year": 2023},
+  {"model": "GEM", "auc": 0.724, "year": 2022}, {"model": "GraphMVP-C", "auc": 0.724, "year": 2022},
+  {"model": "D-MPNN", "auc": 0.710, "year": 2022}, {"model": "GROVER_base", "auc": 0.700, "year": 2020},
+  {"model": "GROVER_large", "auc": 0.695, "year": 2020}, {"model": "MOLTOP", "auc": 0.689, "year": 2024},
+  {"model": "PretrainGNN", "auc": 0.687, "year": 2020}, {"model": "ECFP", "auc": 0.686, "year": 2024},
+  {"model": "GraphMVP", "auc": 0.685, "year": 2022}, {"model": "AttentiveFP", "auc": 0.643, "year": 2022}
+ ],
+ "BACE": [
+  {"model": "Uni-Mol", "auc": 0.857, "year": 2023}, {"model": "GEM", "auc": 0.856, "year": 2022},
+  {"model": "KPGT", "auc": 0.855, "year": 2023}, {"model": "PretrainGNN", "auc": 0.845, "year": 2020},
+  {"model": "ECFP", "auc": 0.838, "year": 2024}, {"model": "MOLTOP", "auc": 0.829, "year": 2024},
+  {"model": "GROVER_base", "auc": 0.826, "year": 2020}, {"model": "GraphMVP-C", "auc": 0.812, "year": 2022},
+  {"model": "GROVER_large", "auc": 0.810, "year": 2020}, {"model": "D-MPNN", "auc": 0.809, "year": 2022},
+  {"model": "AttentiveFP", "auc": 0.784, "year": 2022}, {"model": "GraphMVP", "auc": 0.768, "year": 2022}
+ ],
+ "ClinTox": [
+  {"model": "MolCLR", "auc": 0.932, "year": 2022}, {"model": "Uni-Mol", "auc": 0.919, "year": 2023},
+  {"model": "D-MPNN", "auc": 0.906, "year": 2022}, {"model": "GEM", "auc": 0.901, "year": 2022},
+  {"model": "AttentiveFP", "auc": 0.847, "year": 2022}, {"model": "GIN-pretrained", "auc": 0.813, "year": 2024},
+  {"model": "GROVER_base", "auc": 0.812, "year": 2020}, {"model": "GraphMVP", "auc": 0.790, "year": 2022},
+  {"model": "GraphMVP-C", "auc": 0.775, "year": 2022}, {"model": "GROVER_large", "auc": 0.762, "year": 2020},
+  {"model": "MOLTOP", "auc": 0.736, "year": 2024}, {"model": "PretrainGNN", "auc": 0.726, "year": 2020},
+  {"model": "ECFP", "auc": 0.717, "year": 2024}
+ ],
+ "Tox21": [
+  {"model": "MolCLR", "auc": 0.798, "year": 2022}, {"model": "Uni-Mol", "auc": 0.796, "year": 2023},
+  {"model": "GEM", "auc": 0.781, "year": 2022}, {"model": "PretrainGNN", "auc": 0.781, "year": 2020},
+  {"model": "MOLTOP", "auc": 0.763, "year": 2024}, {"model": "AttentiveFP", "auc": 0.761, "year": 2022},
+  {"model": "GraphMVP-G", "auc": 0.759, "year": 2022}, {"model": "D-MPNN", "auc": 0.759, "year": 2022},
+  {"model": "GraphMVP", "auc": 0.745, "year": 2022}, {"model": "GraphMVP-C", "auc": 0.744, "year": 2022},
+  {"model": "GROVER_base", "auc": 0.743, "year": 2020}, {"model": "GROVER_large", "auc": 0.735, "year": 2020}
+ ],
+ "SIDER": [
+  {"model": "GEM", "auc": 0.672, "year": 2022}, {"model": "ECFP", "auc": 0.671, "year": 2024},
+  {"model": "MOLTOP", "auc": 0.660, "year": 2024}, {"model": "Uni-Mol", "auc": 0.659, "year": 2023},
+  {"model": "GROVER_large", "auc": 0.654, "year": 2020}, {"model": "KPGT", "auc": 0.649, "year": 2023},
+  {"model": "GROVER_base", "auc": 0.648, "year": 2020}, {"model": "GraphMVP-C", "auc": 0.639, "year": 2022},
+  {"model": "PretrainGNN", "auc": 0.627, "year": 2020}, {"model": "GraphMVP", "auc": 0.623, "year": 2022},
+  {"model": "AttentiveFP", "auc": 0.606, "year": 2022}, {"model": "D-MPNN", "auc": 0.570, "year": 2022}
+ ],
+ "HIV": [
+  {"model": "Uni-Mol", "auc": 0.808, "year": 2023}, {"model": "MOLTOP", "auc": 0.808, "year": 2024},
+  {"model": "GEM", "auc": 0.806, "year": 2024}, {"model": "MolCLR", "auc": 0.806, "year": 2022},
+  {"model": "PretrainGNN", "auc": 0.802, "year": 2023}, {"model": "GIN-pretrained", "auc": 0.799, "year": 2024},
+  {"model": "D-MPNN", "auc": 0.771, "year": 2024}, {"model": "GraphMVP-C", "auc": 0.770, "year": 2022},
+  {"model": "ECFP", "auc": 0.763, "year": 2024}, {"model": "AttentiveFP", "auc": 0.757, "year": 2024},
+  {"model": "GraphMVP", "auc": 0.748, "year": 2022}, {"model": "GROVER", "auc": 0.682, "year": 2024}
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "script": "cr_seed_z.py",
+ "numbers": [
+  {
+   "id": "seedz.bace",
+   "number": 0.18,
+   "meaning": "BACE seed-only z, Uni-Mol (0.857, SD 0.002, n=3) vs GEM (0.856, SD 0.011, n=4)",
+   "source": "artifact/published_seed_stats.json (Uni-Mol 3 seeds, MolCLR 3, GEM 4); leaderboard.json top two",
+   "script": "cr_seed_z.py"
+  },
+  {
+   "id": "seedz.bbbp",
+   "number": 1.55,
+   "meaning": "BBBP seed-only z, MolCLR (0.736, SD 0.005, n=3) vs Uni-Mol (0.729, SD 0.006, n=3)",
+   "source": "artifact/published_seed_stats.json (Uni-Mol 3 seeds, MolCLR 3, GEM 4); leaderboard.json top two",
+   "script": "cr_seed_z.py"
+  },
+  {
+   "id": "seedz.clintox",
+   "number": 0.91,
+   "meaning": "ClinTox seed-only z, MolCLR (0.932, SD 0.017, n=3) vs Uni-Mol (0.919, SD 0.018, n=3)",
+   "source": "artifact/published_seed_stats.json (Uni-Mol 3 seeds, MolCLR 3, GEM 4); leaderboard.json top two",
+   "script": "cr_seed_z.py"
+  },
+  {
+   "id": "seedz.tox21",
+   "number": 0.4,
+   "meaning": "Tox21 seed-only z, MolCLR (0.798, SD 0.007, n=3) vs Uni-Mol (0.796, SD 0.005, n=3)",
+   "source": "artifact/published_seed_stats.json (Uni-Mol 3 seeds, MolCLR 3, GEM 4); leaderboard.json top two",
+   "script": "cr_seed_z.py"
+  },
+  {
+   "id": "seedz.hiv",
+   "number": 0.0,
+   "meaning": "HIV top two ['Uni-Mol', 'MOLTOP'] report an identical 0.808 (tie; MOLTOP has no published run SD here)",
+   "source": "artifact/published_seed_stats.json (Uni-Mol 3 seeds, MolCLR 3, GEM 4); leaderboard.json top two",
+   "script": "cr_seed_z.py"
+  },
+  {
+   "id": "seedz.runs.unimol",
+   "number": 3,
+   "meaning": "Uni-Mol published runs (seeds)",
+   "source": "artifact/published_seed_stats.json (Uni-Mol 3 seeds, MolCLR 3, GEM 4); leaderboard.json top two",
+   "script": "cr_seed_z.py"
+  },
+  {
+   "id": "seedz.runs.molclr",
+   "number": 3,
+   "meaning": "MolCLR published runs",
+   "source": "artifact/published_seed_stats.json (Uni-Mol 3 seeds, MolCLR 3, GEM 4); leaderboard.json top two",
+   "script": "cr_seed_z.py"
+  },
+  {
+   "id": "seedz.runs.gem",
+   "number": 4,
+   "meaning": "GEM published runs",
+   "source": "artifact/published_seed_stats.json (Uni-Mol 3 seeds, MolCLR 3, GEM 4); leaderboard.json top two",
+   "script": "cr_seed_z.py"
+  },
+  {
+   "id": "seedz.max",
+   "number": 1.55,
+   "meaning": "largest seed-only z over the four tasks with published SDs for both leaders (SIDER: ECFP has none)",
+   "source": "artifact/published_seed_stats.json (Uni-Mol 3 seeds, MolCLR 3, GEM 4); leaderboard.json top two",
+   "script": "cr_seed_z.py"
+  }
+ ],
+ "detail": {
+  "BACE": {
+   "top_two": [
+    "Uni-Mol",
+    "GEM"
+   ],
+   "means": [
+    0.857,
+    0.856
+   ],
+   "sds": [
+    0.002,
+    0.011
+   ],
+   "runs": [
+    3,
+    4
+   ],
+   "se_diff": 0.005619905100029122,
+   "z": 0.17793894775817815
+  },
+  "BBBP": {
+   "top_two": [
+    "MolCLR",
+    "Uni-Mol"
+   ],
+   "means": [
+    0.736,
+    0.729
+   ],
+   "sds": [
+    0.005,
+    0.006
+   ],
+   "runs": [
+    3,
+    3
+   ],
+   "se_diff": 0.004509249752822894,
+   "z": 1.5523646690046045
+  },
+  "ClinTox": {
+   "top_two": [
+    "MolCLR",
+    "Uni-Mol"
+   ],
+   "means": [
+    0.932,
+    0.919
+   ],
+   "sds": [
+    0.017,
+    0.018
+   ],
+   "runs": [
+    3,
+    3
+   ],
+   "se_diff": 0.01429452109492771,
+   "z": 0.9094393518795779
+  },
+  "Tox21": {
+   "top_two": [
+    "MolCLR",
+    "Uni-Mol"
+   ],
+   "means": [
+    0.798,
+    0.796
+   ],
+   "sds": [
+    0.007,
+    0.005
+   ],
+   "runs": [
+    3,
+    3
+   ],
+   "se_diff": 0.00496655480858378,
+   "z": 0.4026936331284149
+  },
+  "HIV": {
+   "top_two": [
+    "Uni-Mol",
+    "MOLTOP"
+   ],
+   "z": null,
+   "note": "a top-two entry has no published run statistics"
+  },
+  "SIDER": {
+   "top_two": [
+    "GEM",
+    "ECFP"
+   ],
+   "z": null,
+   "note": "a top-two entry has no published run statistics"
+  }
+ }
+}

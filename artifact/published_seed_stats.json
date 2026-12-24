@@ -1,0 +1,6 @@
+{
+ "_source": "Means and standard deviations as printed in each source paper, transcribed in the source papers ('already verified from the PDFs', 28 Oct 2026). Uni-Mol: Zhou et al. ICLR 2023, mean(std) over 3 seeds. MolCLR: Wang et al. 2022, mean +- std over 3 runs. GEM: Fang et al. 2022, 4 runs. AUROC on the 0-1 scale. MolCLR BACE 0.890 and SIDER 0.680 are excluded from leaderboard.json as split outliers and are not used.",
+ "Uni-Mol": {"runs": 3, "BBBP": [0.729, 0.006], "BACE": [0.857, 0.002], "ClinTox": [0.919, 0.018], "Tox21": [0.796, 0.005], "SIDER": [0.659, 0.013], "HIV": [0.808, 0.003]},
+ "MolCLR": {"runs": 3, "BBBP": [0.736, 0.005], "Tox21": [0.798, 0.007], "ClinTox": [0.932, 0.017], "HIV": [0.806, 0.011], "BACE": [0.890, 0.003], "SIDER": [0.680, 0.011]},
+ "GEM": {"runs": 4, "BACE": [0.856, 0.011], "BBBP": [0.724, 0.004], "ClinTox": [0.901, 0.013], "SIDER": [0.672, 0.004], "Tox21": [0.781, 0.001]}
+}
